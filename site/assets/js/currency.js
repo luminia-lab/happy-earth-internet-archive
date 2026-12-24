@@ -38,9 +38,10 @@ function calculationText(value){
  return point<=0?'0.'+'0'.repeat(-point)+digits:point>=digits.length?digits+'0'.repeat(point-digits.length):digits.slice(0,point)+'.'+digits.slice(point);
 }
 function percentage(amount,kind,rate){
- if(!Number.isFinite(amount)||amount<0||!Number.isFinite(rate)||rate<0||rate>100)return null;
- const part=amount*rate/100,primary=kind==='fee'?amount+part:part,other=kind==='fee'?part:amount-part;
- if(!['fee','reward','deposit'].includes(kind)||primary>MAX)return null;
+ const increase=kind==='fee'||kind==='add',decrease=kind==='deduct';
+ if(!['fee','reward','deposit','portion','add','deduct'].includes(kind)||!Number.isFinite(amount)||amount<0||amount>MAX||!Number.isFinite(rate)||rate<0||(!increase&&rate>100))return null;
+ const part=amount*rate/100,primary=increase?amount+part:decrease?amount-part:part,other=increase||decrease?part:amount-part;
+ if(!Number.isFinite(primary)||!Number.isFinite(other)||primary>MAX)return null;
  return {primary:Number(primary.toPrecision(15)),other:Number(other.toPrecision(15))};
 }
 function convert(amount,from,to,rates){if(!Number.isFinite(amount))return null;if(from===to)return amount;if(!goodRate(rates[from])||!goodRate(rates[to]))return null;const result=amount/rates[from]*rates[to];return Number.isFinite(result)?result:null;}
@@ -66,7 +67,7 @@ function fromBackup(json){
 function received(payments,base,rates){
  let sum=0;for(const item of payments){const amt=parseAmount(item.text);
  if(amt===null)continue;if(!Number.isFinite(amt))return null;
- const converted=convert(amt,item.code,base,rates);if(converted===null)return null;sum+=converted;}
+ const converted=convert(amt,item.code,base,rates);if(converted===null)return null;sum+=converted;if(!Number.isFinite(sum))return null;}
  return sum;
 }
 async function fetchJson(url,fetcher){
@@ -115,7 +116,7 @@ function init(doc,fetcher,storage=null){
  const rows=$('fx-rows'),paymentsBox=$('fx-payments'),status=$('fx-status'),refresh=$('fx-refresh');
  let data=null,loading=false,selected=[...DEFAULT],base='NZD',raw='100',payments=[{code:'NZD',text:''},{code:'TWD',text:''},{code:'USD',text:''}];
  let baseLocked=false,customOn=false,anchor='NZD',sets={},snapshot=null,remember=false;
- let quick=null,undo=null;
+ let quick=null,undo=null,mixedMode='subtract';
  try{
   const saved=JSON.parse(storage?.getItem(PREF_KEY)||'null');
   if(saved?.version===1){
@@ -200,15 +201,27 @@ function init(doc,fetcher,storage=null){
   quick={base,original:amount,kind,rate,...result,showOther:false};
   raw=calculationText(result.primary);updateValues();
  }
+ function customPercentage(){
+  const rate=parseAmount($('fx-percent-custom-rate').value);
+  const kind=$('fx-percent-custom-kind').value||'portion';
+  const amount=quick?.base===base?quick.original:parseExpression(raw);
+  const invalid=rate!==null&&(!Number.isFinite(rate)||(kind!=='add'&&rate>100));
+  const result=invalid?'請輸入有效百分比；取比例及扣除須介於 0 至 100%。':'';
+  $('fx-percent-custom-error').hidden=!result;$('fx-percent-custom-error').textContent=result;
+  $('fx-percent-custom-rate').setAttribute('aria-invalid',String(invalid));
+  $('fx-percent-custom-apply').disabled=!percentage(amount,kind,rate);
+  return {kind,rate};
+ }
  function showQuick(){
   $('fx-percent-title').textContent='百分比快捷鍵 · '+base;
   const result=$('fx-percent-result'),other=$('fx-percent-other'),peek=$('fx-percent-equivalent'),values=$('fx-percent-equivalent-values');
   const amount=quick?.base===base?quick.original:parseExpression(raw);
   for(const [id,kind,rate] of [['fx-fee-15','fee',1.5],['fx-reward-1','reward',1],['fx-reward-2','reward',2],['fx-reward-3','reward',3],['fx-deposit-10','deposit',10],['fx-deposit-15','deposit',15],['fx-deposit-20','deposit',20]])$(id).disabled=!percentage(amount,kind,rate);
+  customPercentage();
   $('fx-calc-undo').disabled=!undo||undo.base!==base;
   result.hidden=!quick;other.hidden=!quick||quick.kind==='fee';peek.hidden=!quick||quick.kind==='fee';values.replaceChildren();
   if(!quick){result.textContent='';peek.open=false;return;}
-  const labels={fee:['加收後總額','手續費'],reward:['回饋金額','扣除回饋後'],deposit:['定金金額','剩餘款']};
+  const labels={fee:['加收後總額','手續費'],reward:['回饋金額','扣除回饋後'],deposit:['定金金額','剩餘款'],portion:['比例金額','剩餘金額'],add:['加上後總額','增加金額'],deduct:['扣除後金額','扣除金額']};
   const [first,second]=labels[quick.kind];
   result.textContent='原金額 '+base+' '+format(quick.original)+'｜'+quick.rate+'% '+first+' '+format(quick.primary)+'｜'+second+' '+format(quick.other);
   other.textContent=quick.showOther?'改算'+first:'改算'+second;
@@ -265,11 +278,11 @@ function init(doc,fetcher,storage=null){
  function renderPayments(){
   paymentsBox.replaceChildren();paymentInputs.length=0;
   for(const [i,item] of payments.entries()){
-    const row=make('div','fx-payment'),sel=selectCurrency(item.code,[],'第 '+(i+1)+' 筆付款貨幣');
-    const input=make('input');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.placeholder='已付金額';input.value=item.text;input.setAttribute('aria-label','第 '+(i+1)+' 筆已付金額');
+    const row=make('div','fx-payment'),sel=selectCurrency(item.code,[],'第 '+(i+1)+' 筆'+(mixedMode==='sum'?'':'付款')+'貨幣');
+    const input=make('input');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.placeholder=mixedMode==='sum'?'金額':'已付金額';input.value=item.text;input.setAttribute('aria-label','第 '+(i+1)+' 筆'+(mixedMode==='sum'?'':'已付')+'金額');
     sel.addEventListener('change',()=>{item.code=sel.value;renderControls();updateValues();});
     input.addEventListener('input',()=>{item.text=input.value;dateStatus();updateMixed();});input.addEventListener('focus',()=>input.select());
-    const remove=make('button','fx-remove','×');remove.type='button';remove.setAttribute('aria-label','移除第 '+(i+1)+' 筆付款');remove.addEventListener('click',()=>{payments.splice(i,1);renderPayments();renderControls();updateValues();});
+    const remove=make('button','fx-remove','×');remove.type='button';remove.setAttribute('aria-label','移除第 '+(i+1)+' 筆'+(mixedMode==='sum'?'金額':'付款'));remove.addEventListener('click',()=>{payments.splice(i,1);renderPayments();renderControls();updateValues();});
     row.append(sel,input,remove);paymentsBox.append(row);paymentInputs.push(input);
   }
   $('fx-add-payment').disabled=payments.length>=12;
@@ -285,17 +298,27 @@ function init(doc,fetcher,storage=null){
   $('fx-source-date').textContent=prefix+source.provider+'｜'+(customOn?'參考快照日期 ':'匯率日期 ')+dayText+(age>4?'（部分資料已超過 4 天，請自行確認）':'')+'｜估算';
  }
  function updateMixed(){
-  const rates=effective(),due=parseExpression(raw),valid=Number.isFinite(due);
+  const rates=effective(),due=parseExpression(raw),valid=Number.isFinite(due),summing=mixedMode==='sum';
+  $('fx-mixed-sum').setAttribute('aria-pressed',String(summing));
+  $('fx-mixed-subtract').setAttribute('aria-pressed',String(!summing));
+  $('fx-total').hidden=summing;
+  $('fx-mixed-help').textContent=summing?'輸入各幣別金額，即可換算合計；不需要先輸入上方金額。':'先在上方輸入應收金額，再於下方填已付的各種貨幣。剩餘金額會同步以目前選定的幣別顯示；同一幣別可以分次付款。';
+  $('fx-add-payment').textContent=summing?'＋ 新增金額':'＋ 新增付款';
+  $('fx-clear-payments').textContent=summing?'清除金額':'清除付款';
+  $('fx-paid-label').textContent=summing?'加總金額':'已收合計';
+  $('fx-balance-box').hidden=summing;
+  $('fx-balance-wrap').classList.toggle('fx-sum',summing);
   $('fx-total').textContent='應收金額：'+base+' '+(valid?format(due):'—');
   paymentInputs.forEach((input,i)=>validAmountInput(input,payments[i].text));
-  const paid=valid?received(payments,base,rates):null;
-  $('fx-payment-error').textContent=paid===null&&valid?'付款金額或幣別匯率無法使用，請檢查輸入。':'';
-  let balance=paid===null?null:due-paid;if(balance!==null&&Math.abs(balance)<1e-9)balance=0;
+  const paid=(summing||valid)?received(payments,base,rates):null;
+  $('fx-payment-error').textContent=paid===null&&(valid||summing)?'金額或幣別匯率無法使用，請檢查輸入。':'';
+  let balance=paid===null||summing?null:due-paid;if(balance!==null&&Math.abs(balance)<1e-9)balance=0;
   $('fx-paid').textContent=paid===null?'—':base+' '+format(paid);
   $('fx-balance-label').textContent=balance!==null&&balance<0?'多付／應找':'尚餘應收';
   $('fx-balance').textContent=balance===null?'—':base+' '+format(Math.abs(balance));
+  const result=summing?paid:balance===null?null:Math.abs(balance);
   const eq=$('fx-equivalents');eq.replaceChildren();
-  if(balance!==null)for(const code of selected){const line=make('div'),dt=make('dt',null,code+' '+name(code)),dd=make('dd',null,format(convert(Math.abs(balance),base,code,rates)));line.append(dt,dd);eq.append(line);}
+  if(result!==null)for(const code of selected){const line=make('div'),dt=make('dt',null,code+' '+name(code)),dd=make('dd',null,format(convert(result,base,code,rates)));line.append(dt,dd);eq.append(line);}
  }
  function updateValues(preserve=null){
    const amount=parseExpression(raw),rates=effective(),set=activeSet();let bad=false;
@@ -347,6 +370,12 @@ function init(doc,fetcher,storage=null){
  $('fx-reset').addEventListener('click',()=>{if(!DEFAULT.includes(base)&&!baseLocked)switchBase('TWD');selected=[...DEFAULT];if(baseLocked&&!selected.includes(base))selected.push(base);renderRows();renderControls();updateValues();persist();});
  $('fx-clear').addEventListener('click',()=>{quick=null;undo=null;raw='';updateValues();rowInputs.get(base)?.input.focus();});
  for(const [id,kind,rate] of [['fx-fee-15','fee',1.5],['fx-reward-1','reward',1],['fx-reward-2','reward',2],['fx-reward-3','reward',3],['fx-deposit-10','deposit',10],['fx-deposit-15','deposit',15],['fx-deposit-20','deposit',20]])$(id).addEventListener('click',()=>shortcut(kind,rate));
+ $('fx-percent-custom-rate').addEventListener('input',customPercentage);
+ $('fx-percent-custom-kind').addEventListener('change',customPercentage);
+ $('fx-percent-custom-apply').addEventListener('click',()=>{const {kind,rate}=customPercentage();shortcut(kind,rate);});
+ $('fx-percent-custom-rate').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();const {kind,rate}=customPercentage();shortcut(kind,rate);}});
+ $('fx-mixed-sum').addEventListener('click',()=>{if(mixedMode!=='sum'){mixedMode='sum';renderPayments();updateMixed();}});
+ $('fx-mixed-subtract').addEventListener('click',()=>{if(mixedMode!=='subtract'){mixedMode='subtract';renderPayments();updateMixed();}});
  $('fx-calc-undo').addEventListener('click',()=>{if(undo?.base===base){raw=undo.raw;undo=null;quick=null;updateValues();}});
  $('fx-percent-other').addEventListener('click',()=>{if(quick&&quick.kind!=='fee'){quick.showOther=!quick.showOther;raw=calculationText(quick.showOther?quick.other:quick.primary);updateValues();}});
  $('fx-add-payment').addEventListener('click',()=>{if(payments.length<12){payments.push({code:base,text:''});renderPayments();renderControls();updateValues();paymentInputs.at(-1)?.focus();}});

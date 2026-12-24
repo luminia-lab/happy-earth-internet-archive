@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>多幣別匯率計算機｜幸福地球</title>
-  <meta name="description" content="同時換算新臺幣、美元、紐幣、澳幣、歐元、日圓等多種貨幣。支援混合付款及剩餘金額，使用最新可取得的參考匯率。">
+  <meta name="description" content="同時換算新臺幣、美元、紐幣、澳幣、歐元、日圓等多種貨幣。支援多幣別加總、混合付款及剩餘金額，使用最新可取得的參考匯率。">
   <link rel="stylesheet" href="../../assets/css/common.css">
-  <link rel="stylesheet" href="../../assets/css/currency.css?v=20261224-simple">
+  <link rel="stylesheet" href="../../assets/css/currency.css?v=20261224-sum">
 </head>
 <body>
 <header class="site-header"><div class="header-inner"><a class="brand" href="../../"><span class="brand-mark">🌍</span><span>幸福地球</span></a><nav class="nav"><a href="../../">首頁</a><a href="../">實用工具</a><a href="../../articles/">文章</a></nav></div></header>
@@ -27,6 +27,17 @@
       <div class="fx-percent-row"><span>手續費</span><div><button type="button" class="fx-secondary" id="fx-fee-15">＋1.5%</button></div></div>
       <div class="fx-percent-row"><span>回饋</span><div><button type="button" class="fx-secondary" id="fx-reward-1">1%</button><button type="button" class="fx-secondary" id="fx-reward-2">2%</button><button type="button" class="fx-secondary" id="fx-reward-3">3%</button></div></div>
       <div class="fx-percent-row"><span>定金</span><div><button type="button" class="fx-secondary" id="fx-deposit-10">10%</button><button type="button" class="fx-secondary" id="fx-deposit-15">15%</button><button type="button" class="fx-secondary" id="fx-deposit-20">20%</button></div></div>
+      <div class="fx-percent-row fx-percent-custom">
+        <label for="fx-percent-custom-rate">自訂</label>
+        <div class="fx-custom-percent-fields">
+          <div class="fx-percent-input-wrap"><input type="text" inputmode="decimal" autocomplete="off" id="fx-percent-custom-rate" aria-label="自訂百分比" placeholder="輸入數字"><span>%</span></div>
+          <select id="fx-percent-custom-kind" class="fx-select" aria-label="自訂百分比計算方式">
+            <option value="portion">取比例</option><option value="add">加上</option><option value="deduct">扣除</option>
+          </select>
+          <button type="button" class="fx-secondary" id="fx-percent-custom-apply" disabled>計算</button>
+        </div>
+      </div>
+      <p class="fx-note" id="fx-percent-custom-error" role="status" hidden></p>
       <p class="fx-percent-result" id="fx-percent-result" role="status" hidden></p>
     <details class="fx-percent-equivalent" id="fx-percent-equivalent" hidden>
       <summary id="fx-percent-equivalent-label">查看另一部分的各幣別金額</summary>
@@ -37,15 +48,19 @@
     <p id="fx-active" class="fx-note" aria-live="polite"></p>
   </div>
   <details class="fx-panel fx-mixed" id="fx-mixed">
-    <summary>混合付款與剩餘金額</summary>
-    <p class="fx-note">先在上方輸入應收金額，再於下方填已付的各種貨幣。剩餘金額會同步以目前選定的幣別顯示；同一幣別可以分次付款。</p>
+    <summary>多幣別加總與混合付款</summary>
+    <div class="fx-mixed-mode" role="group" aria-label="混合幣別計算方式">
+      <button type="button" class="fx-secondary" id="fx-mixed-sum" aria-pressed="false">加總 ＋</button>
+      <button type="button" class="fx-secondary" id="fx-mixed-subtract" aria-pressed="true">扣款 −</button>
+    </div>
+    <p class="fx-note" id="fx-mixed-help">先在上方輸入應收金額，再於下方填已付的各種貨幣。剩餘金額會同步以目前選定的幣別顯示；同一幣別可以分次付款。</p>
     <div class="fx-total" id="fx-total">應收金額 —</div>
     <div id="fx-payments" class="fx-payments"></div>
     <div class="fx-actions"><button type="button" id="fx-add-payment" class="fx-secondary">＋ 新增付款</button><button type="button" id="fx-clear-payments" class="fx-secondary">清除付款</button></div>
     <p id="fx-payment-error" class="fx-note" role="status"></p>
-    <div class="fx-balance">
-      <div><span>已收合計</span><strong id="fx-paid">—</strong></div>
-      <div><span id="fx-balance-label">尚餘應收</span><strong id="fx-balance">—</strong></div>
+    <div class="fx-balance" id="fx-balance-wrap">
+      <div><span id="fx-paid-label">已收合計</span><strong id="fx-paid">—</strong></div>
+      <div id="fx-balance-box"><span id="fx-balance-label">尚餘應收</span><strong id="fx-balance">—</strong></div>
     </div>
     <dl class="fx-equivalents" id="fx-equivalents"></dl>
     <p class="fx-note">參考匯率不含現鈔兌換價差、未另行計入的手續費或約定的收款進位。</p>
@@ -78,6 +93,6 @@
 </main>
 <footer class="footer"><div class="container">幸福地球｜實用工具　<a href="../">返回工具列表</a></div></footer>
 <script src="../../assets/js/common.js"></script>
-<script src="../../assets/js/currency.js?v=20261224-simple"></script>
+<script src="../../assets/js/currency.js?v=20261224-sum"></script>
 </body>
 </html>

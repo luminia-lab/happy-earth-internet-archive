@@ -1,5 +1,302 @@
 [
   {
+    "slug": "dog-walk-checklist",
+    "route": "articles/dog-walk-checklist/",
+    "section": "articles",
+    "title": "帶狗狗散步前，先檢查這幾件事",
+    "category": "生活與動物",
+    "summary": "牽繩、飲水、天氣、路面和回家後的檢查，一份每天都能用的散步清單。",
+    "publishedDate": "2026-12-24",
+    "updatedDate": "2026-12-24",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "寵物",
+      "狗狗",
+      "散步",
+      "生活清單"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "cat-carrier-training",
+      "pet-sitter-handover-checklist",
+      "pet-emergency-go-bag",
+      "why-we-understand-dogs"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "每天出門散步時，最容易忘記的往往不是牽繩，而是水、便袋，或者今天的路面和天氣跟昨天不一樣。把準備工作固定下來，出門就不用每次重新想一遍。"
+      },
+      {
+        "type": "heading",
+        "text": "出門前的五項檢查"
+      },
+      {
+        "type": "list",
+        "items": [
+          "項圈或胸背帶：確認扣具完好、不容易掙脫，牽繩也沒有磨損。",
+          "便袋：多帶幾個，另外準備裝用過便袋的小袋子。",
+          "飲水：帶水與方便飲用的容器，尤其是較長的散步路線。",
+          "天氣：炎熱時避開正午和曝曬路段，縮短行程或改在氣溫較低時出門。",
+          "辨識：確認身分牌上的聯絡方式正確；若天黑，準備讓自己與狗狗容易被看見的配件。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "散步不是一定要走完同一條路"
+      },
+      {
+        "type": "paragraph",
+        "text": "有些日子牠想慢慢聞，有些日子牠只想上完廁所就回家。路線與時間可以依牠平時的體力、年齡、天氣和當天狀態調整，不必為了湊里程硬走。看到陌生狗或人時，也先為彼此保留距離。"
+      },
+      {
+        "type": "heading",
+        "text": "夏天特別留意路面"
+      },
+      {
+        "type": "paragraph",
+        "text": "柏油路在高溫時可能燙傷腳掌。盡量選陰涼、較涼的路段，縮短曝曬時間，不把狗單獨留在停放的車內。若出現異常喘氣、虛弱、步態不穩或倒下，立即停止活動、移往陰涼處並儘速聯絡獸醫；不要等到散步結束才處理。"
+      },
+      {
+        "type": "heading",
+        "text": "回家之後"
+      },
+      {
+        "type": "list",
+        "items": [
+          "補充飲水，給牠休息的空間。",
+          "看看腳掌、趾縫有沒有異物或異常，雨天擦乾腳掌與潮濕部位。",
+          "整理牽繩和便袋，下次出門前不用再找。"
+        ]
+      },
+      {
+        "type": "note",
+        "text": "參考資料：ASPCA 美國防止虐待動物協會，Hot Weather Safety Tips。https://www.aspca.org/pet-care/general-pet-care/hot-weather-safety-tips"
+      }
+    ]
+  },
+  {
+    "slug": "cat-carrier-training",
+    "route": "articles/cat-carrier-training/",
+    "section": "articles",
+    "title": "貓咪一看到外出籠就躲？平常可以這樣練習",
+    "category": "生活與動物",
+    "summary": "不必等到看獸醫才拿出外出籠，循序讓貓咪熟悉籠子、關門和移動。",
+    "publishedDate": "2026-12-24",
+    "updatedDate": "2026-12-24",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "寵物",
+      "貓咪",
+      "外出籠",
+      "生活清單"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "dog-walk-checklist",
+      "pet-sitter-handover-checklist",
+      "pet-emergency-go-bag",
+      "why-we-understand-dogs"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "如果每一次看到外出籠，接著就要被抱上車、離開熟悉的家，貓咪可能很快就學會躲開它。與其等到看診那天才追著牠跑，不如平時就把外出籠變成家裡的一個普通角落。"
+      },
+      {
+        "type": "heading",
+        "text": "先讓外出籠留在生活裡"
+      },
+      {
+        "type": "list",
+        "items": [
+          "挑選尺寸適合、通風良好、門扣牢固的籠子；可拆上蓋的硬殼款也方便清潔與檢查。",
+          "將籠子放在安靜、貓咪本來就常經過的地方，固定籠門讓它不會突然關上。",
+          "放入熟悉的墊子或布，依牠的喜好在入口附近放小零食或玩具。",
+          "等牠願意自己靠近，再把獎勵逐漸移到籠內，不急著關門。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "下一步才是關門和移動"
+      },
+      {
+        "type": "paragraph",
+        "text": "牠進出自在後，可以短暫關門，隨即再打開；等這一步也不再緊張，才練習輕輕抬起、放下，或在家中短距離移動。每次只增加一點難度，若牠明顯害怕，就退回前一步。不同貓咪需要的時間不一樣。"
+      },
+      {
+        "type": "heading",
+        "text": "真的要出門時"
+      },
+      {
+        "type": "list",
+        "items": [
+          "檢查門扣與提把，移動時托住籠底，保持平穩。",
+          "在車內妥善固定外出籠，確保通風；不要讓貓在車內自由走動。",
+          "到達前不要在車內或戶外打開籠門，避免受驚逃脫。",
+          "若牠非常緊張，事先詢問獸醫如何安排看診及安全運送。不要自行使用人用鎮靜藥。"
+        ]
+      },
+      {
+        "type": "note",
+        "text": "參考資料：Feline Veterinary Medical Association，Cat Friendly Homes。https://catfriendly.com/be-a-cat-friendly-caregiver/getting-cat-veterinarian/"
+      }
+    ]
+  },
+  {
+    "slug": "pet-sitter-handover-checklist",
+    "route": "articles/pet-sitter-handover-checklist/",
+    "section": "articles",
+    "title": "出門旅行前，給寵物照顧者的一張交接清單",
+    "category": "生活與動物",
+    "summary": "餵食份量、散步、用藥、生活習慣與緊急聯絡，交接清楚就不必在旅行途中反覆回答。",
+    "publishedDate": "2026-12-24",
+    "updatedDate": "2026-12-24",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "寵物",
+      "狗狗",
+      "貓咪",
+      "旅遊",
+      "生活清單"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "dog-walk-checklist",
+      "cat-carrier-training",
+      "pet-emergency-go-bag",
+      "why-we-understand-dogs"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "把寵物交給家人、朋友或到府照顧者時，「照平常那樣就好」可能是最不清楚的交代。平常一餐吃多少、什麼時候出門、哪個抽屜有便袋，對每天照顧牠的人是常識，對其他人卻不是。"
+      },
+      {
+        "type": "heading",
+        "text": "先把基礎資料寫下來"
+      },
+      {
+        "type": "list",
+        "items": [
+          "寵物姓名、照片、個性、平時活動量、容易緊張的事物。",
+          "每餐時間、食物名稱、每餐份量（克數或明確量杯刻度）、點心限制與食物存放處。",
+          "換水、散步、排便或貓砂清理的時間與方式；多隻寵物是否分開餵食。",
+          "平時使用的用品、睡覺的位置、不能進入的區域與開門防逃注意事項。",
+          "若有常規用藥，留下原包裝、獸醫書面指示、給藥時間及漏服時要聯絡的對象，不自行補倍量或調整。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "緊急時不用臨時找資料"
+      },
+      {
+        "type": "list",
+        "items": [
+          "飼主的聯絡方式、可能聯絡不到的時段，以及另一位能代為決定的聯絡人。",
+          "慣常獸醫院與附近急診獸醫院的名稱、電話與位置，出發前確認看診資訊。",
+          "醫療紀錄、晶片或身分辨識資料、外出籠與牽繩的位置。",
+          "事先約定什麼情況必須立即聯絡、如何就醫、誰有權同意必要處置，以及費用支付方式。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "可以直接複製到手機備忘錄"
+      },
+      {
+        "type": "list",
+        "items": [
+          "姓名／照片：",
+          "早餐時間／份量：　晚餐時間／份量：",
+          "飲水／便便或貓砂／散步：",
+          "用藥（依獸醫指示）：",
+          "喜歡的事／禁止的事：",
+          "飼主電話／備用聯絡人：",
+          "獸醫院／急診院所：",
+          "鑰匙交接與門禁："
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "建議先讓照顧者實際操作一次，尤其是牽繩、開關門與餵食；之後每天只需簡短回報吃飯、排泄、活動及異常狀況。門禁密碼與個人資料用私下安全的方式交接，不放在公開貼文。"
+      },
+      {
+        "type": "note",
+        "text": "這是日常交接範本，不代替獸醫的個別照護指示。"
+      }
+    ]
+  },
+  {
+    "slug": "pet-emergency-go-bag",
+    "route": "articles/pet-emergency-go-bag/",
+    "section": "articles",
+    "title": "地震、颱風來之前：寵物避難包要放什麼？",
+    "category": "生活與動物",
+    "summary": "從糧食、飲水、外出籠到辨識資料，先整理好犬貓的緊急撤離用品與安置計畫。",
+    "publishedDate": "2026-12-24",
+    "updatedDate": "2026-12-24",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "寵物",
+      "狗狗",
+      "貓咪",
+      "防災",
+      "生活清單"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "dog-walk-checklist",
+      "cat-carrier-training",
+      "pet-sitter-handover-checklist",
+      "why-we-understand-dogs"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "家裡有寵物，防災包就不能只有人的物品。地震、颱風或其他緊急情況發生時，臨時找外出籠、飼料和獸醫資料，往往比平常困難。可以先把必要用品集中在容易拿取的位置。"
+      },
+      {
+        "type": "heading",
+        "text": "寵物避難用品清單"
+      },
+      {
+        "type": "list",
+        "items": [
+          "平常吃的食物與數日所需飲水，分裝密封並寫上日期；另備容器、開罐器（若需要）。",
+          "牢固外出籠或牽繩、胸背帶，確認每隻動物都有可安全運送的方式。",
+          "便袋、尿布墊、垃圾袋；貓咪另備便攜式貓砂盆與貓砂。",
+          "常規藥物與獸醫指示、醫療和疫苗紀錄副本、防水收納袋。",
+          "寵物近照、晶片資料、飼主與備用聯絡人電話。",
+          "熟悉的小毯子或玩具，以及依個別動物需求準備的其他用品。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "先找可以一起撤離的地方"
+      },
+      {
+        "type": "paragraph",
+        "text": "不要等到需要離開才查動物是否能進入避難處所。先了解住家附近的避難資訊、可接受寵物的安置地點，以及親友是否能協助。也可以與可信任的家人或鄰居約定自己不在家時的協助方式。各地避難處所的寵物規定可能不同，撤離時依當地防災指示行動。"
+      },
+      {
+        "type": "heading",
+        "text": "不用把所有東西塞在同一袋"
+      },
+      {
+        "type": "paragraph",
+        "text": "家中可多備一些日常糧水，撤離包則以自己真的能帶著走為原則。外出籠放在容易拿取的位置，平時教動物熟悉外出籠。定期檢查食物效期、聯絡資料與扣具，飼料或藥物有更改時同步更新。"
+      },
+      {
+        "type": "note",
+        "text": "參考資料：美國 FEMA 防災資訊 Ready.gov，Prepare Your Pets for Disasters。https://www.ready.gov/pets"
+      }
+    ]
+  },
+  {
     "slug": "happiness-city-lin-four-year-achievements",
     "route": "news/happiness-city-lin-four-year-achievements/",
     "section": "news",

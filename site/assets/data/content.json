@@ -77,222 +77,182 @@
     ]
   },
   {
-    "slug": "cat-carrier-training",
-    "route": "articles/cat-carrier-training/",
+    "slug": "travel-save-money-five-obvious-tips",
+    "route": "articles/travel-save-money-five-obvious-tips/",
     "section": "articles",
-    "title": "貓咪一看到外出籠就躲？平常可以這樣練習",
-    "category": "生活與動物",
-    "summary": "不必等到看獸醫才拿出外出籠，循序讓貓咪熟悉籠子、關門和移動。",
-    "publishedDate": "2026-12-24",
-    "updatedDate": "2026-12-24",
-    "author": "生活編輯部",
+    "title": "出國省錢必看！旅遊達人都在做的五件事，最後一點真的太重要",
+    "category": "旅遊",
+    "summary": "想讓旅費少一點？從機票、住宿到付款方式，五個人人都聽過的觀念重新整理。",
+    "publishedDate": "2026-10-14",
+    "updatedDate": "2026-10-14",
+    "author": "旅遊編輯部",
     "heroImage": null,
     "tags": [
-      "寵物",
-      "貓咪",
-      "外出籠",
-      "生活清單"
+      "出國省錢",
+      "旅遊攻略",
+      "聰明消費"
     ],
-    "contentType": "useful",
+    "contentType": "clickbait-but-mostly-true",
     "relatedArticles": [
-      "dog-walk-checklist",
-      "pet-sitter-handover-checklist",
-      "pet-emergency-go-bag",
-      "why-we-understand-dogs"
+      "flight-booking-three-secrets",
+      "hotel-platform-compare-trick"
     ],
     "content": [
       {
         "type": "paragraph",
-        "text": "如果每一次看到外出籠，接著就要被抱上車、離開熟悉的家，貓咪可能很快就學會躲開它。與其等到看診那天才追著牠跑，不如平時就把外出籠變成家裡的一個普通角落。"
+        "text": "每次出國前，你是不是也想過：有沒有什麼方法可以玩得開心，又不要花太多錢？其實省錢並不難，真正困難的是把想省錢這件事放在心上。以下五個技巧，不需要成為旅遊專家也能開始。"
       },
       {
         "type": "heading",
-        "text": "先讓外出籠留在生活裡"
-      },
-      {
-        "type": "list",
-        "items": [
-          "挑選尺寸適合、通風良好、門扣牢固的籠子；可拆上蓋的硬殼款也方便清潔與檢查。",
-          "將籠子放在安靜、貓咪本來就常經過的地方，固定籠門讓它不會突然關上。",
-          "放入熟悉的墊子或布，依牠的喜好在入口附近放小零食或玩具。",
-          "等牠願意自己靠近，再把獎勵逐漸移到籠內，不急著關門。"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "下一步才是關門和移動"
+        "text": "第一招：機票記得比較"
       },
       {
         "type": "paragraph",
-        "text": "牠進出自在後，可以短暫關門，隨即再打開；等這一步也不再緊張，才練習輕輕抬起、放下，或在家中短距離移動。每次只增加一點難度，若牠明顯害怕，就退回前一步。不同貓咪需要的時間不一樣。"
+        "text": "不同時間、不同航空公司的票價可能不一樣。因此，想買到適合自己的價格，最好先看看價格。看完之後再決定要不要買，往往比完全不看就買更能掌握預算。"
       },
       {
         "type": "heading",
-        "text": "真的要出門時"
+        "text": "第二招：住宿不要只看一家"
       },
       {
-        "type": "list",
-        "items": [
-          "檢查門扣與提把，移動時托住籠底，保持平穩。",
-          "在車內妥善固定外出籠，確保通風；不要讓貓在車內自由走動。",
-          "到達前不要在車內或戶外打開籠門，避免受驚逃脫。",
-          "若牠非常緊張，事先詢問獸醫如何安排看診及安全運送。不要自行使用人用鎮靜藥。"
-        ]
+        "type": "paragraph",
+        "text": "飯店有很多間，訂房平台也不只一個。多看幾種選擇，你就會發現，原來同一趟旅行真的可以有不同的住宿價格。"
+      },
+      {
+        "type": "heading",
+        "text": "第三招：優惠可以善加利用"
+      },
+      {
+        "type": "paragraph",
+        "text": "信用卡、會員點數與折扣活動有時會帶來優惠。使用前先確認是否符合條件，才不會以為自己用了優惠，結帳時卻發現沒有優惠。"
+      },
+      {
+        "type": "heading",
+        "text": "第四招：不要買不需要的東西"
+      },
+      {
+        "type": "paragraph",
+        "text": "旅行中看到喜歡的商品很容易心動，但如果本來就不想買，那麼不買通常可以省下那筆錢。這個道理很簡單，卻常常讓人忘記。"
+      },
+      {
+        "type": "heading",
+        "text": "第五招：最重要的，永遠是做好功課"
+      },
+      {
+        "type": "paragraph",
+        "text": "省錢的第一步就是了解自己要花多少錢，第二步則是避免花超過自己想花的錢。當你養成出發前研究的習慣，下次旅遊就能更有準備。"
       },
       {
         "type": "note",
-        "text": "參考資料：Feline Veterinary Medical Association，Cat Friendly Homes。https://catfriendly.com/be-a-cat-friendly-caregiver/getting-cat-veterinarian/"
+        "text": "小提醒：每個人的行程不同，能省多少也不同。真正聰明的旅行，就是讓自己旅行得更聰明。"
       }
     ]
   },
   {
-    "slug": "pet-sitter-handover-checklist",
-    "route": "articles/pet-sitter-handover-checklist/",
+    "slug": "the-meaning-of-meaning",
+    "route": "articles/the-meaning-of-meaning/",
     "section": "articles",
-    "title": "出門旅行前，給寵物照顧者的一張交接清單",
-    "category": "生活與動物",
-    "summary": "餵食份量、散步、用藥、生活習慣與緊急聯絡，交接清楚就不必在旅行途中反覆回答。",
-    "publishedDate": "2026-12-24",
-    "updatedDate": "2026-12-24",
-    "author": "生活編輯部",
+    "title": "看完這篇，你就會知道看完這篇代表你看完了",
+    "category": "生活",
+    "summary": "這是一篇有內容的文章，內容就是告訴你文章需要內容，而你正在閱讀內容。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "特約觀察員",
     "heroImage": null,
     "tags": [
-      "寵物",
-      "狗狗",
-      "貓咪",
-      "旅遊",
-      "生活清單"
+      "人生",
+      "道理",
+      "廢文"
     ],
-    "contentType": "useful",
-    "relatedArticles": [
-      "dog-walk-checklist",
-      "cat-carrier-training",
-      "pet-emergency-go-bag",
-      "why-we-understand-dogs"
-    ],
+    "contentType": "mixed",
+    "relatedArticles": [],
     "content": [
       {
         "type": "paragraph",
-        "text": "把寵物交給家人、朋友或到府照顧者時，「照平常那樣就好」可能是最不清楚的交代。平常一餐吃多少、什麼時候出門、哪個抽屜有便袋，對每天照顧牠的人是常識，對其他人卻不是。"
+        "text": "人之所以會往前走，是因為沒有往後走。當你站在原地時，看似沒有前進，其實你只是在原地站著。"
       },
       {
         "type": "heading",
-        "text": "先把基礎資料寫下來"
-      },
-      {
-        "type": "list",
-        "items": [
-          "寵物姓名、照片、個性、平時活動量、容易緊張的事物。",
-          "每餐時間、食物名稱、每餐份量（克數或明確量杯刻度）、點心限制與食物存放處。",
-          "換水、散步、排便或貓砂清理的時間與方式；多隻寵物是否分開餵食。",
-          "平時使用的用品、睡覺的位置、不能進入的區域與開門防逃注意事項。",
-          "若有常規用藥，留下原包裝、獸醫書面指示、給藥時間及漏服時要聯絡的對象，不自行補倍量或調整。"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "緊急時不用臨時找資料"
-      },
-      {
-        "type": "list",
-        "items": [
-          "飼主的聯絡方式、可能聯絡不到的時段，以及另一位能代為決定的聯絡人。",
-          "慣常獸醫院與附近急診獸醫院的名稱、電話與位置，出發前確認看診資訊。",
-          "醫療紀錄、晶片或身分辨識資料、外出籠與牽繩的位置。",
-          "事先約定什麼情況必須立即聯絡、如何就醫、誰有權同意必要處置，以及費用支付方式。"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "可以直接複製到手機備忘錄"
-      },
-      {
-        "type": "list",
-        "items": [
-          "姓名／照片：",
-          "早餐時間／份量：　晚餐時間／份量：",
-          "飲水／便便或貓砂／散步：",
-          "用藥（依獸醫指示）：",
-          "喜歡的事／禁止的事：",
-          "飼主電話／備用聯絡人：",
-          "獸醫院／急診院所：",
-          "鑰匙交接與門禁："
-        ]
+        "text": "事情往往就是事情本身"
       },
       {
         "type": "paragraph",
-        "text": "建議先讓照顧者實際操作一次，尤其是牽繩、開關門與餵食；之後每天只需簡短回報吃飯、排泄、活動及異常狀況。門禁密碼與個人資料用私下安全的方式交接，不放在公開貼文。"
+        "text": "遇到問題的時候，首先要面對問題；如果沒有問題，那麼最大的問題，就是目前沒有需要解決的問題。"
       },
       {
-        "type": "note",
-        "text": "這是日常交接範本，不代替獸醫的個別照護指示。"
+        "type": "paragraph",
+        "text": "有人問成功的祕訣是什麼。答案很簡單：成功的人之所以成功，是因為他最後成功了。"
+      },
+      {
+        "type": "heading",
+        "text": "最後的最後，就是文章快結束了"
+      },
+      {
+        "type": "paragraph",
+        "text": "聽君一席話，如聽一席話。看完這篇文章，你不只看完了這篇文章，也完成了閱讀這篇文章這件事。"
       }
     ]
   },
   {
-    "slug": "pet-emergency-go-bag",
-    "route": "articles/pet-emergency-go-bag/",
+    "slug": "meeting-english-words-examples",
+    "route": "articles/meeting-english-words-examples/",
     "section": "articles",
-    "title": "地震、颱風來之前：寵物避難包要放什麼？",
-    "category": "生活與動物",
-    "summary": "從糧食、飲水、外出籠到辨識資料，先整理好犬貓的緊急撤離用品與安置計畫。",
-    "publishedDate": "2026-12-24",
-    "updatedDate": "2026-12-24",
-    "author": "生活編輯部",
+    "title": "會議英文常用單字與例句：從開場到收尾都用得到",
+    "category": "職場與學習",
+    "summary": "整理 agenda、clarify、follow up 等高頻詞，附上不過度正式的實用例句。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "職場編輯部",
     "heroImage": null,
     "tags": [
-      "寵物",
-      "狗狗",
-      "貓咪",
-      "防災",
-      "生活清單"
+      "英文",
+      "會議",
+      "職場"
     ],
     "contentType": "useful",
-    "relatedArticles": [
-      "dog-walk-checklist",
-      "cat-carrier-training",
-      "pet-sitter-handover-checklist",
-      "why-we-understand-dogs"
-    ],
+    "relatedArticles": [],
     "content": [
       {
-        "type": "paragraph",
-        "text": "家裡有寵物，防災包就不能只有人的物品。地震、颱風或其他緊急情況發生時，臨時找外出籠、飼料和獸醫資料，往往比平常困難。可以先把必要用品集中在容易拿取的位置。"
-      },
-      {
         "type": "heading",
-        "text": "寵物避難用品清單"
+        "text": "開場與議程"
       },
       {
         "type": "list",
         "items": [
-          "平常吃的食物與數日所需飲水，分裝密封並寫上日期；另備容器、開罐器（若需要）。",
-          "牢固外出籠或牽繩、胸背帶，確認每隻動物都有可安全運送的方式。",
-          "便袋、尿布墊、垃圾袋；貓咪另備便攜式貓砂盆與貓砂。",
-          "常規藥物與獸醫指示、醫療和疫苗紀錄副本、防水收納袋。",
-          "寵物近照、晶片資料、飼主與備用聯絡人電話。",
-          "熟悉的小毯子或玩具，以及依個別動物需求準備的其他用品。"
+          "agenda 議程：Let’s go through today’s agenda first.",
+          "objective 目標：The main objective of this meeting is to confirm the launch date.",
+          "update 進度更新：Could you give us a quick update?"
         ]
       },
       {
         "type": "heading",
-        "text": "先找可以一起撤離的地方"
+        "text": "討論與確認"
       },
       {
-        "type": "paragraph",
-        "text": "不要等到需要離開才查動物是否能進入避難處所。先了解住家附近的避難資訊、可接受寵物的安置地點，以及親友是否能協助。也可以與可信任的家人或鄰居約定自己不在家時的協助方式。各地避難處所的寵物規定可能不同，撤離時依當地防災指示行動。"
+        "type": "list",
+        "items": [
+          "clarify 釐清：Could you clarify what you mean by “ready”?",
+          "concern 顧慮：My main concern is the delivery timeline.",
+          "option 選項：We have two practical options.",
+          "agree on 達成共識：Can we agree on the next step today?"
+        ]
       },
       {
         "type": "heading",
-        "text": "不用把所有東西塞在同一袋"
+        "text": "收尾與追蹤"
       },
       {
-        "type": "paragraph",
-        "text": "家中可多備一些日常糧水，撤離包則以自己真的能帶著走為原則。外出籠放在容易拿取的位置，平時教動物熟悉外出籠。定期檢查食物效期、聯絡資料與扣具，飼料或藥物有更改時同步更新。"
+        "type": "list",
+        "items": [
+          "action item 待辦事項：Let’s review the action items before we finish.",
+          "follow up 後續追蹤：I’ll follow up by email tomorrow.",
+          "deadline 截止日：The deadline is Friday afternoon.",
+          "minutes 會議紀錄：I’ll share the meeting minutes after the call."
+        ]
       },
       {
         "type": "note",
-        "text": "參考資料：美國 FEMA 防災資訊 Ready.gov，Prepare Your Pets for Disasters。https://www.ready.gov/pets"
+        "text": "會議英文的重點是清楚，不是把每句話變得很長。先說結論，再補原因與下一步，通常比堆疊艱深單字有效。"
       }
     ]
   },
@@ -589,74 +549,287 @@
     ]
   },
   {
-    "slug": "travel-save-money-five-obvious-tips",
-    "route": "articles/travel-save-money-five-obvious-tips/",
+    "slug": "taiwanese-fried-chicken-hidden-combos",
+    "route": "articles/taiwanese-fried-chicken-hidden-combos/",
     "section": "articles",
-    "title": "出國省錢必看！旅遊達人都在做的五件事，最後一點真的太重要",
-    "category": "旅遊",
-    "summary": "想讓旅費少一點？從機票、住宿到付款方式，五個人人都聽過的觀念重新整理。",
-    "publishedDate": "2026-10-14",
-    "updatedDate": "2026-10-14",
-    "author": "旅遊編輯部",
+    "title": "鹽酥雞隱藏吃法：不是全部加辣就叫會吃",
+    "category": "美食",
+    "summary": "九層塔、蒜片、酸菜、胡椒與甜辣醬，搭配得好比一直加料更重要。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "美食編輯部",
     "heroImage": null,
     "tags": [
-      "出國省錢",
-      "旅遊攻略",
-      "聰明消費"
+      "鹽酥雞",
+      "宵夜",
+      "搭配"
     ],
     "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "鹽酥雞的樂趣不只在主角。真正讓整袋味道有層次的，常是九層塔、蒜片、洋蔥、酸菜與不同粉料。"
+      },
+      {
+        "type": "heading",
+        "text": "四種不容易失手的搭法"
+      },
+      {
+        "type": "list",
+        "items": [
+          "雞肉＋四季豆＋甜不辣：油香、脆感與澱粉感比較平衡",
+          "魷魚＋杏鮑菇＋九層塔：香氣重，但不會全部都是肉",
+          "米血＋豆干＋酸菜：適合喜歡鹹香、嚼感的人",
+          "雞皮＋玉米筍＋蒜片：用清甜配高油脂，吃到後段比較不膩"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "粉不要每一種都全加"
+      },
+      {
+        "type": "paragraph",
+        "text": "胡椒鹽、辣粉、梅粉與孜然會互相搶味。第一次點新店，先選一到兩種主調，才吃得出店家的炸功與原味。"
+      },
+      {
+        "type": "note",
+        "text": "炸物適合偶爾吃；有吞嚥困難、牙口問題或需限制油鹽者，應依個人狀況調整。"
+      }
+    ]
+  },
+  {
+    "slug": "cat-carrier-training",
+    "route": "articles/cat-carrier-training/",
+    "section": "articles",
+    "title": "貓咪一看到外出籠就躲？平常可以這樣練習",
+    "category": "生活與動物",
+    "summary": "不必等到看獸醫才拿出外出籠，循序讓貓咪熟悉籠子、關門和移動。",
+    "publishedDate": "2026-12-24",
+    "updatedDate": "2026-12-24",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "寵物",
+      "貓咪",
+      "外出籠",
+      "生活清單"
+    ],
+    "contentType": "useful",
     "relatedArticles": [
-      "flight-booking-three-secrets",
-      "hotel-platform-compare-trick"
+      "dog-walk-checklist",
+      "pet-sitter-handover-checklist",
+      "pet-emergency-go-bag",
+      "why-we-understand-dogs"
     ],
     "content": [
       {
         "type": "paragraph",
-        "text": "每次出國前，你是不是也想過：有沒有什麼方法可以玩得開心，又不要花太多錢？其實省錢並不難，真正困難的是把想省錢這件事放在心上。以下五個技巧，不需要成為旅遊專家也能開始。"
+        "text": "如果每一次看到外出籠，接著就要被抱上車、離開熟悉的家，貓咪可能很快就學會躲開它。與其等到看診那天才追著牠跑，不如平時就把外出籠變成家裡的一個普通角落。"
       },
       {
         "type": "heading",
-        "text": "第一招：機票記得比較"
+        "text": "先讓外出籠留在生活裡"
       },
       {
-        "type": "paragraph",
-        "text": "不同時間、不同航空公司的票價可能不一樣。因此，想買到適合自己的價格，最好先看看價格。看完之後再決定要不要買，往往比完全不看就買更能掌握預算。"
-      },
-      {
-        "type": "heading",
-        "text": "第二招：住宿不要只看一家"
-      },
-      {
-        "type": "paragraph",
-        "text": "飯店有很多間，訂房平台也不只一個。多看幾種選擇，你就會發現，原來同一趟旅行真的可以有不同的住宿價格。"
+        "type": "list",
+        "items": [
+          "挑選尺寸適合、通風良好、門扣牢固的籠子；可拆上蓋的硬殼款也方便清潔與檢查。",
+          "將籠子放在安靜、貓咪本來就常經過的地方，固定籠門讓它不會突然關上。",
+          "放入熟悉的墊子或布，依牠的喜好在入口附近放小零食或玩具。",
+          "等牠願意自己靠近，再把獎勵逐漸移到籠內，不急著關門。"
+        ]
       },
       {
         "type": "heading",
-        "text": "第三招：優惠可以善加利用"
+        "text": "下一步才是關門和移動"
       },
       {
         "type": "paragraph",
-        "text": "信用卡、會員點數與折扣活動有時會帶來優惠。使用前先確認是否符合條件，才不會以為自己用了優惠，結帳時卻發現沒有優惠。"
+        "text": "牠進出自在後，可以短暫關門，隨即再打開；等這一步也不再緊張，才練習輕輕抬起、放下，或在家中短距離移動。每次只增加一點難度，若牠明顯害怕，就退回前一步。不同貓咪需要的時間不一樣。"
       },
       {
         "type": "heading",
-        "text": "第四招：不要買不需要的東西"
+        "text": "真的要出門時"
       },
       {
-        "type": "paragraph",
-        "text": "旅行中看到喜歡的商品很容易心動，但如果本來就不想買，那麼不買通常可以省下那筆錢。這個道理很簡單，卻常常讓人忘記。"
-      },
-      {
-        "type": "heading",
-        "text": "第五招：最重要的，永遠是做好功課"
-      },
-      {
-        "type": "paragraph",
-        "text": "省錢的第一步就是了解自己要花多少錢，第二步則是避免花超過自己想花的錢。當你養成出發前研究的習慣，下次旅遊就能更有準備。"
+        "type": "list",
+        "items": [
+          "檢查門扣與提把，移動時托住籠底，保持平穩。",
+          "在車內妥善固定外出籠，確保通風；不要讓貓在車內自由走動。",
+          "到達前不要在車內或戶外打開籠門，避免受驚逃脫。",
+          "若牠非常緊張，事先詢問獸醫如何安排看診及安全運送。不要自行使用人用鎮靜藥。"
+        ]
       },
       {
         "type": "note",
-        "text": "小提醒：每個人的行程不同，能省多少也不同。真正聰明的旅行，就是讓自己旅行得更聰明。"
+        "text": "參考資料：Feline Veterinary Medical Association，Cat Friendly Homes。https://catfriendly.com/be-a-cat-friendly-caregiver/getting-cat-veterinarian/"
+      }
+    ]
+  },
+  {
+    "slug": "new-zealand-winter-clothing",
+    "route": "articles/new-zealand-winter-clothing/",
+    "section": "articles",
+    "title": "紐西蘭冬季怎麼穿？先把防風與分層做好",
+    "category": "旅遊",
+    "summary": "用簡單分層概念準備溫差、風與短暫降雨，不把行李塞滿厚重單品。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "旅遊編輯部",
+    "heroImage": null,
+    "tags": [
+      "紐西蘭",
+      "冬季",
+      "行李"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "alishan-stay-areas-guide"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "冬季行李可以先想成三層：貼身排汗層、保暖中層，以及能擋風與短暫降雨的外層。行程中若會從室內移動到湖邊、山區或開闊地，方便穿脫通常比只帶一件非常厚的外套更實用。"
+      },
+      {
+        "type": "heading",
+        "text": "出發前再看地點與預報"
+      },
+      {
+        "type": "paragraph",
+        "text": "紐西蘭南北距離長，同一天在不同地區的體感可能差很多。請依實際城市、海拔、活動強度與出發前的官方天氣預報調整。"
+      },
+      {
+        "type": "list",
+        "items": [
+          "外層優先確認防風性",
+          "鞋襪預留遇濕後替換的方案",
+          "帽子與手套可用小體積補足保暖",
+          "不要把單一城市的天氣套用到整段旅程"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "relationship-fades-signs",
+    "route": "articles/relationship-fades-signs/",
+    "section": "articles",
+    "title": "感情變淡不是不愛了？三個你早就知道的跡象",
+    "category": "感情",
+    "summary": "當聊天變少、期待下降、相處只剩日程，關係可能真的和以前不一樣。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "感情",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "感情變淡不一定是不愛了，也可能只是聊天變少、見面變少，或兩個人都開始把「等一下再說」說得很熟。"
+      },
+      {
+        "type": "heading",
+        "text": "第一個跡象：聊天變少"
+      },
+      {
+        "type": "paragraph",
+        "text": "如果以前一天聊很多句，現在只剩下「到了」「吃了」「睡了」，代表聊天內容確實變少。至於是不是感情變淡，還要看那些沒打出來的話是不是有人願意當面說。"
+      },
+      {
+        "type": "heading",
+        "text": "第二個跡象：期待下降"
+      },
+      {
+        "type": "paragraph",
+        "text": "當你不再期待對方回覆，可能是因為你更有安全感，也可能是因為你已經不期待。兩者看起來很像，差別通常在你看到訊息時還會不會想點開。"
+      },
+      {
+        "type": "heading",
+        "text": "第三個跡象：相處只剩日程"
+      },
+      {
+        "type": "paragraph",
+        "text": "如果每次見面都只是在完成排定好的行程，關係可能正在變得像行事曆。行事曆沒有錯，但行事曆通常不會主動抱你。"
+      },
+      {
+        "type": "note",
+        "text": "三個跡象都出現，不代表一定不愛；一個都沒有，也不代表一定很愛。最直接的方法仍然是問。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "japanese-curry-roux-storage",
+      "lunchbox-room-temperature-safety"
+    ],
+    "slug": "air-fryer-oven-cleaning-comparison",
+    "route": "articles/air-fryer-oven-cleaning-comparison/",
+    "section": "articles",
+    "title": "氣炸鍋、烤箱與小烤箱怎麼選？先看你願不願意洗",
+    "category": "家電與生活",
+    "summary": "容量和功能之外，使用頻率、清潔方式與檯面空間，才是買回家後會不會繼續用的關鍵。",
+    "publishedDate": "2025-11-08",
+    "updatedDate": "2025-11-08",
+    "author": "消費編輯部",
+    "tags": [
+      "氣炸鍋",
+      "烤箱",
+      "廚房家電"
+    ],
+    "contentType": "sponsored",
+    "content": [
+      {
+        "type": "note",
+        "text": "本文含商業合作內容。文中為一般選購原則，不對應或宣稱任何真實品牌規格。"
+      },
+      {
+        "type": "paragraph",
+        "text": "氣炸鍋、烤箱與小烤箱都能把食物加熱上色，但真正決定一台家電會不會被收進櫃子裡的，常常不是最高溫度，而是一次能做多少、預熱多久，以及吃完以後要洗幾個地方。"
+      },
+      {
+        "type": "heading",
+        "text": "氣炸鍋：少量、快，但炸籃要洗"
+      },
+      {
+        "type": "paragraph",
+        "text": "氣炸鍋適合一到數人份的冷凍食品、回烤與簡單肉類。熱風集中、操作直接，但油脂與碎屑會留在炸籃、網架和內壁；如果不願意每次處理，方便感很快就會消失。"
+      },
+      {
+        "type": "heading",
+        "text": "烤箱：容量大，但要給它空間"
+      },
+      {
+        "type": "paragraph",
+        "text": "需要烤盤、多人份、烘焙或同時處理不同食材時，完整烤箱通常比較從容。代價是預熱、檯面或櫥櫃空間，以及烤盤與內腔清潔。購買前應依產品說明保留散熱距離，不要只量機身寬度。"
+      },
+      {
+        "type": "heading",
+        "text": "小烤箱：任務單純，限制也直接"
+      },
+      {
+        "type": "paragraph",
+        "text": "小烤箱適合吐司、薄片與少量回烤，結構簡單，但溫控、空間與可用容器會因機型不同而差很多。若你期待它包辦厚肉、整雞與精細烘焙，買回家後容易一直覺得不夠用。"
+      },
+      {
+        "type": "list",
+        "items": [
+          "先列出一週最常加熱的三種食物",
+          "量檯面、插座位置與散熱空間",
+          "確認炸籃、烤盤與集屑盤能否容易拆洗",
+          "依說明書使用合適容器，不用紙張或墊材阻塞熱風"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "最適合的不是功能最多的那一台，而是容量夠、放得下，而且你願意在每次使用後把它清乾淨的那一台。"
       }
     ]
   },
@@ -725,194 +898,193 @@
     ]
   },
   {
-    "slug": "hotel-platform-compare-trick",
-    "route": "articles/hotel-platform-compare-trick/",
+    "slug": "breakfast-personality",
+    "route": "articles/breakfast-personality/",
     "section": "articles",
-    "title": "訂飯店只看一個網站就虧了？住宿比價前先知道這件事",
-    "category": "旅遊",
-    "summary": "訂房平台多、房型也多，別忘了確認價格是否為你看到的那個價格。",
-    "publishedDate": "2026-10-14",
-    "updatedDate": "2026-10-14",
-    "author": "旅遊編輯部",
+    "title": "早餐吃什麼，暴露了你今天早餐吃了什麼",
+    "category": "娛樂",
+    "summary": "選飯糰的人通常選了飯糰，喝豆漿的人多半喝了豆漿。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
     "heroImage": null,
     "tags": [
-      "住宿",
-      "訂房平台",
-      "旅遊攻略"
+      "娛樂",
+      "人生",
+      "熱門"
     ],
     "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [
-      "travel-save-money-five-obvious-tips",
-      "new-zealand-winter-clothing"
-    ],
+    "relatedArticles": [],
     "content": [
       {
         "type": "paragraph",
-        "text": "準備出國時，除了機票，住宿也是不少人關心的重點。同樣是睡一晚，有的飯店貴、有的飯店便宜，甚至同一家飯店在不同網站上，看到的價格也不一定一樣。"
+        "text": "早餐吃什麼，常常能暴露你今天早餐吃了什麼。以下分析準確率取決於你有沒有照實回答。"
       },
       {
         "type": "heading",
-        "text": "第一步：打開不只一個訂房平台"
+        "text": "選飯糰的人"
       },
       {
         "type": "paragraph",
-        "text": "如果只看一個網站，你知道的就是那一個網站的價格；多看幾個網站，才有機會知道其他網站的價格。這是許多精打細算旅客最常提到的方法。"
+        "text": "你今天很可能想吃飯糰，或現場只剩飯糰。你做事務實，至少在付款前已經決定要買飯糰。"
       },
       {
         "type": "heading",
-        "text": "第二步：看清楚自己訂的是哪一間房"
+        "text": "選蛋餅的人"
       },
       {
         "type": "paragraph",
-        "text": "不同房型、不同早餐條件或不同取消規則，價格自然可能有所差異。當你發現某間房特別便宜，不妨再看一下，確認它是不是你真正想住的那間。"
+        "text": "你重視層次感，也可能只是喜歡蛋餅。如果加起司，代表你今天的蛋餅裡可能有起司。"
       },
       {
         "type": "heading",
-        "text": "第三步：市中心好還是郊區好？"
+        "text": "什麼都沒吃的人"
       },
       {
         "type": "paragraph",
-        "text": "喜歡熱鬧的人可能比較喜歡市中心，喜歡安靜的人也可能對郊區有好感。市中心不一定最貴，郊區也不是每一天都最便宜，關鍵還是找到適合自己的位置。"
-      },
-      {
-        "type": "heading",
-        "text": "最後別忘了：房間是拿來住的"
-      },
-      {
-        "type": "paragraph",
-        "text": "訂好之後，真正重要的還是入住的體驗。畢竟一間再便宜的房間，如果不是你想住的地方，那麼它仍然只是一間價格很便宜的房間。"
+        "text": "你沒有吃早餐。至於原因，可能很多，但共同點是早餐沒有被你吃掉。"
       },
       {
         "type": "note",
-        "text": "價格比較時仍要確認稅費、幣別、入住條件及是否可取消。"
+        "text": "本測驗僅供娛樂；午餐人格需等午餐後才能判斷。"
       }
     ]
   },
   {
-    "slug": "red-eye-flight-night-secret",
-    "route": "articles/red-eye-flight-night-secret/",
+    "slug": "fish-bone-stuck-in-throat",
+    "route": "articles/fish-bone-stuck-in-throat/",
     "section": "articles",
-    "title": "紅眼班機真的比較省？很多人直到下飛機才發現的關鍵",
-    "category": "旅遊",
-    "summary": "半夜出發、早上抵達，看似省下時間，但真正的答案和你睡不睡得著有關。",
-    "publishedDate": "2026-10-14",
-    "updatedDate": "2026-10-14",
-    "author": "旅遊編輯部",
+    "title": "魚刺卡到喉嚨怎麼辦？不要吞飯、喝醋或硬挖",
+    "category": "健康",
+    "summary": "先停止進食；若持續刺痛、吞嚥困難、流血或呼吸異常，應盡快就醫。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "健康編輯部",
     "heroImage": null,
     "tags": [
-      "紅眼班機",
-      "機票",
-      "旅行"
+      "魚刺",
+      "急救",
+      "就醫"
     ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [
-      "flight-booking-three-secrets",
-      "hotel-platform-compare-trick"
-    ],
+    "contentType": "useful",
+    "relatedArticles": [],
     "content": [
       {
         "type": "paragraph",
-        "text": "近年不少旅客會討論紅眼班機，尤其看到深夜出發的優惠票價時，更容易心動。可是，紅眼班機到底值不值得搭？其實每個人的答案都可能不同。"
+        "text": "魚刺卡住後，最重要的是不要再用大口飯、麵包、香蕉或其他食物硬推。這可能讓魚刺扎得更深，甚至傷到咽喉或食道。喝醋也無法在短時間內安全溶解魚刺。"
       },
       {
         "type": "heading",
-        "text": "便宜的票，真的有比較便宜"
+        "text": "可以先做什麼"
       },
       {
-        "type": "paragraph",
-        "text": "如果某個深夜航班標價低於你比較的白天航班，那麼單看機票價格，它確實比較便宜。不過這不代表所有紅眼航班都一定比白天便宜。"
-      },
-      {
-        "type": "heading",
-        "text": "晚上出發，白天就能開始玩？"
-      },
-      {
-        "type": "paragraph",
-        "text": "有些人會覺得早上抵達，可以把白天留給觀光。但如果你在機上睡不著，抵達後可能會想休息。究竟是多玩了一天，還是多想睡了一天，每個人的感受不一樣。"
+        "type": "list",
+        "items": [
+          "停止繼續吃東西",
+          "能輕鬆吐出的口中殘渣可以吐掉，不要把手或工具伸進深處亂挖",
+          "記住疼痛位置、發生時間與魚種，盡快找耳鼻喉科或急診評估"
+        ]
       },
       {
         "type": "heading",
-        "text": "你能不能接受半夜去機場？"
+        "text": "這些情況不要等"
       },
       {
-        "type": "paragraph",
-        "text": "要搭凌晨起飛的飛機，可能得在很晚的時間前往機場，也可能需要提前準備。對習慣早睡的人來說，這是一種挑戰；對習慣晚睡的人來說，也許只是另一個夜晚。"
-      },
-      {
-        "type": "heading",
-        "text": "最終還是回到自己"
-      },
-      {
-        "type": "paragraph",
-        "text": "所以紅眼班機值不值得搭？若你喜歡這個時間、票價也能接受，那就可以考慮；如果不喜歡，白天航班仍然值得看看。"
+        "type": "list",
+        "items": [
+          "呼吸困難、聲音改變或大量流口水",
+          "無法吞嚥、胸口痛、頸部腫痛",
+          "吐血、持續出血或劇烈疼痛",
+          "幼兒、高齡者或無法清楚描述症狀者"
+        ]
       },
       {
         "type": "note",
-        "text": "旅行不只比較票價，也要把前後交通、住宿與休息需要算進去。"
+        "text": "即使刺痛稍微減輕，也可能只是黏膜被刮傷，或魚刺仍停留在較深處。症狀持續時應由醫療人員檢查。"
       }
     ]
   },
   {
-    "slug": "business-class-is-it-worth-it",
-    "route": "articles/business-class-is-it-worth-it/",
+    "slug": "pet-sitter-handover-checklist",
+    "route": "articles/pet-sitter-handover-checklist/",
     "section": "articles",
-    "title": "商務艙真的只能有錢人才搭？聰明買票之前，先想清楚這件事",
-    "category": "旅遊",
-    "summary": "舒適度、票價與轉機次數都能比較；想搭商務艙，最重要的是知道自己想不想搭。",
-    "publishedDate": "2026-10-14",
-    "updatedDate": "2026-10-14",
-    "author": "旅遊編輯部",
+    "title": "出門旅行前，給寵物照顧者的一張交接清單",
+    "category": "生活與動物",
+    "summary": "餵食份量、散步、用藥、生活習慣與緊急聯絡，交接清楚就不必在旅行途中反覆回答。",
+    "publishedDate": "2026-12-24",
+    "updatedDate": "2026-12-24",
+    "author": "生活編輯部",
     "heroImage": null,
     "tags": [
-      "商務艙",
-      "航空旅行",
-      "機票"
+      "寵物",
+      "狗狗",
+      "貓咪",
+      "旅遊",
+      "生活清單"
     ],
-    "contentType": "clickbait-but-mostly-true",
+    "contentType": "useful",
     "relatedArticles": [
-      "flight-booking-three-secrets",
-      "red-eye-flight-night-secret"
+      "dog-walk-checklist",
+      "cat-carrier-training",
+      "pet-emergency-go-bag",
+      "why-we-understand-dogs"
     ],
     "content": [
       {
         "type": "paragraph",
-        "text": "說到商務艙，很多人第一個想到的就是舒服，第二個想到的則是價格。但你知道嗎？同樣叫商務艙，不同航線、不同日期、不同航空公司，實際售價可能不一樣。"
+        "text": "把寵物交給家人、朋友或到府照顧者時，「照平常那樣就好」可能是最不清楚的交代。平常一餐吃多少、什麼時候出門、哪個抽屜有便袋，對每天照顧牠的人是常識，對其他人卻不是。"
       },
       {
         "type": "heading",
-        "text": "商務艙與經濟艙，最大的不同是什麼？"
+        "text": "先把基礎資料寫下來"
       },
       {
-        "type": "paragraph",
-        "text": "商務艙通常提供不同的座位與服務安排，價格也可能高於經濟艙。對重視飛行舒適度的人來說，這些差異可能很重要；對只想抵達目的地的人來說，經濟艙也可能已經足夠。"
-      },
-      {
-        "type": "heading",
-        "text": "買票前可以先比較"
-      },
-      {
-        "type": "paragraph",
-        "text": "如果你想搭商務艙，不妨先看看商務艙票價，再看看經濟艙票價。兩個數字放在一起，就能知道這一次究竟差多少錢。"
-      },
-      {
-        "type": "heading",
-        "text": "轉機多一點，真的值得嗎？"
-      },
-      {
-        "type": "paragraph",
-        "text": "有些航線需要轉機，有些航線可能比較直接。如果轉機次數增加，就需要多花時間在途中；如果不想轉機，也可以尋找比較符合需求的航班。"
+        "type": "list",
+        "items": [
+          "寵物姓名、照片、個性、平時活動量、容易緊張的事物。",
+          "每餐時間、食物名稱、每餐份量（克數或明確量杯刻度）、點心限制與食物存放處。",
+          "換水、散步、排便或貓砂清理的時間與方式；多隻寵物是否分開餵食。",
+          "平時使用的用品、睡覺的位置、不能進入的區域與開門防逃注意事項。",
+          "若有常規用藥，留下原包裝、獸醫書面指示、給藥時間及漏服時要聯絡的對象，不自行補倍量或調整。"
+        ]
       },
       {
         "type": "heading",
-        "text": "最終答案，還是要問自己"
+        "text": "緊急時不用臨時找資料"
+      },
+      {
+        "type": "list",
+        "items": [
+          "飼主的聯絡方式、可能聯絡不到的時段，以及另一位能代為決定的聯絡人。",
+          "慣常獸醫院與附近急診獸醫院的名稱、電話與位置，出發前確認看診資訊。",
+          "醫療紀錄、晶片或身分辨識資料、外出籠與牽繩的位置。",
+          "事先約定什麼情況必須立即聯絡、如何就醫、誰有權同意必要處置，以及費用支付方式。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "可以直接複製到手機備忘錄"
+      },
+      {
+        "type": "list",
+        "items": [
+          "姓名／照片：",
+          "早餐時間／份量：　晚餐時間／份量：",
+          "飲水／便便或貓砂／散步：",
+          "用藥（依獸醫指示）：",
+          "喜歡的事／禁止的事：",
+          "飼主電話／備用聯絡人：",
+          "獸醫院／急診院所：",
+          "鑰匙交接與門禁："
+        ]
       },
       {
         "type": "paragraph",
-        "text": "想省錢的人可以選擇便宜的方案，想舒服的人則可能更願意花錢。真正的聰明，不一定是買最貴或最便宜，而是買到自己願意買的票。"
+        "text": "建議先讓照顧者實際操作一次，尤其是牽繩、開關門與餵食；之後每天只需簡短回報吃飯、排泄、活動及異常狀況。門禁密碼與個人資料用私下安全的方式交接，不放在公開貼文。"
       },
       {
         "type": "note",
-        "text": "不同票種的退改規則、實際艙等和機場銜接方式可能不同，不能只看宣傳價格。"
+        "text": "這是日常交接範本，不代替獸醫的個別照護指示。"
       }
     ]
   },
@@ -993,197 +1165,6 @@
       {
         "type": "note",
         "text": "熱門不等於對所有初次獨旅者都方便；入境規定、交通方式與安全資訊請依實際日期查核。"
-      }
-    ]
-  },
-  {
-    "slug": "travel-creditcard-esim-exchange-checklist",
-    "route": "articles/travel-creditcard-esim-exchange-checklist/",
-    "section": "articles",
-    "title": "出國前一定要看！換匯、信用卡、eSIM三大省錢眉角一次搞懂",
-    "category": "旅遊",
-    "summary": "刷卡前看優惠、上網前看流量、換錢前看匯率，原來出國準備也有這麼多細節。",
-    "publishedDate": "2026-10-14",
-    "updatedDate": "2026-10-14",
-    "author": "旅遊編輯部",
-    "heroImage": null,
-    "tags": [
-      "信用卡",
-      "eSIM",
-      "換匯"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [
-      "travel-save-money-five-obvious-tips",
-      "first-solo-trip-five-cities"
-    ],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "機票訂了、飯店也找到了，是不是就能安心出國了？其實出發前還有幾件小事，常常被旅客放在最後才想起。今天就用最簡單的方式，帶你重新認識三個熟悉的旅行工具。"
-      },
-      {
-        "type": "heading",
-        "text": "第一件：信用卡優惠記得看"
-      },
-      {
-        "type": "paragraph",
-        "text": "有些信用卡提供海外消費回饋，有些則可能搭配旅遊服務。但卡片很多、條件也很多，想知道自己能不能使用優惠，最可靠的方法就是閱讀自己那張卡的權益說明。"
-      },
-      {
-        "type": "heading",
-        "text": "第二件：eSIM 要先確認能不能用"
-      },
-      {
-        "type": "paragraph",
-        "text": "旅途中要上網，除了原門號漫遊，也有其他上網方案。購買 eSIM 前先確認手機支援與方案內容，才不會到了國外才發現手機不符合需求。"
-      },
-      {
-        "type": "heading",
-        "text": "第三件：換匯不要忘了比較"
-      },
-      {
-        "type": "paragraph",
-        "text": "不同換匯方式可能出現不同匯率與手續費。花錢之前先看看要付多少錢，出國之後才更容易掌握自己花了多少。"
-      },
-      {
-        "type": "heading",
-        "text": "準備得越完整，出發越安心"
-      },
-      {
-        "type": "paragraph",
-        "text": "真正的旅行準備，不只是把東西放進行李箱，也是把需要確認的事情一項一項確認。下次出發前，別忘了檢查你的出發準備是否已經準備完成。"
-      },
-      {
-        "type": "note",
-        "text": "優惠、費率和行動網路方案會變動；請以各發卡銀行及電信供應商當期規定為準。"
-      }
-    ]
-  },
-  {
-    "slug": "why-we-understand-dogs",
-    "route": "articles/why-we-understand-dogs/",
-    "section": "articles",
-    "title": "狗狗不會說話，為什麼人仍能理解牠？",
-    "category": "生活與動物",
-    "summary": "語言不是理解的唯一入口；姿勢、視線、距離與長期相處也會形成共同線索。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活編輯部",
-    "heroImage": null,
-    "tags": [
-      "狗狗",
-      "動物溝通",
-      "生活"
-    ],
-    "contentType": "useful",
-    "relatedArticles": [
-      "new-zealand-winter-clothing"
-    ],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "人和熟悉的狗狗相處時，會逐漸記住牠看向哪裡、身體有多緊繃、尾巴與耳朵怎麼動，以及牠會在什麼情境靠近或退開。這些線索合在一起，就像一套不必說出口的共同語彙。"
-      },
-      {
-        "type": "heading",
-        "text": "理解來自反覆校正"
-      },
-      {
-        "type": "paragraph",
-        "text": "我們不一定每次都猜對，但會從後續反應修正判斷。長期相處的人之所以看起來特別懂自己的動物，通常不是讀心，而是累積了大量微小而具體的經驗。"
-      },
-      {
-        "type": "note",
-        "text": "突然出現的疼痛、喘氣、食慾改變或異常退縮，仍應交由合格獸醫評估，不要只靠直覺。"
-      }
-    ]
-  },
-  {
-    "slug": "new-zealand-winter-clothing",
-    "route": "articles/new-zealand-winter-clothing/",
-    "section": "articles",
-    "title": "紐西蘭冬季怎麼穿？先把防風與分層做好",
-    "category": "旅遊",
-    "summary": "用簡單分層概念準備溫差、風與短暫降雨，不把行李塞滿厚重單品。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "旅遊編輯部",
-    "heroImage": null,
-    "tags": [
-      "紐西蘭",
-      "冬季",
-      "行李"
-    ],
-    "contentType": "useful",
-    "relatedArticles": [
-      "alishan-stay-areas-guide"
-    ],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "冬季行李可以先想成三層：貼身排汗層、保暖中層，以及能擋風與短暫降雨的外層。行程中若會從室內移動到湖邊、山區或開闊地，方便穿脫通常比只帶一件非常厚的外套更實用。"
-      },
-      {
-        "type": "heading",
-        "text": "出發前再看地點與預報"
-      },
-      {
-        "type": "paragraph",
-        "text": "紐西蘭南北距離長，同一天在不同地區的體感可能差很多。請依實際城市、海拔、活動強度與出發前的官方天氣預報調整。"
-      },
-      {
-        "type": "list",
-        "items": [
-          "外層優先確認防風性",
-          "鞋襪預留遇濕後替換的方案",
-          "帽子與手套可用小體積補足保暖",
-          "不要把單一城市的天氣套用到整段旅程"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "alishan-stay-areas-guide",
-    "route": "articles/alishan-stay-areas-guide/",
-    "section": "articles",
-    "title": "阿里山住宿怎麼選？先分清楚住宿區域與車程",
-    "category": "旅遊",
-    "summary": "先分清森林遊樂區、奮起湖／石棹、公路沿線與嘉義市區，再比較交通方式與實際車程。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "旅遊編輯部",
-    "heroImage": null,
-    "tags": [
-      "阿里山",
-      "住宿",
-      "交通"
-    ],
-    "contentType": "useful",
-    "relatedArticles": [
-      "new-zealand-winter-clothing"
-    ],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "搜尋阿里山住宿時，頁面常把不同山區與市區都寫成「阿里山附近」。訂房前應先確認住宿所在區域、抵達方式，以及隔天要前往的活動地點。"
-      },
-      {
-        "type": "heading",
-        "text": "先看區域，再看房型"
-      },
-      {
-        "type": "list",
-        "items": [
-          "森林遊樂區內：適合想減少清晨移動時間的旅客",
-          "奮起湖、石棹與公路沿線：住宿選擇較分散，需確認接駁或自駕車程",
-          "嘉義市區：交通與餐飲方便，但往返山區需要預留完整移動時間",
-          "山區地圖上的短距離，不等於城市道路的短車程"
-        ]
-      },
-      {
-        "type": "note",
-        "text": "實際路況、接駁與營業資訊可能變動，訂房前仍應向住宿方與交通單位確認。"
       }
     ]
   },
@@ -1275,54 +1256,819 @@
     ]
   },
   {
-    "slug": "marine-aquarium-beginner-guide",
-    "route": "articles/marine-aquarium-beginner-guide/",
+    "slug": "home-is-a-feeling",
+    "route": "articles/home-is-a-feeling/",
     "section": "articles",
-    "title": "海水缸新手入門：先養水，再養魚",
-    "category": "生活與動物",
-    "summary": "從缸體、海鹽、比重、循環到入魚節奏，先把最容易出事的地方整理清楚。",
+    "title": "家不是一個地方，而是一種回到家裡的感覺",
+    "category": "家庭",
+    "summary": "有些地方叫住處，有些住處讓你想回去。",
     "publishedDate": "2026-07-16",
     "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "家庭",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "有人說家不是一個地方，而是一種感覺。這句話很有道理，因為當你回到家時，通常確實會有回到家的感覺。"
+      },
+      {
+        "type": "heading",
+        "text": "那些讓人知道自己回家了的小事"
+      },
+      {
+        "type": "list",
+        "items": [
+          "門鎖轉開的聲音",
+          "冰箱裡那盒不知道誰留下的東西",
+          "總是找不到另一隻的室內拖鞋",
+          "一坐下就不想再站起來的椅子"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "真正讓人想回去的，不一定是房子多漂亮，而是你知道裡面的東西就算亂，也亂得很熟悉。"
+      },
+      {
+        "type": "note",
+        "text": "家可以是一個地方，也可以是一群人；有時候兩者剛好都在同一個地址。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "meeting-english-words-examples"
+    ],
+    "slug": "meeting-too-long-because-not-ended",
+    "route": "articles/meeting-too-long-because-not-ended/",
+    "section": "articles",
+    "title": "會議開太久，可能是因為會議還沒有結束",
+    "category": "職場",
+    "summary": "沒有結束的會議通常還在進行；想讓它變短，可以先決定今天到底要決定什麼。",
+    "publishedDate": "2021-11-30",
+    "updatedDate": "2021-11-30",
+    "author": "職場編輯部",
+    "tags": [
+      "會議",
+      "職場",
+      "效率"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "會議超過一小時的人，通常已經開會超過六十分鐘。這不是管理學的新發現，而是時間在會議室裡仍然會繼續前進。"
+      },
+      {
+        "type": "heading",
+        "text": "沒有結論，常見特徵是尚未得出結論"
+      },
+      {
+        "type": "paragraph",
+        "text": "有人補充背景、有人回顧上次會議、有人提出下一次再討論。當大家都在說話，但沒有人知道今天要決定什麼，會議自然很難知道何時已經完成。"
+      },
+      {
+        "type": "paragraph",
+        "text": "想提早結束會議，最直接的方法之一是結束會議。但在那之前，最好先讓結束不只是主持人突然關掉視訊。"
+      },
+      {
+        "type": "heading",
+        "text": "最後提供一點真的有用的"
+      },
+      {
+        "type": "list",
+        "items": [
+          "會前寫清楚 agenda 與需要決定的問題",
+          "為每個決策指定最後負責人",
+          "把延伸討論移出本次會議，不讓每個問題都長出下一個問題",
+          "結束前記錄結論、待辦、負責人與期限"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "會議結束以後，會議就不再繼續。若還要再開，那會是另一場會議。"
+      }
+    ]
+  },
+  {
+    "slug": "typhoon-closure-notice-20260711",
+    "route": "news/typhoon-closure-notice-20260711/",
+    "section": "news",
+    "title": "2026年7月11日颱風停班停課資訊：請以官方公告為準",
+    "category": "生活公告",
+    "summary": "停班停課由各地方政府依法決定，轉傳截圖前先核對發布時間與官方來源。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "即時資訊組",
+    "heroImage": null,
+    "tags": [
+      "颱風",
+      "停班停課",
+      "公告"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "note",
+        "text": "本頁為資訊辨識說明，不代替行政院人事行政總處或地方政府公告。"
+      },
+      {
+        "type": "paragraph",
+        "text": "颱風期間，停班停課資訊可能因縣市、行政區與發布時段不同而更新。請直接查看行政院人事行政總處的天然災害停止上班及上課情形，並搭配所在地縣市政府公告。"
+      },
+      {
+        "type": "heading",
+        "text": "收到轉傳圖先看三件事"
+      },
+      {
+        "type": "list",
+        "items": [
+          "日期是否為2026年7月11日，而不是舊圖重傳",
+          "公告對象是整個縣市，還是特定鄉鎮、學校或機關",
+          "發布單位與時間是否清楚，是否有後續修正"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "醫療、消防、交通與其他必要服務可能另有出勤規定；民間勞工的出勤與工資問題，也不應只用「有沒有放颱風假」一句話處理。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "lunchbox-room-temperature-safety"
+    ],
+    "slug": "japanese-curry-roux-storage",
+    "route": "articles/japanese-curry-roux-storage/",
+    "section": "articles",
+    "title": "日本咖哩塊開封後怎麼保存？不要連著紙盒直接塞回櫃子",
+    "category": "日料與料理",
+    "summary": "開封後先看包裝指示，做好密封、防潮與日期標記，別只靠外紙盒保護剩下的咖哩塊。",
+    "publishedDate": "2024-10-05",
+    "updatedDate": "2024-10-05",
+    "author": "美食編輯部",
+    "tags": [
+      "日本",
+      "咖哩",
+      "保存"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "從日本帶回來的咖哩塊，開封後最常見的動作是把剩下的內包裝折一折，再連著紙盒塞回櫃子。但紙盒主要負責外包裝，未必能替已開封內容物隔絕濕氣、氣味與高溫。"
+      },
+      {
+        "type": "heading",
+        "text": "先以原包裝標示為準"
+      },
+      {
+        "type": "paragraph",
+        "text": "不同產品的油脂、調味與包裝方式不同，開封後保存條件也可能不同。先看製造商對冷藏、密封與食用期限的說明；看不懂日文時，可利用包裝圖示或可靠翻譯確認，不要只憑過去習慣。"
+      },
+      {
+        "type": "heading",
+        "text": "剩下的咖哩塊這樣整理"
+      },
+      {
+        "type": "list",
+        "items": [
+          "保持手與容器乾燥，避免把水分帶入",
+          "以密封容器或密封袋隔絕氣味與濕氣",
+          "標記開封日期，先使用較早開封的份量",
+          "若出現異味、變質或包裝異常，不勉強使用"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "把咖哩煮好後，又是另一套熟食保存問題。應儘快以合適方式降溫、冷藏並充分復熱，不要因為香料味重就認為放久也沒關係。"
+      }
+    ]
+  },
+  {
+    "slug": "hotel-platform-compare-trick",
+    "route": "articles/hotel-platform-compare-trick/",
+    "section": "articles",
+    "title": "訂飯店只看一個網站就虧了？住宿比價前先知道這件事",
+    "category": "旅遊",
+    "summary": "訂房平台多、房型也多，別忘了確認價格是否為你看到的那個價格。",
+    "publishedDate": "2026-10-14",
+    "updatedDate": "2026-10-14",
+    "author": "旅遊編輯部",
+    "heroImage": null,
+    "tags": [
+      "住宿",
+      "訂房平台",
+      "旅遊攻略"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [
+      "travel-save-money-five-obvious-tips",
+      "new-zealand-winter-clothing"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "準備出國時，除了機票，住宿也是不少人關心的重點。同樣是睡一晚，有的飯店貴、有的飯店便宜，甚至同一家飯店在不同網站上，看到的價格也不一定一樣。"
+      },
+      {
+        "type": "heading",
+        "text": "第一步：打開不只一個訂房平台"
+      },
+      {
+        "type": "paragraph",
+        "text": "如果只看一個網站，你知道的就是那一個網站的價格；多看幾個網站，才有機會知道其他網站的價格。這是許多精打細算旅客最常提到的方法。"
+      },
+      {
+        "type": "heading",
+        "text": "第二步：看清楚自己訂的是哪一間房"
+      },
+      {
+        "type": "paragraph",
+        "text": "不同房型、不同早餐條件或不同取消規則，價格自然可能有所差異。當你發現某間房特別便宜，不妨再看一下，確認它是不是你真正想住的那間。"
+      },
+      {
+        "type": "heading",
+        "text": "第三步：市中心好還是郊區好？"
+      },
+      {
+        "type": "paragraph",
+        "text": "喜歡熱鬧的人可能比較喜歡市中心，喜歡安靜的人也可能對郊區有好感。市中心不一定最貴，郊區也不是每一天都最便宜，關鍵還是找到適合自己的位置。"
+      },
+      {
+        "type": "heading",
+        "text": "最後別忘了：房間是拿來住的"
+      },
+      {
+        "type": "paragraph",
+        "text": "訂好之後，真正重要的還是入住的體驗。畢竟一間再便宜的房間，如果不是你想住的地方，那麼它仍然只是一間價格很便宜的房間。"
+      },
+      {
+        "type": "note",
+        "text": "價格比較時仍要確認稅費、幣別、入住條件及是否可取消。"
+      }
+    ]
+  },
+  {
+    "slug": "simple-happiness",
+    "route": "articles/simple-happiness/",
+    "section": "articles",
+    "title": "幸福其實很簡單，複雜的是把簡單說得很複雜",
+    "category": "心靈",
+    "summary": "當事情不複雜時，它通常比較簡單。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "心靈",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "幸福其實很簡單，複雜的是把簡單說得很複雜。為了說明這件事，我們需要先用一段比較複雜的方式討論簡單。"
+      },
+      {
+        "type": "heading",
+        "text": "第一步：先理解什麼叫簡單"
+      },
+      {
+        "type": "paragraph",
+        "text": "簡單通常指不複雜，但不複雜不一定很容易；容易也不一定很簡單。當你開始分辨這些差別時，原本簡單的事情就會開始變得比較複雜。"
+      },
+      {
+        "type": "heading",
+        "text": "第二步：把複雜放回簡單裡"
+      },
+      {
+        "type": "paragraph",
+        "text": "有人喝到一杯剛好的水就很幸福，有人需要一套完整的方法論才能確認自己正在幸福。兩者都可以，差別只是前者已經喝完水。"
+      },
+      {
+        "type": "note",
+        "text": "幸福可能很簡單；這篇文章主要負責把它說得比較長。"
+      }
+    ]
+  },
+  {
+    "slug": "local-care-politician-press-release",
+    "route": "news/local-care-politician-press-release/",
+    "section": "news",
+    "title": "林議員關懷地方建設：傾聽鄉親需求，持續為幸福市打拚",
+    "category": "地方政治",
+    "summary": "會勘、握手、聽取陳情與要求局處研議，一篇標準地方關懷公關稿。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "地方中心",
+    "heroImage": null,
+    "tags": [
+      "地方政治",
+      "會勘",
+      "新聞稿"
+    ],
+    "contentType": "sponsored",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "note",
+        "text": "文中人物、地點與機關均為虛構。"
+      },
+      {
+        "type": "paragraph",
+        "text": "幸福市議員林家宏今日前往東安里關心排水、道路照明與長者共餐空間，並與里長、居民及相關局處現場交換意見。林家宏表示，地方建設沒有小事，民眾每天走的路、看得到的燈、下雨會不會積水，都是市民最直接的感受。"
+      },
+      {
+        "type": "paragraph",
+        "text": "針對居民反映巷道路面不平與夜間照明不足，林家宏要求相關單位儘速盤點，並在兼顧施工品質與交通安全的前提下提出改善方案。"
+      },
+      {
+        "type": "heading",
+        "text": "傾聽基層，讓建設更貼近生活"
+      },
+      {
+        "type": "paragraph",
+        "text": "林家宏強調，未來將持續走訪各里，整合民意並追蹤辦理進度，讓每一項建設真正回應地方需求。"
+      },
+      {
+        "type": "note",
+        "text": "本文為公關稿體裁示範，不代表幸福地球背書任何政治人物。"
+      }
+    ]
+  },
+  {
+    "slug": "pet-emergency-go-bag",
+    "route": "articles/pet-emergency-go-bag/",
+    "section": "articles",
+    "title": "地震、颱風來之前：寵物避難包要放什麼？",
+    "category": "生活與動物",
+    "summary": "從糧食、飲水、外出籠到辨識資料，先整理好犬貓的緊急撤離用品與安置計畫。",
+    "publishedDate": "2026-12-24",
+    "updatedDate": "2026-12-24",
     "author": "生活編輯部",
     "heroImage": null,
     "tags": [
-      "海水缸",
-      "養魚",
-      "新手"
+      "寵物",
+      "狗狗",
+      "貓咪",
+      "防災",
+      "生活清單"
     ],
     "contentType": "useful",
     "relatedArticles": [
+      "dog-walk-checklist",
+      "cat-carrier-training",
+      "pet-sitter-handover-checklist",
       "why-we-understand-dogs"
     ],
     "content": [
       {
         "type": "paragraph",
-        "text": "海水缸最常見的失敗，不是設備不夠昂貴，而是太快放魚。新缸需要時間建立能處理含氮廢物的菌相；水看起來透明，不代表氨與亞硝酸鹽已經安全。"
+        "text": "家裡有寵物，防災包就不能只有人的物品。地震、颱風或其他緊急情況發生時，臨時找外出籠、飼料和獸醫資料，往往比平常困難。可以先把必要用品集中在容易拿取的位置。"
       },
       {
         "type": "heading",
-        "text": "開缸前先準備"
+        "text": "寵物避難用品清單"
       },
       {
         "type": "list",
         "items": [
-          "確認缸體、過濾、加溫或冷卻與造流設備能穩定運作",
-          "使用海水專用鹽，不用食鹽代替",
-          "用比重計或折射計確認鹽度，並維持穩定溫度",
-          "先完成循環與水質測試，再考慮第一批生物"
+          "平常吃的食物與數日所需飲水，分裝密封並寫上日期；另備容器、開罐器（若需要）。",
+          "牢固外出籠或牽繩、胸背帶，確認每隻動物都有可安全運送的方式。",
+          "便袋、尿布墊、垃圾袋；貓咪另備便攜式貓砂盆與貓砂。",
+          "常規藥物與獸醫指示、醫療和疫苗紀錄副本、防水收納袋。",
+          "寵物近照、晶片資料、飼主與備用聯絡人電話。",
+          "熟悉的小毯子或玩具，以及依個別動物需求準備的其他用品。"
         ]
       },
       {
         "type": "heading",
-        "text": "第一批魚不要一次放滿"
+        "text": "先找可以一起撤離的地方"
       },
       {
         "type": "paragraph",
-        "text": "循環完成後也要少量、分批加入，並觀察呼吸、食慾、體表與水質。新魚入缸前應做溫度與鹽度適應；不同來源的生物不宜把袋水直接倒進主缸。"
+        "text": "不要等到需要離開才查動物是否能進入避難處所。先了解住家附近的避難資訊、可接受寵物的安置地點，以及親友是否能協助。也可以與可信任的家人或鄰居約定自己不在家時的協助方式。各地避難處所的寵物規定可能不同，撤離時依當地防災指示行動。"
+      },
+      {
+        "type": "heading",
+        "text": "不用把所有東西塞在同一袋"
+      },
+      {
+        "type": "paragraph",
+        "text": "家中可多備一些日常糧水，撤離包則以自己真的能帶著走為原則。外出籠放在容易拿取的位置，平時教動物熟悉外出籠。定期檢查食物效期、聯絡資料與扣具，飼料或藥物有更改時同步更新。"
       },
       {
         "type": "note",
-        "text": "缸內若出現魚隻急促喘氣、側躺、集體浮頭或氨／亞硝酸鹽升高，先停止餵食、加強溶氧並依水質狀況處理。不要靠大量添加不明藥劑掩蓋問題。"
+        "text": "參考資料：美國 FEMA 防災資訊 Ready.gov，Prepare Your Pets for Disasters。https://www.ready.gov/pets"
+      }
+    ]
+  },
+  {
+    "slug": "drunk-and-drug-impaired-driving",
+    "route": "news/drunk-and-drug-impaired-driving/",
+    "section": "news",
+    "title": "酒駕、毒駕不是運氣問題：反應變慢之前，你通常不會先知道",
+    "category": "社會與交通",
+    "summary": "酒精、藥物與毒品都可能破壞判斷、注意力與反應，最安全的選項是不開車。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "社會編輯部",
+    "heroImage": null,
+    "tags": [
+      "酒駕",
+      "毒駕",
+      "交通安全"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "駕駛人常高估自己「還很清醒」。酒精可能降低抑制與風險判斷；部分毒品、鎮靜藥物或混合使用，也可能造成注意力不集中、視覺判斷異常、嗜睡或衝動。"
+      },
+      {
+        "type": "heading",
+        "text": "不要用這些方法自我測試"
+      },
+      {
+        "type": "list",
+        "items": [
+          "喝咖啡、洗冷水澡不會讓酒精立刻消失",
+          "走直線成功不代表可以安全駕駛",
+          "睡一下不代表體內酒精或藥物作用已經結束",
+          "沒有被攔過，不代表之前的駕駛是安全的"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "出門前就決定回家方式"
+      },
+      {
+        "type": "list",
+        "items": [
+          "指定完全不飲酒、不使用影響駕駛物質的駕駛",
+          "搭乘大眾運輸、計程車或合法代駕",
+          "把車留在原地，隔天再處理",
+          "服用處方藥時先看標示並詢問醫師或藥師是否影響駕駛"
+        ]
+      },
+      {
+        "type": "note",
+        "text": "酒駕與毒駕涉及刑事、行政與民事責任，實際規定可能修正；請以現行法規與主管機關公告為準。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "japanese-storage-boxes-create-more-boxes"
+    ],
+    "slug": "japan-drugstore-shopping-list-sponsored",
+    "route": "articles/japan-drugstore-shopping-list-sponsored/",
+    "section": "articles",
+    "title": "日本藥妝店買什麼？先把清單分成需要、想要與被包裝吸引",
+    "category": "日本購物",
+    "summary": "走進藥妝店以前先分好清單，避免把促銷標示、熱門排行與真正需要混在一起。",
+    "publishedDate": "2026-04-17",
+    "updatedDate": "2026-04-17",
+    "author": "消費編輯部",
+    "tags": [
+      "日本",
+      "藥妝",
+      "購物"
+    ],
+    "contentType": "sponsored",
+    "content": [
+      {
+        "type": "note",
+        "text": "本文含商業合作內容；不提供藥品、保健品或醫療療效推薦。"
+      },
+      {
+        "type": "paragraph",
+        "text": "藥妝店的燈光、陳列、排行貼紙與組合價，很容易讓原本只想買一樣東西的人，最後提著一整袋回飯店。真正能控制預算的方法，不是進店後一直算折扣，而是先把清單分成三層。"
+      },
+      {
+        "type": "heading",
+        "text": "先分成三張清單"
+      },
+      {
+        "type": "list",
+        "items": [
+          "需要：已經確認用途、數量與使用方式的日用品",
+          "想要：有興趣，但價格不合適就可以放回去的東西",
+          "被包裝吸引：只是當下覺得可愛、熱門或看起來很厲害"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "購買前仍要看成分、標示、有效期限與攜帶限制。看不懂用途的產品，不要因為「日本限定」就假設適合自己；需要醫療判斷的問題，應詢問合格專業人員。"
+      },
+      {
+        "type": "heading",
+        "text": "最後再看行李空間"
+      },
+      {
+        "type": "paragraph",
+        "text": "同一類用品先確認家裡還剩多少，也別把液體、易碎品與需要特別保存的商品全塞進同一袋。清單的作用不是禁止購物，而是讓你知道這一刻買的是需要，還是氣氛。"
+      }
+    ]
+  },
+  {
+    "slug": "quality-life-small-habits",
+    "route": "articles/quality-life-small-habits/",
+    "section": "articles",
+    "title": "生活品質，往往藏在每天都會做的事情裡",
+    "category": "生活",
+    "summary": "把日常做好，日常就會變成被做好的日常。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "生活",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "生活品質，往往藏在每天都會做的事情裡。因為每天不會做的事情，通常比較難每天影響生活。"
+      },
+      {
+        "type": "heading",
+        "text": "三個微小到幾乎看不見的改變"
+      },
+      {
+        "type": "list",
+        "items": [
+          "杯子用完就洗，下一次就會有一個洗過的杯子。",
+          "垃圾滿了就丟，垃圾桶裡的垃圾就會減少。",
+          "燈不用時關掉，關掉的燈通常就不會亮。"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "真正的生活品質，不一定是昂貴用品，也可能只是不用在需要剪東西時找剪刀找十分鐘。"
+      },
+      {
+        "type": "note",
+        "text": "改善日常很有效，但前提是你真的去做，而不是只把文章存起來。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "new-zealand-winter-clothing"
+    ],
+    "slug": "iceland-windproof-before-umbrella",
+    "route": "articles/iceland-windproof-before-umbrella/",
+    "section": "articles",
+    "title": "去冰島帶傘之前，先確認外套到底能不能擋風",
+    "category": "冰島旅遊",
+    "summary": "冰島行李先處理防風、防潑水與分層，並讓穿著跟著地區、季節和活動調整。",
+    "publishedDate": "2022-11-06",
+    "updatedDate": "2022-11-06",
+    "author": "旅遊編輯部",
+    "tags": [
+      "冰島",
+      "防風",
+      "穿搭"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "冰島的體感不只由溫度決定。風、降水、停留時間和你是在市區走路、瀑布旁停留，還是長時間戶外活動，都會改變同一件外套的表現。"
+      },
+      {
+        "type": "heading",
+        "text": "先處理外層，再堆厚度"
+      },
+      {
+        "type": "list",
+        "items": [
+          "貼身層保持乾爽，避免流汗後一直濕著",
+          "中層依活動量保暖，方便穿脫",
+          "外層重視防風，並依行程準備防潑水或防水能力",
+          "鞋襪、帽子與手套也要能應付風與濕氣"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "傘在某些城市短程仍可能有用，但風大時不好控制，也不能取代防風外套。出發前與每天上路前，都應查看當地天氣、道路與安全資訊，必要時調整行程。"
+      },
+      {
+        "type": "note",
+        "text": "本文不提供即時天氣，也不保證任何季節一定晴朗或寒冷。高地、海岸、市區與自駕行程所需裝備可能不同。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [],
+    "slug": "cash-job-scam-mule-warning",
+    "route": "articles/cash-job-scam-mule-warning/",
+    "section": "articles",
+    "title": "急徵現金工讀、當日領薪：看到這幾種工作內容先停一下",
+    "category": "防詐與職場",
+    "summary": "工作只談快速現領，卻不肯說清楚雇主、地點與任務，可能不是普通的臨時工。",
+    "publishedDate": "2020-08-19",
+    "updatedDate": "2020-08-19",
+    "author": "生活安全編輯部",
+    "tags": [
+      "求職",
+      "詐騙",
+      "打工"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "「免經驗、快速錄取、當日現領」不一定都是詐騙，但如果徵才內容只強調錢，卻故意說不清楚公司、工作地點、負責人與實際任務，就應先停下來查證。"
+      },
+      {
+        "type": "heading",
+        "text": "這些要求不要當成普通跑腿"
+      },
+      {
+        "type": "list",
+        "items": [
+          "代收、代領或轉交來源不明的物品",
+          "提供自己的帳戶、提款卡、密碼或驗證資料",
+          "替陌生人處理金流，或依指示把東西交給下一個人",
+          "要求刪除對話、隱瞞雇主身分，或拒絕提供正式工作資訊"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "有人一開始並不知道自己在整條鏈裡扮演什麼角色。一名年輕人最初被告知只需要幫忙拿東西，直到第二次才發現事情不是普通跑腿。「只幫一次」仍可能留下身分、對話紀錄或法律風險。"
+      },
+      {
+        "type": "heading",
+        "text": "先保存，再求助"
+      },
+      {
+        "type": "paragraph",
+        "text": "不要繼續依可疑指示行動，也不要為了證明自己沒問題而私下對質。保存徵才頁面、帳號與對話，向可信任成人、警方、正式反詐或勞政管道求助；若已交出帳戶或證件資料，應儘快向相關機構說明。"
+      }
+    ]
+  },
+  {
+    "slug": "why-we-understand-dogs",
+    "route": "articles/why-we-understand-dogs/",
+    "section": "articles",
+    "title": "狗狗不會說話，為什麼人仍能理解牠？",
+    "category": "生活與動物",
+    "summary": "語言不是理解的唯一入口；姿勢、視線、距離與長期相處也會形成共同線索。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "狗狗",
+      "動物溝通",
+      "生活"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "new-zealand-winter-clothing"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "人和熟悉的狗狗相處時，會逐漸記住牠看向哪裡、身體有多緊繃、尾巴與耳朵怎麼動，以及牠會在什麼情境靠近或退開。這些線索合在一起，就像一套不必說出口的共同語彙。"
+      },
+      {
+        "type": "heading",
+        "text": "理解來自反覆校正"
+      },
+      {
+        "type": "paragraph",
+        "text": "我們不一定每次都猜對，但會從後續反應修正判斷。長期相處的人之所以看起來特別懂自己的動物，通常不是讀心，而是累積了大量微小而具體的經驗。"
+      },
+      {
+        "type": "note",
+        "text": "突然出現的疼痛、喘氣、食慾改變或異常退縮，仍應交由合格獸醫評估，不要只靠直覺。"
+      }
+    ]
+  },
+  {
+    "slug": "business-class-is-it-worth-it",
+    "route": "articles/business-class-is-it-worth-it/",
+    "section": "articles",
+    "title": "商務艙真的只能有錢人才搭？聰明買票之前，先想清楚這件事",
+    "category": "旅遊",
+    "summary": "舒適度、票價與轉機次數都能比較；想搭商務艙，最重要的是知道自己想不想搭。",
+    "publishedDate": "2026-10-14",
+    "updatedDate": "2026-10-14",
+    "author": "旅遊編輯部",
+    "heroImage": null,
+    "tags": [
+      "商務艙",
+      "航空旅行",
+      "機票"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [
+      "flight-booking-three-secrets",
+      "red-eye-flight-night-secret"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "說到商務艙，很多人第一個想到的就是舒服，第二個想到的則是價格。但你知道嗎？同樣叫商務艙，不同航線、不同日期、不同航空公司，實際售價可能不一樣。"
+      },
+      {
+        "type": "heading",
+        "text": "商務艙與經濟艙，最大的不同是什麼？"
+      },
+      {
+        "type": "paragraph",
+        "text": "商務艙通常提供不同的座位與服務安排，價格也可能高於經濟艙。對重視飛行舒適度的人來說，這些差異可能很重要；對只想抵達目的地的人來說，經濟艙也可能已經足夠。"
+      },
+      {
+        "type": "heading",
+        "text": "買票前可以先比較"
+      },
+      {
+        "type": "paragraph",
+        "text": "如果你想搭商務艙，不妨先看看商務艙票價，再看看經濟艙票價。兩個數字放在一起，就能知道這一次究竟差多少錢。"
+      },
+      {
+        "type": "heading",
+        "text": "轉機多一點，真的值得嗎？"
+      },
+      {
+        "type": "paragraph",
+        "text": "有些航線需要轉機，有些航線可能比較直接。如果轉機次數增加，就需要多花時間在途中；如果不想轉機，也可以尋找比較符合需求的航班。"
+      },
+      {
+        "type": "heading",
+        "text": "最終答案，還是要問自己"
+      },
+      {
+        "type": "paragraph",
+        "text": "想省錢的人可以選擇便宜的方案，想舒服的人則可能更願意花錢。真正的聰明，不一定是買最貴或最便宜，而是買到自己願意買的票。"
+      },
+      {
+        "type": "note",
+        "text": "不同票種的退改規則、實際艙等和機場銜接方式可能不同，不能只看宣傳價格。"
+      }
+    ]
+  },
+  {
+    "slug": "silent-people-understand-most",
+    "route": "articles/silent-people-understand-most/",
+    "section": "articles",
+    "title": "真正懂你的人，往往什麼都不說",
+    "category": "心靈",
+    "summary": "不說話可能是理解，也可能只是沒有話要說。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "心靈",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "真正懂你的人，往往什麼都不說。也有些人什麼都不說，是因為他真的不知道要說什麼。"
+      },
+      {
+        "type": "heading",
+        "text": "沉默有很多種"
+      },
+      {
+        "type": "paragraph",
+        "text": "有人沉默是陪伴，有人沉默是疲累，有人沉默是尊重，也有人沉默是正在看手機。外表都很安靜，內在原因可能差很多。"
+      },
+      {
+        "type": "paragraph",
+        "text": "所以不要只因為一個人沒有說話，就立刻認定他已經看透你的人生。也可能他只是沒有聽清楚。"
+      },
+      {
+        "type": "note",
+        "text": "懂不懂一個人，通常要看長期回應，而不是單次沉默。"
       }
     ]
   },
@@ -1377,259 +2123,1024 @@
     ]
   },
   {
-    "slug": "typhoon-closure-notice-20260711",
-    "route": "news/typhoon-closure-notice-20260711/",
-    "section": "news",
-    "title": "2026年7月11日颱風停班停課資訊：請以官方公告為準",
-    "category": "生活公告",
-    "summary": "停班停課由各地方政府依法決定，轉傳截圖前先核對發布時間與官方來源。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "即時資訊組",
     "heroImage": null,
+    "relatedArticles": [
+      "japan-supermarket-discount-sticker"
+    ],
+    "slug": "japan-onigiri-wrapper-guide",
+    "route": "articles/japan-onigiri-wrapper-guide/",
+    "section": "articles",
+    "title": "日本便利商店飯糰包裝怎麼拆？先不要一次把塑膠全撕掉",
+    "category": "日本美食",
+    "summary": "海苔與飯分開的三段式包裝，照著 1、2、3 拆，通常比整包剝開更容易成功。",
+    "publishedDate": "2019-09-26",
+    "updatedDate": "2019-09-26",
+    "author": "旅遊編輯部",
     "tags": [
-      "颱風",
-      "停班停課",
-      "公告"
+      "日本",
+      "便利商店",
+      "飯糰"
     ],
     "contentType": "useful",
-    "relatedArticles": [],
     "content": [
       {
-        "type": "note",
-        "text": "本頁為資訊辨識說明，不代替行政院人事行政總處或地方政府公告。"
-      },
-      {
         "type": "paragraph",
-        "text": "颱風期間，停班停課資訊可能因縣市、行政區與發布時段不同而更新。請直接查看行政院人事行政總處的天然災害停止上班及上課情形，並搭配所在地縣市政府公告。"
+        "text": "第一次拆日本便利商店飯糰，很容易看到一條線就一路撕到底，最後海苔留在塑膠裡，飯則握在手上。包裝上的 1、2、3 通常不是商品排名，而是拆封順序。"
       },
       {
         "type": "heading",
-        "text": "收到轉傳圖先看三件事"
+        "text": "常見三段式包裝"
       },
       {
         "type": "list",
         "items": [
-          "日期是否為2026年7月11日，而不是舊圖重傳",
-          "公告對象是整個縣市，還是特定鄉鎮、學校或機關",
-          "發布單位與時間是否清楚，是否有後續修正"
+          "先沿著標示 1 的中線撕開，繞過飯糰底部",
+          "依標示抽出一側塑膠，再抽出另一側",
+          "讓外層海苔包回飯糰表面，再開始吃"
         ]
       },
       {
         "type": "paragraph",
-        "text": "醫療、消防、交通與其他必要服務可能另有出勤規定；民間勞工的出勤與工資問題，也不應只用「有沒有放颱風假」一句話處理。"
+        "text": "動作不需要快，也不要一開始把整張塑膠攤平。海苔和飯原本被不同塑膠層隔開，就是為了在拆封前減少海苔受潮。"
+      },
+      {
+        "type": "note",
+        "text": "飯糰包裝不只一種。圓形、手卷、已包上海苔或特殊造型商品，應直接看包裝箭頭與圖示，不必硬套三段式方法。"
       }
     ]
   },
   {
-    "slug": "taiwanese-fried-chicken-hidden-combos",
-    "route": "articles/taiwanese-fried-chicken-hidden-combos/",
+    "slug": "alishan-stay-areas-guide",
+    "route": "articles/alishan-stay-areas-guide/",
     "section": "articles",
-    "title": "鹽酥雞隱藏吃法：不是全部加辣就叫會吃",
-    "category": "美食",
-    "summary": "九層塔、蒜片、酸菜、胡椒與甜辣醬，搭配得好比一直加料更重要。",
+    "title": "阿里山住宿怎麼選？先分清楚住宿區域與車程",
+    "category": "旅遊",
+    "summary": "先分清森林遊樂區、奮起湖／石棹、公路沿線與嘉義市區，再比較交通方式與實際車程。",
     "publishedDate": "2026-07-16",
     "updatedDate": "2026-07-16",
-    "author": "美食編輯部",
+    "author": "旅遊編輯部",
     "heroImage": null,
     "tags": [
-      "鹽酥雞",
-      "宵夜",
-      "搭配"
+      "阿里山",
+      "住宿",
+      "交通"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "new-zealand-winter-clothing"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "搜尋阿里山住宿時，頁面常把不同山區與市區都寫成「阿里山附近」。訂房前應先確認住宿所在區域、抵達方式，以及隔天要前往的活動地點。"
+      },
+      {
+        "type": "heading",
+        "text": "先看區域，再看房型"
+      },
+      {
+        "type": "list",
+        "items": [
+          "森林遊樂區內：適合想減少清晨移動時間的旅客",
+          "奮起湖、石棹與公路沿線：住宿選擇較分散，需確認接駁或自駕車程",
+          "嘉義市區：交通與餐飲方便，但往返山區需要預留完整移動時間",
+          "山區地圖上的短距離，不等於城市道路的短車程"
+        ]
+      },
+      {
+        "type": "note",
+        "text": "實際路況、接駁與營業資訊可能變動，訂房前仍應向住宿方與交通單位確認。"
+      }
+    ]
+  },
+  {
+    "slug": "after-thirty-realizations",
+    "route": "articles/after-thirty-realizations/",
+    "section": "articles",
+    "title": "三十歲以後才懂的五件事，看完沉默了",
+    "category": "生活",
+    "summary": "年紀增加後，人通常會比以前多活幾年。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "生活",
+      "人生",
+      "熱門"
     ],
     "contentType": "clickbait-but-mostly-true",
     "relatedArticles": [],
     "content": [
       {
         "type": "paragraph",
-        "text": "鹽酥雞的樂趣不只在主角。真正讓整袋味道有層次的，常是九層塔、蒜片、洋蔥、酸菜與不同粉料。"
+        "text": "三十歲以後，有些事情會突然變得很清楚，主要是因為你已經活到三十歲以後。"
       },
       {
         "type": "heading",
-        "text": "四種不容易失手的搭法"
+        "text": "五件很多人早就知道，但三十歲後還是會再知道一次的事"
       },
       {
         "type": "list",
         "items": [
-          "雞肉＋四季豆＋甜不辣：油香、脆感與澱粉感比較平衡",
-          "魷魚＋杏鮑菇＋九層塔：香氣重，但不會全部都是肉",
-          "米血＋豆干＋酸菜：適合喜歡鹹香、嚼感的人",
-          "雞皮＋玉米筍＋蒜片：用清甜配高油脂，吃到後段比較不膩"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "粉不要每一種都全加"
-      },
-      {
-        "type": "paragraph",
-        "text": "胡椒鹽、辣粉、梅粉與孜然會互相搶味。第一次點新店，先選一到兩種主調，才吃得出店家的炸功與原味。"
-      },
-      {
-        "type": "note",
-        "text": "炸物適合偶爾吃；有吞嚥困難、牙口問題或需限制油鹽者，應依個人狀況調整。"
-      }
-    ]
-  },
-  {
-    "slug": "meeting-english-words-examples",
-    "route": "articles/meeting-english-words-examples/",
-    "section": "articles",
-    "title": "會議英文常用單字與例句：從開場到收尾都用得到",
-    "category": "職場與學習",
-    "summary": "整理 agenda、clarify、follow up 等高頻詞，附上不過度正式的實用例句。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "職場編輯部",
-    "heroImage": null,
-    "tags": [
-      "英文",
-      "會議",
-      "職場"
-    ],
-    "contentType": "useful",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "heading",
-        "text": "開場與議程"
-      },
-      {
-        "type": "list",
-        "items": [
-          "agenda 議程：Let’s go through today’s agenda first.",
-          "objective 目標：The main objective of this meeting is to confirm the launch date.",
-          "update 進度更新：Could you give us a quick update?"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "討論與確認"
-      },
-      {
-        "type": "list",
-        "items": [
-          "clarify 釐清：Could you clarify what you mean by “ready”?",
-          "concern 顧慮：My main concern is the delivery timeline.",
-          "option 選項：We have two practical options.",
-          "agree on 達成共識：Can we agree on the next step today?"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "收尾與追蹤"
-      },
-      {
-        "type": "list",
-        "items": [
-          "action item 待辦事項：Let’s review the action items before we finish.",
-          "follow up 後續追蹤：I’ll follow up by email tomorrow.",
-          "deadline 截止日：The deadline is Friday afternoon.",
-          "minutes 會議紀錄：I’ll share the meeting minutes after the call."
+          "時間會過去，而且過去之後就已經過去了。",
+          "昨天比今天早一天，明天則通常比今天晚一天。",
+          "熬夜會累，但早睡時你可能正在睡覺，無法享受自己早睡。",
+          "存款要先存才會有，花掉之後通常就會變少。",
+          "看完這五點之後，你的人生已經比剛開始看時多過了幾十秒。"
         ]
       },
       {
         "type": "note",
-        "text": "會議英文的重點是清楚，不是把每句話變得很長。先說結論，再補原因與下一步，通常比堆疊艱深單字有效。"
+        "text": "沉默不一定是被說中，也可能只是不知道要回什麼。"
       }
     ]
   },
   {
-    "slug": "fish-bone-stuck-in-throat",
-    "route": "articles/fish-bone-stuck-in-throat/",
-    "section": "articles",
-    "title": "魚刺卡到喉嚨怎麼辦？不要吞飯、喝醋或硬挖",
-    "category": "健康",
-    "summary": "先停止進食；若持續刺痛、吞嚥困難、流血或呼吸異常，應盡快就醫。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "健康編輯部",
     "heroImage": null,
-    "tags": [
-      "魚刺",
-      "急救",
-      "就醫"
-    ],
-    "contentType": "useful",
     "relatedArticles": [],
+    "slug": "school-nickname-bullying-boundary",
+    "route": "articles/school-nickname-bullying-boundary/",
+    "section": "articles",
+    "title": "被叫綽號只是玩笑？有些校園霸凌，連受害者都很難說清楚",
+    "category": "校園與心理",
+    "summary": "當全班只剩綽號、外貌嘲笑與「大家都這樣叫」，玩笑可能已經變成沒人負責的壓力。",
+    "publishedDate": "2018-02-06",
+    "updatedDate": "2018-02-06",
+    "author": "生活編輯部",
+    "tags": [
+      "校園",
+      "綽號",
+      "人際關係"
+    ],
+    "contentType": "mixed",
     "content": [
       {
         "type": "paragraph",
-        "text": "魚刺卡住後，最重要的是不要再用大口飯、麵包、香蕉或其他食物硬推。這可能讓魚刺扎得更深，甚至傷到咽喉或食道。喝醋也無法在短時間內安全溶解魚刺。"
+        "text": "有些綽號單獨看並不嚴重，甚至最初來自朋友間的玩笑。但當全班只用綽號、不再使用本名，還把外貌、身體特徵或家庭背景反覆變成笑點時，它的意義就可能改變。"
       },
       {
         "type": "heading",
-        "text": "可以先做什麼"
+        "text": "跟著笑，不代表真正同意"
       },
       {
-        "type": "list",
-        "items": [
-          "停止繼續吃東西",
-          "能輕鬆吐出的口中殘渣可以吐掉，不要把手或工具伸進深處亂挖",
-          "記住疼痛位置、發生時間與魚種，盡快找耳鼻喉科或急診評估"
-        ]
+        "type": "paragraph",
+        "text": "被笑的人可能一起笑、主動重複綽號，或在別人詢問時說「沒關係」。這有時是為了讓場面趕快過去，也可能是因為反對只會帶來更多注意。表面配合不能直接當成長期同意。"
+      },
+      {
+        "type": "paragraph",
+        "text": "當老師或家長詢問時，旁人常回答「大家都這樣叫」。問題正可能藏在這句話裡：沒有單一個人承認自己在欺負誰，但每個人都參與了一點，最後形成一整套沒有人願意負責的氣氛。"
       },
       {
         "type": "heading",
-        "text": "這些情況不要等"
+        "text": "判斷邊界，看的是影響"
       },
       {
-        "type": "list",
-        "items": [
-          "呼吸困難、聲音改變或大量流口水",
-          "無法吞嚥、胸口痛、頸部腫痛",
-          "吐血、持續出血或劇烈疼痛",
-          "幼兒、高齡者或無法清楚描述症狀者"
-        ]
-      },
-      {
-        "type": "note",
-        "text": "即使刺痛稍微減輕，也可能只是黏膜被刮傷，或魚刺仍停留在較深處。症狀持續時應由醫療人員檢查。"
+        "type": "paragraph",
+        "text": "可以觀察對方是否曾要求停止、是否刻意避開群體、稱呼是否只針對某個特徵，以及拒絕後是否遭到報復。最簡單的起點，是恢復使用對方希望被稱呼的名字，並讓求助不必先證明自己「真的受不了」。"
       }
     ]
   },
   {
-    "slug": "local-care-politician-press-release",
-    "route": "news/local-care-politician-press-release/",
+    "heroImage": null,
+    "relatedArticles": [
+      "japanese-curry-roux-storage"
+    ],
+    "slug": "japan-supermarket-discount-sticker",
+    "route": "articles/japan-supermarket-discount-sticker/",
+    "section": "articles",
+    "title": "日本超市晚間貼折扣，不代表買回飯店後可以放到隔天",
+    "category": "日本美食",
+    "summary": "折扣反映販售安排，不會延長保存期限；購買熟食前先看標示、冷藏條件與食用時間。",
+    "publishedDate": "2021-10-12",
+    "updatedDate": "2025-04-06",
+    "author": "旅遊編輯部",
+    "tags": [
+      "日本",
+      "超市",
+      "熟食"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "晚上逛日本超市看到熟食貼上折扣，確實很有吸引力。但折扣貼紙代表店家調整售價，不代表便當、生魚片或炸物因此多出一晚的保存時間。"
+      },
+      {
+        "type": "heading",
+        "text": "先看標示，再看折數"
+      },
+      {
+        "type": "list",
+        "items": [
+          "確認消費期限或賞味期限的標示與差別",
+          "查看商品是否需要冷藏，以及飯店是否有合適設備",
+          "估算回程、用餐與退房時間，不買明知吃不完的份量",
+          "包裝破損、溫度異常或氣味可疑時不要購買"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "不同店家、分店、日期與商品的貼標時間都可能不同，不存在「每天幾點一定半價」的通用保證。為了等更低折扣而讓冷藏熟食長時間留在不合適的環境，也不會比較省。"
+      },
+      {
+        "type": "paragraph",
+        "text": "買回飯店後應依標示保存並在合適時間食用。吃不完時，不要只因為看起來正常或聞起來沒壞，就假設隔天仍然安全。"
+      }
+    ]
+  },
+  {
+    "slug": "red-eye-flight-night-secret",
+    "route": "articles/red-eye-flight-night-secret/",
+    "section": "articles",
+    "title": "紅眼班機真的比較省？很多人直到下飛機才發現的關鍵",
+    "category": "旅遊",
+    "summary": "半夜出發、早上抵達，看似省下時間，但真正的答案和你睡不睡得著有關。",
+    "publishedDate": "2026-10-14",
+    "updatedDate": "2026-10-14",
+    "author": "旅遊編輯部",
+    "heroImage": null,
+    "tags": [
+      "紅眼班機",
+      "機票",
+      "旅行"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [
+      "flight-booking-three-secrets",
+      "hotel-platform-compare-trick"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "近年不少旅客會討論紅眼班機，尤其看到深夜出發的優惠票價時，更容易心動。可是，紅眼班機到底值不值得搭？其實每個人的答案都可能不同。"
+      },
+      {
+        "type": "heading",
+        "text": "便宜的票，真的有比較便宜"
+      },
+      {
+        "type": "paragraph",
+        "text": "如果某個深夜航班標價低於你比較的白天航班，那麼單看機票價格，它確實比較便宜。不過這不代表所有紅眼航班都一定比白天便宜。"
+      },
+      {
+        "type": "heading",
+        "text": "晚上出發，白天就能開始玩？"
+      },
+      {
+        "type": "paragraph",
+        "text": "有些人會覺得早上抵達，可以把白天留給觀光。但如果你在機上睡不著，抵達後可能會想休息。究竟是多玩了一天，還是多想睡了一天，每個人的感受不一樣。"
+      },
+      {
+        "type": "heading",
+        "text": "你能不能接受半夜去機場？"
+      },
+      {
+        "type": "paragraph",
+        "text": "要搭凌晨起飛的飛機，可能得在很晚的時間前往機場，也可能需要提前準備。對習慣早睡的人來說，這是一種挑戰；對習慣晚睡的人來說，也許只是另一個夜晚。"
+      },
+      {
+        "type": "heading",
+        "text": "最終還是回到自己"
+      },
+      {
+        "type": "paragraph",
+        "text": "所以紅眼班機值不值得搭？若你喜歡這個時間、票價也能接受，那就可以考慮；如果不喜歡，白天航班仍然值得看看。"
+      },
+      {
+        "type": "note",
+        "text": "旅行不只比較票價，也要把前後交通、住宿與休息需要算進去。"
+      }
+    ]
+  },
+  {
+    "slug": "declutter-your-life",
+    "route": "articles/declutter-your-life/",
+    "section": "articles",
+    "title": "丟掉這七樣東西，家裡就會少七樣東西",
+    "category": "生活",
+    "summary": "斷捨離最直接的效果，是物品數量下降。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "生活",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "丟掉這七樣東西，家裡就會少七樣東西。只要沒有同時買進八樣，物品總數通常會下降。"
+      },
+      {
+        "type": "heading",
+        "text": "七樣可以先檢查的東西"
+      },
+      {
+        "type": "list",
+        "items": [
+          "已經乾掉但一直捨不得丟的筆",
+          "只剩一隻、又確定不會找到另一隻的襪子",
+          "過期很久仍放在抽屜裡的優惠券",
+          "不知道是哪台機器的說明書",
+          "完全不合身卻被期待有一天會合身的衣服",
+          "留著也不會再看的空盒子",
+          "看完這篇後仍打算「改天再整理」的念頭"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "前六樣丟掉後，家裡少六樣；第七樣若也成功放下，才會完整少七樣。"
+      },
+      {
+        "type": "note",
+        "text": "證件、合約、保固資料與有保存期限要求的文件，不要因為想湊滿七樣就亂丟。"
+      }
+    ]
+  },
+  {
+    "slug": "marine-aquarium-beginner-guide",
+    "route": "articles/marine-aquarium-beginner-guide/",
+    "section": "articles",
+    "title": "海水缸新手入門：先養水，再養魚",
+    "category": "生活與動物",
+    "summary": "從缸體、海鹽、比重、循環到入魚節奏，先把最容易出事的地方整理清楚。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "海水缸",
+      "養魚",
+      "新手"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "why-we-understand-dogs"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "海水缸最常見的失敗，不是設備不夠昂貴，而是太快放魚。新缸需要時間建立能處理含氮廢物的菌相；水看起來透明，不代表氨與亞硝酸鹽已經安全。"
+      },
+      {
+        "type": "heading",
+        "text": "開缸前先準備"
+      },
+      {
+        "type": "list",
+        "items": [
+          "確認缸體、過濾、加溫或冷卻與造流設備能穩定運作",
+          "使用海水專用鹽，不用食鹽代替",
+          "用比重計或折射計確認鹽度，並維持穩定溫度",
+          "先完成循環與水質測試，再考慮第一批生物"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "第一批魚不要一次放滿"
+      },
+      {
+        "type": "paragraph",
+        "text": "循環完成後也要少量、分批加入，並觀察呼吸、食慾、體表與水質。新魚入缸前應做溫度與鹽度適應；不同來源的生物不宜把袋水直接倒進主缸。"
+      },
+      {
+        "type": "note",
+        "text": "缸內若出現魚隻急促喘氣、側躺、集體浮頭或氨／亞硝酸鹽升高，先停止餵食、加強溶氧並依水質狀況處理。不要靠大量添加不明藥劑掩蓋問題。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [],
+    "slug": "intersection-redesign-controversy-comments",
+    "route": "news/intersection-redesign-controversy-comments/",
     "section": "news",
-    "title": "林議員關懷地方建設：傾聽鄉親需求，持續為幸福市打拚",
-    "category": "地方政治",
-    "summary": "會勘、握手、聽取陳情與要求局處研議，一篇標準地方關懷公關稿。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "地方中心",
-    "heroImage": null,
+    "title": "路口改造引爭議：多一座庇護島，為什麼網友吵成兩派？",
+    "category": "交通",
+    "summary": "一項虛構路口改造，引出行人安全、車流效率與資訊落差的典型爭論。",
+    "publishedDate": "2025-09-22",
+    "updatedDate": "2025-09-22",
+    "author": "社會編輯部",
     "tags": [
-      "地方政治",
-      "會勘",
-      "新聞稿"
+      "交通",
+      "行人",
+      "網友評論"
     ],
-    "contentType": "sponsored",
-    "relatedArticles": [],
+    "contentType": "mixed",
     "content": [
       {
         "type": "note",
-        "text": "文中人物、地點與機關均為虛構。"
+        "text": "本文事件、地點與留言帳號均為虛構，用於呈現網路輿論結構。"
       },
       {
         "type": "paragraph",
-        "text": "幸福市議員林家宏今日前往東安里關心排水、道路照明與長者共餐空間，並與里長、居民及相關局處現場交換意見。林家宏表示，地方建設沒有小事，民眾每天走的路、看得到的燈、下雨會不會積水，都是市民最直接的感受。"
-      },
-      {
-        "type": "paragraph",
-        "text": "針對居民反映巷道路面不平與夜間照明不足，林家宏要求相關單位儘速盤點，並在兼顧施工品質與交通安全的前提下提出改善方案。"
+        "text": "幸福市中正東路新增行人庇護島並縮短部分車道後，尖峰時段回堵照片在社群平台流傳。支持者認為行人終於有安全停留空間，反對者則批評施工前缺乏車流評估。"
       },
       {
         "type": "heading",
-        "text": "傾聽基層，讓建設更貼近生活"
+        "text": "網友怎麼說"
+      },
+      {
+        "type": "list",
+        "items": [
+          "@天天開車：每天多塞十五分鐘，誰負責？",
+          "@推嬰兒車的爸：以前過一半就變燈，現在至少有地方停。",
+          "@附近住戶：這裡真的不是第一次出大事。我以前親眼看過一個年輕人倒在路口，救護人員到場時已經沒有呼吸心跳。庇護島不是交通裝飾，是拿來保命的。",
+          "@巷口店家：不是不能改，是標線和號誌要一起調。",
+          "@路過一次的人：這設計一看就有問題。",
+          "@交通工程系路人：只看單張回堵照，不能判斷整體事故風險與通行效率。"
+        ]
       },
       {
         "type": "paragraph",
-        "text": "林家宏強調，未來將持續走訪各里，整合民意並追蹤辦理進度，讓每一項建設真正回應地方需求。"
+        "text": "爭議的核心往往不是「安全或效率只能選一個」，而是施工前後有沒有公開事故資料、號誌方案、尖離峰觀測與後續調整時程。"
       },
       {
         "type": "note",
-        "text": "本文為公關稿體裁示範，不代表幸福地球背書任何政治人物。"
+        "text": "留言熱度不等於代表性。網路整理文應保留時間、來源與上下文，避免把少數極端留言寫成「全網怒了」。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "japan-ryokan-breakfast-time"
+    ],
+    "slug": "british-hotel-kettle-observation",
+    "route": "articles/british-hotel-kettle-observation/",
+    "section": "articles",
+    "title": "英國飯店房間看到熱水壺，通常代表房間裡有一個熱水壺",
+    "category": "英國旅遊",
+    "summary": "確認壺內清潔、插座與使用規則後，它就可以繼續作為一個熱水壺。",
+    "publishedDate": "2024-03-30",
+    "updatedDate": "2024-03-30",
+    "author": "旅遊編輯部",
+    "tags": [
+      "英國",
+      "飯店",
+      "熱水壺"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "英國飯店房間看到熱水壺，通常代表房間裡有一個熱水壺。它可能放在茶包旁邊，也可能放在一個讓你找了半天才發現的位置，但這不改變它是一個熱水壺。"
+      },
+      {
+        "type": "heading",
+        "text": "使用以前，先看一眼"
+      },
+      {
+        "type": "paragraph",
+        "text": "檢查壺內是否乾淨、有沒有異味或明顯損傷；狀況不對就請櫃檯處理。不要在壺內煮泡麵、蛋或其他食物，這不只難清，也會把味道與殘留留給下一位房客。"
+      },
+      {
+        "type": "heading",
+        "text": "插座不是看到洞就插"
+      },
+      {
+        "type": "paragraph",
+        "text": "自帶電器應確認產品可接受的電壓、頻率與插頭轉接需求。轉接頭只改變插頭形狀，不一定能轉換電壓。飯店設備則依房內說明使用，不任意搬到浴室或潮濕處。"
+      },
+      {
+        "type": "paragraph",
+        "text": "完成以上確認後，你可以用熱水壺燒水。燒好的水，通常會是熱水。"
+      }
+    ]
+  },
+  {
+    "slug": "details-show-love",
+    "route": "articles/details-show-love/",
+    "section": "articles",
+    "title": "在乎你的人，會記得那些他記得的小事",
+    "category": "感情",
+    "summary": "記得細節可能代表在意，也可能只是記性很好。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "感情",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "在乎你的人，會記得那些他記得的小事。至於忘記的小事，他通常就不記得了。"
+      },
+      {
+        "type": "heading",
+        "text": "哪些細節看起來很像在乎"
+      },
+      {
+        "type": "list",
+        "items": [
+          "記得你不吃的東西，但還是會問一次確認",
+          "知道你冷，卻不知道你把外套放在哪裡",
+          "記得重要日子，也記得提醒你自己記得",
+          "看出你心情不好，但先問是不是肚子餓"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "細節可以代表在意，也可能代表對方記性很好。真正的差別，往往在於他記得之後有沒有做什麼。"
+      },
+      {
+        "type": "note",
+        "text": "愛不一定藏在細節裡；有些時候，它也會很明顯地放在桌上。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "fish-bone-stuck-in-throat"
+    ],
+    "slug": "lunchbox-room-temperature-safety",
+    "route": "articles/lunchbox-room-temperature-safety/",
+    "section": "articles",
+    "title": "便當放到下午還能吃嗎？不要只靠聞起來有沒有壞",
+    "category": "飲食與生活",
+    "summary": "能不能吃取決於食材、溫度、放置時間與保存方式；沒有異味不代表一定安全。",
+    "publishedDate": "2019-05-17",
+    "updatedDate": "2023-08-11",
+    "author": "生活編輯部",
+    "tags": [
+      "便當",
+      "保存",
+      "食品安全"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "早上帶出的便當到了下午能不能吃，不能只看時鐘，也不能只靠聞味道。食材原本的衛生、環境溫度、放了多久、是否持續冷藏或保溫，都會影響風險。"
+      },
+      {
+        "type": "heading",
+        "text": "先問保存過程"
+      },
+      {
+        "type": "list",
+        "items": [
+          "煮好後是否在合適時間內降溫與冷藏",
+          "通勤途中是否長時間放在高溫車內或日照處",
+          "抵達後有沒有立即冷藏，或使用可靠的保冷、保溫方式",
+          "是否含有較容易變質的肉、蛋、海鮮、乳製品或高含水食材"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "有些造成食物中毒的微生物，不一定會讓食物立刻出現酸味、黏液或明顯外觀變化。重新加熱也不能保證消除所有因不當保存產生的風險。"
+      },
+      {
+        "type": "heading",
+        "text": "不確定時，不要用一口來測試"
+      },
+      {
+        "type": "paragraph",
+        "text": "若便當在不明或不適合的溫度下放了很久、容器膨脹滲漏，或你無法確認保存過程，丟棄通常比勉強吃完安全。幼兒、孕婦、高齡者與免疫力較弱者更不適合冒險。"
+      },
+      {
+        "type": "note",
+        "text": "不同食材與設備條件不同，本文不提供一個適用所有便當的固定小時數。應依食品標示與當地食安機關指引處理。"
+      }
+    ]
+  },
+  {
+    "slug": "travel-creditcard-esim-exchange-checklist",
+    "route": "articles/travel-creditcard-esim-exchange-checklist/",
+    "section": "articles",
+    "title": "出國前一定要看！換匯、信用卡、eSIM三大省錢眉角一次搞懂",
+    "category": "旅遊",
+    "summary": "刷卡前看優惠、上網前看流量、換錢前看匯率，原來出國準備也有這麼多細節。",
+    "publishedDate": "2026-10-14",
+    "updatedDate": "2026-10-14",
+    "author": "旅遊編輯部",
+    "heroImage": null,
+    "tags": [
+      "信用卡",
+      "eSIM",
+      "換匯"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [
+      "travel-save-money-five-obvious-tips",
+      "first-solo-trip-five-cities"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "機票訂了、飯店也找到了，是不是就能安心出國了？其實出發前還有幾件小事，常常被旅客放在最後才想起。今天就用最簡單的方式，帶你重新認識三個熟悉的旅行工具。"
+      },
+      {
+        "type": "heading",
+        "text": "第一件：信用卡優惠記得看"
+      },
+      {
+        "type": "paragraph",
+        "text": "有些信用卡提供海外消費回饋，有些則可能搭配旅遊服務。但卡片很多、條件也很多，想知道自己能不能使用優惠，最可靠的方法就是閱讀自己那張卡的權益說明。"
+      },
+      {
+        "type": "heading",
+        "text": "第二件：eSIM 要先確認能不能用"
+      },
+      {
+        "type": "paragraph",
+        "text": "旅途中要上網，除了原門號漫遊，也有其他上網方案。購買 eSIM 前先確認手機支援與方案內容，才不會到了國外才發現手機不符合需求。"
+      },
+      {
+        "type": "heading",
+        "text": "第三件：換匯不要忘了比較"
+      },
+      {
+        "type": "paragraph",
+        "text": "不同換匯方式可能出現不同匯率與手續費。花錢之前先看看要付多少錢，出國之後才更容易掌握自己花了多少。"
+      },
+      {
+        "type": "heading",
+        "text": "準備得越完整，出發越安心"
+      },
+      {
+        "type": "paragraph",
+        "text": "真正的旅行準備，不只是把東西放進行李箱，也是把需要確認的事情一項一項確認。下次出發前，別忘了檢查你的出發準備是否已經準備完成。"
+      },
+      {
+        "type": "note",
+        "text": "優惠、費率和行動網路方案會變動；請以各發卡銀行及電信供應商當期規定為準。"
+      }
+    ]
+  },
+  {
+    "slug": "letting-go-is-growing-up",
+    "route": "articles/letting-go-is-growing-up/",
+    "section": "articles",
+    "title": "真正的成熟，是學會放下你已經拿不動的東西",
+    "category": "心靈",
+    "summary": "放下之後，手上確實會比較空。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "心靈",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "真正的成熟，是學會放下你已經拿不動的東西。尤其那個東西如果很重，放下通常會立刻比較輕鬆。"
+      },
+      {
+        "type": "heading",
+        "text": "不是每一種放下都叫成長"
+      },
+      {
+        "type": "paragraph",
+        "text": "放下責任可能叫逃避，放下購物袋可能叫休息，放下手機可能叫沒電。只有你知道自己放下的是什麼。"
+      },
+      {
+        "type": "paragraph",
+        "text": "有些人一直勸別人放下，是因為那個東西不是他在拿。真正需要放下的人，通常已經知道手很痠。"
+      },
+      {
+        "type": "note",
+        "text": "放下之前，先確認那不是別人的東西，也不是你搭車時忘記帶走的行李。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "quality-life-small-habits"
+    ],
+    "slug": "air-conditioner-dripping-checklist",
+    "route": "articles/air-conditioner-dripping-checklist/",
+    "section": "articles",
+    "title": "冷氣室內機滴水怎麼辦？先檢查這幾個常見原因",
+    "category": "居家",
+    "summary": "先停機、保護電器與地面，再從濾網、排水、濕度與安裝狀況判斷是否需要專業檢查。",
+    "publishedDate": "2017-09-14",
+    "updatedDate": "2024-06-20",
+    "author": "生活編輯部",
+    "tags": [
+      "冷氣",
+      "居家維修",
+      "夏天"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "冷氣室內機滴水時，先把下方怕水的電器、家具與地板保護好。水若接近插座、延長線或機內電路，應停止使用並交由專業人員處理，不要一邊滴水一邊繼續運轉。"
+      },
+      {
+        "type": "heading",
+        "text": "常見原因不只一個"
+      },
+      {
+        "type": "list",
+        "items": [
+          "濾網積塵造成風量下降，冷凝與結霜狀況異常",
+          "排水管阻塞、折彎、脫落或坡度不合",
+          "室內濕度高，出風口或管線表面凝結水氣",
+          "機體安裝角度、保溫材或管線施工出現問題"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "使用者可依說明書清潔可拆式濾網，並觀察滴水位置與發生時機。但不要自行拆開機殼、碰觸電路、灌入不明清潔劑，或用尖銳工具深入排水管。"
+      },
+      {
+        "type": "heading",
+        "text": "什麼時候直接找人檢查"
+      },
+      {
+        "type": "paragraph",
+        "text": "清潔濾網後仍持續漏水、反覆結冰、有異味或異音、排水流向牆內，或機器近期才安裝維修，都應由原廠或合格冷氣技術人員檢查。把機型、滴水位置與發生時間拍下來，有助於說明問題。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [],
+    "slug": "platform-removal-does-not-equal-safety",
+    "route": "news/platform-removal-does-not-equal-safety/",
+    "section": "news",
+    "title": "系統越管越嚴，高風險貼文被刪除後，人就安全了嗎？",
+    "category": "網路與心理健康",
+    "summary": "移除內容可以降低擴散，但平台完成處置，不等於現實中已有人確認當事人安全。",
+    "publishedDate": "2022-05-09",
+    "updatedDate": "2022-05-12",
+    "author": "社會編輯部",
+    "tags": [
+      "平台治理",
+      "心理健康",
+      "網路安全"
+    ],
+    "contentType": "mixed",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "平台可能依文字、圖片與使用行為判斷高風險內容，採取降低觸及、移除貼文或限制帳號等措施。這些處置可以減少傷害內容擴散，卻不能證明貼文背後的人已經獲得協助。"
+      },
+      {
+        "type": "heading",
+        "text": "內容消失，不代表危機消失"
+      },
+      {
+        "type": "paragraph",
+        "text": "有些帳號會反覆發布、刪除，再用更模糊的方式表達痛苦。某個帳號曾在數月內反覆發布帶有告別意味的內容；系統多次移除貼文，但帳號持有人是否曾獲得實際協助，公開資料沒有答案。"
+      },
+      {
+        "type": "paragraph",
+        "text": "旁觀者若擔心當事人，不應留言嘲笑、責罵、起鬨或鼓吹傷害。能確認身分時，可聯絡可信任的親友、當地緊急服務或專業支持；若有立即危險，應優先尋求現實世界的緊急協助。"
+      },
+      {
+        "type": "heading",
+        "text": "治理不能只計算刪了幾篇"
+      },
+      {
+        "type": "paragraph",
+        "text": "平台仍需要處理可能傷害他人的內容，但成效不能只用移除速度衡量。警示、求助入口、人工複核與後續支持如何銜接，才決定系統是在整理版面，還是在接住真人。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "japan-ryokan-breakfast-time"
+    ],
+    "slug": "japan-onsen-small-towel-etiquette",
+    "route": "articles/japan-onsen-small-towel-etiquette/",
+    "section": "articles",
+    "title": "去日本泡湯，小毛巾到底放哪裡？先看浴場規則",
+    "category": "日本旅遊",
+    "summary": "小毛巾通常不泡進浴池，但各浴場設備與規則不同，入浴前先讀現場標示。",
+    "publishedDate": "2023-03-18",
+    "updatedDate": "2023-03-18",
+    "author": "旅遊編輯部",
+    "tags": [
+      "日本",
+      "溫泉",
+      "禮儀"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "第一次進日本大浴場，最讓人忙亂的往往不是水溫，而是手上的小毛巾：帶進去嗎？放頭上嗎？可以泡水嗎？最穩妥的原則是先看浴場自己的標示。"
+      },
+      {
+        "type": "heading",
+        "text": "通常先洗淨身體再入池"
+      },
+      {
+        "type": "paragraph",
+        "text": "許多浴場會要求先在洗浴區清洗身體，並避免讓毛巾進入浴池。小毛巾可放在浴池外的合適位置；有人會折好放在頭上，但這不是每個人或每個場所都必須照做的儀式。"
+      },
+      {
+        "type": "heading",
+        "text": "現場規則比網路口訣重要"
+      },
+      {
+        "type": "list",
+        "items": [
+          "確認刺青、年齡、長髮與泳衣等入浴規定",
+          "不在浴池內搓洗或使用清潔用品",
+          "長髮依現場要求束起，避免浸入池水",
+          "身體不適、飲酒後或不確定水溫時，不勉強久泡"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "不同旅館、公共浴場與溫泉設施可能有不同設備與習慣。看到標示不懂時，禮貌詢問工作人員，比把某一家旅館的做法當成全日本法律更可靠。"
+      }
+    ]
+  },
+  {
+    "slug": "family-needs-communication",
+    "route": "articles/family-needs-communication/",
+    "section": "articles",
+    "title": "一家人最重要的不是有話說，而是把話說出來",
+    "category": "家庭",
+    "summary": "如果有話卻完全不說，別人通常很難知道。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "家庭",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "一家人最重要的不是有話說，而是把話說出來。因為話如果一直放在心裡，通常只有放話的人知道。"
+      },
+      {
+        "type": "heading",
+        "text": "說出來，不代表對方立刻聽懂"
+      },
+      {
+        "type": "paragraph",
+        "text": "你可以說得很清楚，對方也可以聽得很模糊。這時候需要再說一次；如果再說一次還是模糊，就可能需要換一種說法，或換一個比較不餓的時間。"
+      },
+      {
+        "type": "paragraph",
+        "text": "家庭溝通的理想狀態，是大家都願意聽；現實狀態，則常常是每個人都在等別人先聽。"
+      },
+      {
+        "type": "note",
+        "text": "溝通不是保證和解，而是讓彼此至少知道正在吵什麼。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [],
+    "slug": "ohca-accident-report-meaning",
+    "route": "articles/ohca-accident-report-meaning/",
+    "section": "articles",
+    "title": "新聞寫「OHCA 送醫」代表什麼？先別把它直接等同死亡判定",
+    "category": "急救與新聞識讀",
+    "summary": "OHCA 描述到院前心肺功能停止的狀態；初期快訊不等於完整醫療結果或死亡判定。",
+    "publishedDate": "2023-06-18",
+    "updatedDate": "2023-06-18",
+    "author": "生活安全編輯部",
+    "tags": [
+      "OHCA",
+      "急救",
+      "新聞識讀"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "新聞快訊中的 OHCA，是英文 out-of-hospital cardiac arrest 的縮寫，中文常譯為到院前心肺功能停止。它描述救護與送醫前觀察到的危急狀態，不等於媒體可以只憑這個詞自行宣布死亡。"
+      },
+      {
+        "type": "heading",
+        "text": "初期報導常常還不完整"
+      },
+      {
+        "type": "paragraph",
+        "text": "現場是否有人目擊、是否立即急救、送醫後反應與醫院判斷，都可能在第一則快訊發布時尚未確認。讀者不應根據幾個字猜測當事人的生死、責任或後續狀況。"
+      },
+      {
+        "type": "paragraph",
+        "text": "若身邊有人失去反應且沒有正常呼吸，應立即呼叫緊急救援並依調度人員指示處理；新聞名詞的解釋，不能取代現場急救。"
+      },
+      {
+        "type": "heading",
+        "text": "別把傷者的過去當成急救資格"
+      },
+      {
+        "type": "paragraph",
+        "text": "幸福市曾有一宗年輕騎士事故，初期報導只留下「OHCA 送醫」幾個字，之後社群討論卻很快轉向傷者的過去，而不是現場究竟發生了什麼。事故新聞中的刑事紀錄、外貌與私生活，都不應被拿來判斷一個人是否值得急救。"
+      }
+    ]
+  },
+  {
+    "heroImage": null,
+    "relatedArticles": [
+      "iceland-windproof-before-umbrella"
+    ],
+    "slug": "philippines-island-hopping-dry-bag",
+    "route": "articles/philippines-island-hopping-dry-bag/",
+    "section": "articles",
+    "title": "菲律賓跳島行程怎麼收隨身物品？防水袋不是塞滿就好",
+    "category": "菲律賓旅遊",
+    "summary": "手機、證件與乾衣分層收納，出發前檢查封口與破損，也別把所有重要物品押在同一袋。",
+    "publishedDate": "2020-02-22",
+    "updatedDate": "2020-02-22",
+    "author": "旅遊編輯部",
+    "tags": [
+      "菲律賓",
+      "跳島",
+      "行李"
+    ],
+    "contentType": "useful",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "跳島行程會反覆上下船、碰到浪花、濕腳與沙子。把所有東西塞進一個防水袋看似簡單，但袋子一旦沒封好，手機、證件、現金與乾衣就會一起受影響。"
+      },
+      {
+        "type": "heading",
+        "text": "重要物品分層，也分散"
+      },
+      {
+        "type": "list",
+        "items": [
+          "手機與小型電子用品另加可密封內袋",
+          "證件只帶行程必要部分，並依需求保留備份",
+          "乾衣與濕衣分開，避免回程才發現全部潮掉",
+          "少量現金分開收，不把所有重要物品放在同一處"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "每次出發前檢查袋身、接縫與封口是否破損，依產品方式正確捲折或密封。所謂防水仍有使用條件，不代表任何袋子在所有深度、時間與碰撞下都絕對不進水。"
+      },
+      {
+        "type": "paragraph",
+        "text": "船家、島嶼與活動內容不同，能帶上船的行李和安全裝備也可能不同。先問清楚當天安排，貴重物品能不帶就不要全帶。"
+      }
+    ]
+  },
+  {
+    "slug": "tired-because-sensible",
+    "route": "articles/tired-because-sensible/",
+    "section": "articles",
+    "title": "你不是累，你只是太久沒有不累了",
+    "category": "心靈",
+    "summary": "有時候疲累的原因，就是持續感到疲累。",
+    "publishedDate": "2026-07-16",
+    "updatedDate": "2026-07-16",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "心靈",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "你不是累，你只是太久沒有不累了。換句話說，你很可能真的累。"
+      },
+      {
+        "type": "heading",
+        "text": "有些疲累不是一杯咖啡能解決"
+      },
+      {
+        "type": "paragraph",
+        "text": "咖啡可以讓你在累的時候比較清醒，但不一定能讓你不累。這兩件事常被混在一起，直到咖啡喝完。"
+      },
+      {
+        "type": "paragraph",
+        "text": "如果每天都告訴自己再撐一下，久了以後「一下」可能會累積成很長一段時間。休息不是什麼都不做，而是先停止繼續消耗。"
+      },
+      {
+        "type": "note",
+        "text": "持續疲倦、睡眠問題或身體不適，應尋求專業評估；本文不能替你補眠。"
       }
     ]
   },
@@ -1691,552 +3202,54 @@
     ]
   },
   {
-    "slug": "drunk-and-drug-impaired-driving",
-    "route": "news/drunk-and-drug-impaired-driving/",
-    "section": "news",
-    "title": "酒駕、毒駕不是運氣問題：反應變慢之前，你通常不會先知道",
-    "category": "社會與交通",
-    "summary": "酒精、藥物與毒品都可能破壞判斷、注意力與反應，最安全的選項是不開車。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "社會編輯部",
     "heroImage": null,
+    "relatedArticles": [
+      "philippines-island-hopping-dry-bag"
+    ],
+    "slug": "singapore-hawker-centre-first-timer",
+    "route": "articles/singapore-hawker-centre-first-timer/",
+    "section": "articles",
+    "title": "第一次去新加坡熟食中心，先找座位還是先點餐？",
+    "category": "新加坡旅遊",
+    "summary": "先觀察現場動線、人潮與桌面規則，再分工找位、點餐和取餐，吃完記得歸還餐具。",
+    "publishedDate": "2017-12-02",
+    "updatedDate": "2024-01-15",
+    "author": "旅遊編輯部",
     "tags": [
-      "酒駕",
-      "毒駕",
-      "交通安全"
+      "新加坡",
+      "熟食中心",
+      "自由行"
     ],
     "contentType": "useful",
-    "relatedArticles": [],
     "content": [
       {
         "type": "paragraph",
-        "text": "駕駛人常高估自己「還很清醒」。酒精可能降低抑制與風險判斷；部分毒品、鎮靜藥物或混合使用，也可能造成注意力不集中、視覺判斷異常、嗜睡或衝動。"
+        "text": "熟食中心用餐尖峰人很多，第一次去最容易卡在「先排隊還是先找位」。沒有適用所有場所的單一答案：有人同行時可以分工，獨自用餐則要先觀察座位、人潮、攤位取餐方式與現場標示。"
       },
       {
         "type": "heading",
-        "text": "不要用這些方法自我測試"
+        "text": "先看一圈再行動"
       },
       {
         "type": "list",
         "items": [
-          "喝咖啡、洗冷水澡不會讓酒精立刻消失",
-          "走直線成功不代表可以安全駕駛",
-          "睡一下不代表體內酒精或藥物作用已經結束",
-          "沒有被攔過，不代表之前的駕駛是安全的"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "出門前就決定回家方式"
-      },
-      {
-        "type": "list",
-        "items": [
-          "指定完全不飲酒、不使用影響駕駛物質的駕駛",
-          "搭乘大眾運輸、計程車或合法代駕",
-          "把車留在原地，隔天再處理",
-          "服用處方藥時先看標示並詢問醫師或藥師是否影響駕駛"
-        ]
-      },
-      {
-        "type": "note",
-        "text": "酒駕與毒駕涉及刑事、行政與民事責任，實際規定可能修正；請以現行法規與主管機關公告為準。"
-      }
-    ]
-  },
-  {
-    "slug": "the-meaning-of-meaning",
-    "route": "articles/the-meaning-of-meaning/",
-    "section": "articles",
-    "title": "看完這篇，你就會知道看完這篇代表你看完了",
-    "category": "生活",
-    "summary": "這是一篇有內容的文章，內容就是告訴你文章需要內容，而你正在閱讀內容。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "特約觀察員",
-    "heroImage": null,
-    "tags": [
-      "人生",
-      "道理",
-      "廢文"
-    ],
-    "contentType": "mixed",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "人之所以會往前走，是因為沒有往後走。當你站在原地時，看似沒有前進，其實你只是在原地站著。"
-      },
-      {
-        "type": "heading",
-        "text": "事情往往就是事情本身"
-      },
-      {
-        "type": "paragraph",
-        "text": "遇到問題的時候，首先要面對問題；如果沒有問題，那麼最大的問題，就是目前沒有需要解決的問題。"
-      },
-      {
-        "type": "paragraph",
-        "text": "有人問成功的祕訣是什麼。答案很簡單：成功的人之所以成功，是因為他最後成功了。"
-      },
-      {
-        "type": "heading",
-        "text": "最後的最後，就是文章快結束了"
-      },
-      {
-        "type": "paragraph",
-        "text": "聽君一席話，如聽一席話。看完這篇文章，你不只看完了這篇文章，也完成了閱讀這篇文章這件事。"
-      }
-    ]
-  },
-  {
-    "slug": "relationship-fades-signs",
-    "route": "articles/relationship-fades-signs/",
-    "section": "articles",
-    "title": "感情變淡不是不愛了？三個你早就知道的跡象",
-    "category": "感情",
-    "summary": "當聊天變少、期待下降、相處只剩日程，關係可能真的和以前不一樣。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "感情",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "感情變淡不一定是不愛了，也可能只是聊天變少、見面變少，或兩個人都開始把「等一下再說」說得很熟。"
-      },
-      {
-        "type": "heading",
-        "text": "第一個跡象：聊天變少"
-      },
-      {
-        "type": "paragraph",
-        "text": "如果以前一天聊很多句，現在只剩下「到了」「吃了」「睡了」，代表聊天內容確實變少。至於是不是感情變淡，還要看那些沒打出來的話是不是有人願意當面說。"
-      },
-      {
-        "type": "heading",
-        "text": "第二個跡象：期待下降"
-      },
-      {
-        "type": "paragraph",
-        "text": "當你不再期待對方回覆，可能是因為你更有安全感，也可能是因為你已經不期待。兩者看起來很像，差別通常在你看到訊息時還會不會想點開。"
-      },
-      {
-        "type": "heading",
-        "text": "第三個跡象：相處只剩日程"
-      },
-      {
-        "type": "paragraph",
-        "text": "如果每次見面都只是在完成排定好的行程，關係可能正在變得像行事曆。行事曆沒有錯，但行事曆通常不會主動抱你。"
-      },
-      {
-        "type": "note",
-        "text": "三個跡象都出現，不代表一定不愛；一個都沒有，也不代表一定很愛。最直接的方法仍然是問。"
-      }
-    ]
-  },
-  {
-    "slug": "silent-people-understand-most",
-    "route": "articles/silent-people-understand-most/",
-    "section": "articles",
-    "title": "真正懂你的人，往往什麼都不說",
-    "category": "心靈",
-    "summary": "不說話可能是理解，也可能只是沒有話要說。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "心靈",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "真正懂你的人，往往什麼都不說。也有些人什麼都不說，是因為他真的不知道要說什麼。"
-      },
-      {
-        "type": "heading",
-        "text": "沉默有很多種"
-      },
-      {
-        "type": "paragraph",
-        "text": "有人沉默是陪伴，有人沉默是疲累，有人沉默是尊重，也有人沉默是正在看手機。外表都很安靜，內在原因可能差很多。"
-      },
-      {
-        "type": "paragraph",
-        "text": "所以不要只因為一個人沒有說話，就立刻認定他已經看透你的人生。也可能他只是沒有聽清楚。"
-      },
-      {
-        "type": "note",
-        "text": "懂不懂一個人，通常要看長期回應，而不是單次沉默。"
-      }
-    ]
-  },
-  {
-    "slug": "home-is-a-feeling",
-    "route": "articles/home-is-a-feeling/",
-    "section": "articles",
-    "title": "家不是一個地方，而是一種回到家裡的感覺",
-    "category": "家庭",
-    "summary": "有些地方叫住處，有些住處讓你想回去。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "家庭",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "有人說家不是一個地方，而是一種感覺。這句話很有道理，因為當你回到家時，通常確實會有回到家的感覺。"
-      },
-      {
-        "type": "heading",
-        "text": "那些讓人知道自己回家了的小事"
-      },
-      {
-        "type": "list",
-        "items": [
-          "門鎖轉開的聲音",
-          "冰箱裡那盒不知道誰留下的東西",
-          "總是找不到另一隻的室內拖鞋",
-          "一坐下就不想再站起來的椅子"
+          "確認攤位是現場等候、自取，還是會送到桌邊",
+          "熱門時段先估計座位與排隊時間，不讓餐點拿到後無處可坐",
+          "桌上若有物品或明確占位訊號，不要直接移動",
+          "備妥合適付款方式，但各攤接受方式可能不同"
         ]
       },
       {
         "type": "paragraph",
-        "text": "真正讓人想回去的，不一定是房子多漂亮，而是你知道裡面的東西就算亂，也亂得很熟悉。"
-      },
-      {
-        "type": "note",
-        "text": "家可以是一個地方，也可以是一群人；有時候兩者剛好都在同一個地址。"
-      }
-    ]
-  },
-  {
-    "slug": "after-thirty-realizations",
-    "route": "articles/after-thirty-realizations/",
-    "section": "articles",
-    "title": "三十歲以後才懂的五件事，看完沉默了",
-    "category": "生活",
-    "summary": "年紀增加後，人通常會比以前多活幾年。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "生活",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "三十歲以後，有些事情會突然變得很清楚，主要是因為你已經活到三十歲以後。"
+        "text": "點餐時可先看菜單與編號，不確定配料、辣度或價格就先問。熟食中心由許多不同攤商組成，不應假設每一家都使用同一套點餐與收款方式。"
       },
       {
         "type": "heading",
-        "text": "五件很多人早就知道，但三十歲後還是會再知道一次的事"
-      },
-      {
-        "type": "list",
-        "items": [
-          "時間會過去，而且過去之後就已經過去了。",
-          "昨天比今天早一天，明天則通常比今天晚一天。",
-          "熬夜會累，但早睡時你可能正在睡覺，無法享受自己早睡。",
-          "存款要先存才會有，花掉之後通常就會變少。",
-          "看完這五點之後，你的人生已經比剛開始看時多過了幾十秒。"
-        ]
-      },
-      {
-        "type": "note",
-        "text": "沉默不一定是被說中，也可能只是不知道要回什麼。"
-      }
-    ]
-  },
-  {
-    "slug": "family-needs-communication",
-    "route": "articles/family-needs-communication/",
-    "section": "articles",
-    "title": "一家人最重要的不是有話說，而是把話說出來",
-    "category": "家庭",
-    "summary": "如果有話卻完全不說，別人通常很難知道。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "家庭",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "一家人最重要的不是有話說，而是把話說出來。因為話如果一直放在心裡，通常只有放話的人知道。"
-      },
-      {
-        "type": "heading",
-        "text": "說出來，不代表對方立刻聽懂"
+        "text": "吃完不是把碗留在桌上就走"
       },
       {
         "type": "paragraph",
-        "text": "你可以說得很清楚，對方也可以聽得很模糊。這時候需要再說一次；如果再說一次還是模糊，就可能需要換一種說法，或換一個比較不餓的時間。"
-      },
-      {
-        "type": "paragraph",
-        "text": "家庭溝通的理想狀態，是大家都願意聽；現實狀態，則常常是每個人都在等別人先聽。"
-      },
-      {
-        "type": "note",
-        "text": "溝通不是保證和解，而是讓彼此至少知道正在吵什麼。"
-      }
-    ]
-  },
-  {
-    "slug": "letting-go-is-growing-up",
-    "route": "articles/letting-go-is-growing-up/",
-    "section": "articles",
-    "title": "真正的成熟，是學會放下你已經拿不動的東西",
-    "category": "心靈",
-    "summary": "放下之後，手上確實會比較空。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "心靈",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "真正的成熟，是學會放下你已經拿不動的東西。尤其那個東西如果很重，放下通常會立刻比較輕鬆。"
-      },
-      {
-        "type": "heading",
-        "text": "不是每一種放下都叫成長"
-      },
-      {
-        "type": "paragraph",
-        "text": "放下責任可能叫逃避，放下購物袋可能叫休息，放下手機可能叫沒電。只有你知道自己放下的是什麼。"
-      },
-      {
-        "type": "paragraph",
-        "text": "有些人一直勸別人放下，是因為那個東西不是他在拿。真正需要放下的人，通常已經知道手很痠。"
-      },
-      {
-        "type": "note",
-        "text": "放下之前，先確認那不是別人的東西，也不是你搭車時忘記帶走的行李。"
-      }
-    ]
-  },
-  {
-    "slug": "details-show-love",
-    "route": "articles/details-show-love/",
-    "section": "articles",
-    "title": "在乎你的人，會記得那些他記得的小事",
-    "category": "感情",
-    "summary": "記得細節可能代表在意，也可能只是記性很好。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "感情",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "在乎你的人，會記得那些他記得的小事。至於忘記的小事，他通常就不記得了。"
-      },
-      {
-        "type": "heading",
-        "text": "哪些細節看起來很像在乎"
-      },
-      {
-        "type": "list",
-        "items": [
-          "記得你不吃的東西，但還是會問一次確認",
-          "知道你冷，卻不知道你把外套放在哪裡",
-          "記得重要日子，也記得提醒你自己記得",
-          "看出你心情不好，但先問是不是肚子餓"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "細節可以代表在意，也可能代表對方記性很好。真正的差別，往往在於他記得之後有沒有做什麼。"
-      },
-      {
-        "type": "note",
-        "text": "愛不一定藏在細節裡；有些時候，它也會很明顯地放在桌上。"
-      }
-    ]
-  },
-  {
-    "slug": "quality-life-small-habits",
-    "route": "articles/quality-life-small-habits/",
-    "section": "articles",
-    "title": "生活品質，往往藏在每天都會做的事情裡",
-    "category": "生活",
-    "summary": "把日常做好，日常就會變成被做好的日常。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "生活",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "生活品質，往往藏在每天都會做的事情裡。因為每天不會做的事情，通常比較難每天影響生活。"
-      },
-      {
-        "type": "heading",
-        "text": "三個微小到幾乎看不見的改變"
-      },
-      {
-        "type": "list",
-        "items": [
-          "杯子用完就洗，下一次就會有一個洗過的杯子。",
-          "垃圾滿了就丟，垃圾桶裡的垃圾就會減少。",
-          "燈不用時關掉，關掉的燈通常就不會亮。"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "真正的生活品質，不一定是昂貴用品，也可能只是不用在需要剪東西時找剪刀找十分鐘。"
-      },
-      {
-        "type": "note",
-        "text": "改善日常很有效，但前提是你真的去做，而不是只把文章存起來。"
-      }
-    ]
-  },
-  {
-    "slug": "tired-because-sensible",
-    "route": "articles/tired-because-sensible/",
-    "section": "articles",
-    "title": "你不是累，你只是太久沒有不累了",
-    "category": "心靈",
-    "summary": "有時候疲累的原因，就是持續感到疲累。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "心靈",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "你不是累，你只是太久沒有不累了。換句話說，你很可能真的累。"
-      },
-      {
-        "type": "heading",
-        "text": "有些疲累不是一杯咖啡能解決"
-      },
-      {
-        "type": "paragraph",
-        "text": "咖啡可以讓你在累的時候比較清醒，但不一定能讓你不累。這兩件事常被混在一起，直到咖啡喝完。"
-      },
-      {
-        "type": "paragraph",
-        "text": "如果每天都告訴自己再撐一下，久了以後「一下」可能會累積成很長一段時間。休息不是什麼都不做，而是先停止繼續消耗。"
-      },
-      {
-        "type": "note",
-        "text": "持續疲倦、睡眠問題或身體不適，應尋求專業評估；本文不能替你補眠。"
-      }
-    ]
-  },
-  {
-    "slug": "breakfast-personality",
-    "route": "articles/breakfast-personality/",
-    "section": "articles",
-    "title": "早餐吃什麼，暴露了你今天早餐吃了什麼",
-    "category": "娛樂",
-    "summary": "選飯糰的人通常選了飯糰，喝豆漿的人多半喝了豆漿。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "娛樂",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "早餐吃什麼，常常能暴露你今天早餐吃了什麼。以下分析準確率取決於你有沒有照實回答。"
-      },
-      {
-        "type": "heading",
-        "text": "選飯糰的人"
-      },
-      {
-        "type": "paragraph",
-        "text": "你今天很可能想吃飯糰，或現場只剩飯糰。你做事務實，至少在付款前已經決定要買飯糰。"
-      },
-      {
-        "type": "heading",
-        "text": "選蛋餅的人"
-      },
-      {
-        "type": "paragraph",
-        "text": "你重視層次感，也可能只是喜歡蛋餅。如果加起司，代表你今天的蛋餅裡可能有起司。"
-      },
-      {
-        "type": "heading",
-        "text": "什麼都沒吃的人"
-      },
-      {
-        "type": "paragraph",
-        "text": "你沒有吃早餐。至於原因，可能很多，但共同點是早餐沒有被你吃掉。"
-      },
-      {
-        "type": "note",
-        "text": "本測驗僅供娛樂；午餐人格需等午餐後才能判斷。"
+        "text": "依現場標示把托盤、餐具與垃圾送到指定回收處，並留意不同餐具的分類。規則可能隨場所調整，當地告示比多年前的網路攻略更可靠。"
       }
     ]
   },
@@ -2278,276 +3291,6 @@
       {
         "type": "note",
         "text": "穩定關係可以有默契，但不應把猜測當成唯一溝通工具。"
-      }
-    ]
-  },
-  {
-    "slug": "declutter-your-life",
-    "route": "articles/declutter-your-life/",
-    "section": "articles",
-    "title": "丟掉這七樣東西，家裡就會少七樣東西",
-    "category": "生活",
-    "summary": "斷捨離最直接的效果，是物品數量下降。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "生活",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "丟掉這七樣東西，家裡就會少七樣東西。只要沒有同時買進八樣，物品總數通常會下降。"
-      },
-      {
-        "type": "heading",
-        "text": "七樣可以先檢查的東西"
-      },
-      {
-        "type": "list",
-        "items": [
-          "已經乾掉但一直捨不得丟的筆",
-          "只剩一隻、又確定不會找到另一隻的襪子",
-          "過期很久仍放在抽屜裡的優惠券",
-          "不知道是哪台機器的說明書",
-          "完全不合身卻被期待有一天會合身的衣服",
-          "留著也不會再看的空盒子",
-          "看完這篇後仍打算「改天再整理」的念頭"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "前六樣丟掉後，家裡少六樣；第七樣若也成功放下，才會完整少七樣。"
-      },
-      {
-        "type": "note",
-        "text": "證件、合約、保固資料與有保存期限要求的文件，不要因為想湊滿七樣就亂丟。"
-      }
-    ]
-  },
-  {
-    "slug": "simple-happiness",
-    "route": "articles/simple-happiness/",
-    "section": "articles",
-    "title": "幸福其實很簡單，複雜的是把簡單說得很複雜",
-    "category": "心靈",
-    "summary": "當事情不複雜時，它通常比較簡單。",
-    "publishedDate": "2026-07-16",
-    "updatedDate": "2026-07-16",
-    "author": "生活觀察室",
-    "heroImage": null,
-    "tags": [
-      "心靈",
-      "人生",
-      "熱門"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "relatedArticles": [],
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "幸福其實很簡單，複雜的是把簡單說得很複雜。為了說明這件事，我們需要先用一段比較複雜的方式討論簡單。"
-      },
-      {
-        "type": "heading",
-        "text": "第一步：先理解什麼叫簡單"
-      },
-      {
-        "type": "paragraph",
-        "text": "簡單通常指不複雜，但不複雜不一定很容易；容易也不一定很簡單。當你開始分辨這些差別時，原本簡單的事情就會開始變得比較複雜。"
-      },
-      {
-        "type": "heading",
-        "text": "第二步：把複雜放回簡單裡"
-      },
-      {
-        "type": "paragraph",
-        "text": "有人喝到一杯剛好的水就很幸福，有人需要一套完整的方法論才能確認自己正在幸福。兩者都可以，差別只是前者已經喝完水。"
-      },
-      {
-        "type": "note",
-        "text": "幸福可能很簡單；這篇文章主要負責把它說得比較長。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "japanese-storage-boxes-create-more-boxes"
-    ],
-    "slug": "japan-drugstore-shopping-list-sponsored",
-    "route": "articles/japan-drugstore-shopping-list-sponsored/",
-    "section": "articles",
-    "title": "日本藥妝店買什麼？先把清單分成需要、想要與被包裝吸引",
-    "category": "日本購物",
-    "summary": "走進藥妝店以前先分好清單，避免把促銷標示、熱門排行與真正需要混在一起。",
-    "publishedDate": "2026-04-17",
-    "updatedDate": "2026-04-17",
-    "author": "消費編輯部",
-    "tags": [
-      "日本",
-      "藥妝",
-      "購物"
-    ],
-    "contentType": "sponsored",
-    "content": [
-      {
-        "type": "note",
-        "text": "本文含商業合作內容；不提供藥品、保健品或醫療療效推薦。"
-      },
-      {
-        "type": "paragraph",
-        "text": "藥妝店的燈光、陳列、排行貼紙與組合價，很容易讓原本只想買一樣東西的人，最後提著一整袋回飯店。真正能控制預算的方法，不是進店後一直算折扣，而是先把清單分成三層。"
-      },
-      {
-        "type": "heading",
-        "text": "先分成三張清單"
-      },
-      {
-        "type": "list",
-        "items": [
-          "需要：已經確認用途、數量與使用方式的日用品",
-          "想要：有興趣，但價格不合適就可以放回去的東西",
-          "被包裝吸引：只是當下覺得可愛、熱門或看起來很厲害"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "購買前仍要看成分、標示、有效期限與攜帶限制。看不懂用途的產品，不要因為「日本限定」就假設適合自己；需要醫療判斷的問題，應詢問合格專業人員。"
-      },
-      {
-        "type": "heading",
-        "text": "最後再看行李空間"
-      },
-      {
-        "type": "paragraph",
-        "text": "同一類用品先確認家裡還剩多少，也別把液體、易碎品與需要特別保存的商品全塞進同一袋。清單的作用不是禁止購物，而是讓你知道這一刻買的是需要，還是氣氛。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "japanese-curry-roux-storage",
-      "lunchbox-room-temperature-safety"
-    ],
-    "slug": "air-fryer-oven-cleaning-comparison",
-    "route": "articles/air-fryer-oven-cleaning-comparison/",
-    "section": "articles",
-    "title": "氣炸鍋、烤箱與小烤箱怎麼選？先看你願不願意洗",
-    "category": "家電與生活",
-    "summary": "容量和功能之外，使用頻率、清潔方式與檯面空間，才是買回家後會不會繼續用的關鍵。",
-    "publishedDate": "2025-11-08",
-    "updatedDate": "2025-11-08",
-    "author": "消費編輯部",
-    "tags": [
-      "氣炸鍋",
-      "烤箱",
-      "廚房家電"
-    ],
-    "contentType": "sponsored",
-    "content": [
-      {
-        "type": "note",
-        "text": "本文含商業合作內容。文中為一般選購原則，不對應或宣稱任何真實品牌規格。"
-      },
-      {
-        "type": "paragraph",
-        "text": "氣炸鍋、烤箱與小烤箱都能把食物加熱上色，但真正決定一台家電會不會被收進櫃子裡的，常常不是最高溫度，而是一次能做多少、預熱多久，以及吃完以後要洗幾個地方。"
-      },
-      {
-        "type": "heading",
-        "text": "氣炸鍋：少量、快，但炸籃要洗"
-      },
-      {
-        "type": "paragraph",
-        "text": "氣炸鍋適合一到數人份的冷凍食品、回烤與簡單肉類。熱風集中、操作直接，但油脂與碎屑會留在炸籃、網架和內壁；如果不願意每次處理，方便感很快就會消失。"
-      },
-      {
-        "type": "heading",
-        "text": "烤箱：容量大，但要給它空間"
-      },
-      {
-        "type": "paragraph",
-        "text": "需要烤盤、多人份、烘焙或同時處理不同食材時，完整烤箱通常比較從容。代價是預熱、檯面或櫥櫃空間，以及烤盤與內腔清潔。購買前應依產品說明保留散熱距離，不要只量機身寬度。"
-      },
-      {
-        "type": "heading",
-        "text": "小烤箱：任務單純，限制也直接"
-      },
-      {
-        "type": "paragraph",
-        "text": "小烤箱適合吐司、薄片與少量回烤，結構簡單，但溫控、空間與可用容器會因機型不同而差很多。若你期待它包辦厚肉、整雞與精細烘焙，買回家後容易一直覺得不夠用。"
-      },
-      {
-        "type": "list",
-        "items": [
-          "先列出一週最常加熱的三種食物",
-          "量檯面、插座位置與散熱空間",
-          "確認炸籃、烤盤與集屑盤能否容易拆洗",
-          "依說明書使用合適容器，不用紙張或墊材阻塞熱風"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "最適合的不是功能最多的那一台，而是容量夠、放得下，而且你願意在每次使用後把它清乾淨的那一台。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [],
-    "slug": "intersection-redesign-controversy-comments",
-    "route": "news/intersection-redesign-controversy-comments/",
-    "section": "news",
-    "title": "路口改造引爭議：多一座庇護島，為什麼網友吵成兩派？",
-    "category": "交通",
-    "summary": "一項虛構路口改造，引出行人安全、車流效率與資訊落差的典型爭論。",
-    "publishedDate": "2025-09-22",
-    "updatedDate": "2025-09-22",
-    "author": "社會編輯部",
-    "tags": [
-      "交通",
-      "行人",
-      "網友評論"
-    ],
-    "contentType": "mixed",
-    "content": [
-      {
-        "type": "note",
-        "text": "本文事件、地點與留言帳號均為虛構，用於呈現網路輿論結構。"
-      },
-      {
-        "type": "paragraph",
-        "text": "幸福市中正東路新增行人庇護島並縮短部分車道後，尖峰時段回堵照片在社群平台流傳。支持者認為行人終於有安全停留空間，反對者則批評施工前缺乏車流評估。"
-      },
-      {
-        "type": "heading",
-        "text": "網友怎麼說"
-      },
-      {
-        "type": "list",
-        "items": [
-          "@天天開車：每天多塞十五分鐘，誰負責？",
-          "@推嬰兒車的爸：以前過一半就變燈，現在至少有地方停。",
-          "@附近住戶：這裡真的不是第一次出大事。我以前親眼看過一個年輕人倒在路口，救護人員到場時已經沒有呼吸心跳。庇護島不是交通裝飾，是拿來保命的。",
-          "@巷口店家：不是不能改，是標線和號誌要一起調。",
-          "@路過一次的人：這設計一看就有問題。",
-          "@交通工程系路人：只看單張回堵照，不能判斷整體事故風險與通行效率。"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "爭議的核心往往不是「安全或效率只能選一個」，而是施工前後有沒有公開事故資料、號誌方案、尖離峰觀測與後續調整時程。"
-      },
-      {
-        "type": "note",
-        "text": "留言熱度不等於代表性。網路整理文應保留時間、來源與上下文，避免把少數極端留言寫成「全網怒了」。"
       }
     ]
   },
@@ -2606,600 +3349,6 @@
   {
     "heroImage": null,
     "relatedArticles": [
-      "lunchbox-room-temperature-safety"
-    ],
-    "slug": "japanese-curry-roux-storage",
-    "route": "articles/japanese-curry-roux-storage/",
-    "section": "articles",
-    "title": "日本咖哩塊開封後怎麼保存？不要連著紙盒直接塞回櫃子",
-    "category": "日料與料理",
-    "summary": "開封後先看包裝指示，做好密封、防潮與日期標記，別只靠外紙盒保護剩下的咖哩塊。",
-    "publishedDate": "2024-10-05",
-    "updatedDate": "2024-10-05",
-    "author": "美食編輯部",
-    "tags": [
-      "日本",
-      "咖哩",
-      "保存"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "從日本帶回來的咖哩塊，開封後最常見的動作是把剩下的內包裝折一折，再連著紙盒塞回櫃子。但紙盒主要負責外包裝，未必能替已開封內容物隔絕濕氣、氣味與高溫。"
-      },
-      {
-        "type": "heading",
-        "text": "先以原包裝標示為準"
-      },
-      {
-        "type": "paragraph",
-        "text": "不同產品的油脂、調味與包裝方式不同，開封後保存條件也可能不同。先看製造商對冷藏、密封與食用期限的說明；看不懂日文時，可利用包裝圖示或可靠翻譯確認，不要只憑過去習慣。"
-      },
-      {
-        "type": "heading",
-        "text": "剩下的咖哩塊這樣整理"
-      },
-      {
-        "type": "list",
-        "items": [
-          "保持手與容器乾燥，避免把水分帶入",
-          "以密封容器或密封袋隔絕氣味與濕氣",
-          "標記開封日期，先使用較早開封的份量",
-          "若出現異味、變質或包裝異常，不勉強使用"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "把咖哩煮好後，又是另一套熟食保存問題。應儘快以合適方式降溫、冷藏並充分復熱，不要因為香料味重就認為放久也沒關係。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "japan-ryokan-breakfast-time"
-    ],
-    "slug": "british-hotel-kettle-observation",
-    "route": "articles/british-hotel-kettle-observation/",
-    "section": "articles",
-    "title": "英國飯店房間看到熱水壺，通常代表房間裡有一個熱水壺",
-    "category": "英國旅遊",
-    "summary": "確認壺內清潔、插座與使用規則後，它就可以繼續作為一個熱水壺。",
-    "publishedDate": "2024-03-30",
-    "updatedDate": "2024-03-30",
-    "author": "旅遊編輯部",
-    "tags": [
-      "英國",
-      "飯店",
-      "熱水壺"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "英國飯店房間看到熱水壺，通常代表房間裡有一個熱水壺。它可能放在茶包旁邊，也可能放在一個讓你找了半天才發現的位置，但這不改變它是一個熱水壺。"
-      },
-      {
-        "type": "heading",
-        "text": "使用以前，先看一眼"
-      },
-      {
-        "type": "paragraph",
-        "text": "檢查壺內是否乾淨、有沒有異味或明顯損傷；狀況不對就請櫃檯處理。不要在壺內煮泡麵、蛋或其他食物，這不只難清，也會把味道與殘留留給下一位房客。"
-      },
-      {
-        "type": "heading",
-        "text": "插座不是看到洞就插"
-      },
-      {
-        "type": "paragraph",
-        "text": "自帶電器應確認產品可接受的電壓、頻率與插頭轉接需求。轉接頭只改變插頭形狀，不一定能轉換電壓。飯店設備則依房內說明使用，不任意搬到浴室或潮濕處。"
-      },
-      {
-        "type": "paragraph",
-        "text": "完成以上確認後，你可以用熱水壺燒水。燒好的水，通常會是熱水。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [],
-    "slug": "ohca-accident-report-meaning",
-    "route": "articles/ohca-accident-report-meaning/",
-    "section": "articles",
-    "title": "新聞寫「OHCA 送醫」代表什麼？先別把它直接等同死亡判定",
-    "category": "急救與新聞識讀",
-    "summary": "OHCA 描述到院前心肺功能停止的狀態；初期快訊不等於完整醫療結果或死亡判定。",
-    "publishedDate": "2023-06-18",
-    "updatedDate": "2023-06-18",
-    "author": "生活安全編輯部",
-    "tags": [
-      "OHCA",
-      "急救",
-      "新聞識讀"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "新聞快訊中的 OHCA，是英文 out-of-hospital cardiac arrest 的縮寫，中文常譯為到院前心肺功能停止。它描述救護與送醫前觀察到的危急狀態，不等於媒體可以只憑這個詞自行宣布死亡。"
-      },
-      {
-        "type": "heading",
-        "text": "初期報導常常還不完整"
-      },
-      {
-        "type": "paragraph",
-        "text": "現場是否有人目擊、是否立即急救、送醫後反應與醫院判斷，都可能在第一則快訊發布時尚未確認。讀者不應根據幾個字猜測當事人的生死、責任或後續狀況。"
-      },
-      {
-        "type": "paragraph",
-        "text": "若身邊有人失去反應且沒有正常呼吸，應立即呼叫緊急救援並依調度人員指示處理；新聞名詞的解釋，不能取代現場急救。"
-      },
-      {
-        "type": "heading",
-        "text": "別把傷者的過去當成急救資格"
-      },
-      {
-        "type": "paragraph",
-        "text": "幸福市曾有一宗年輕騎士事故，初期報導只留下「OHCA 送醫」幾個字，之後社群討論卻很快轉向傷者的過去，而不是現場究竟發生了什麼。事故新聞中的刑事紀錄、外貌與私生活，都不應被拿來判斷一個人是否值得急救。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "japan-ryokan-breakfast-time"
-    ],
-    "slug": "japan-onsen-small-towel-etiquette",
-    "route": "articles/japan-onsen-small-towel-etiquette/",
-    "section": "articles",
-    "title": "去日本泡湯，小毛巾到底放哪裡？先看浴場規則",
-    "category": "日本旅遊",
-    "summary": "小毛巾通常不泡進浴池，但各浴場設備與規則不同，入浴前先讀現場標示。",
-    "publishedDate": "2023-03-18",
-    "updatedDate": "2023-03-18",
-    "author": "旅遊編輯部",
-    "tags": [
-      "日本",
-      "溫泉",
-      "禮儀"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "第一次進日本大浴場，最讓人忙亂的往往不是水溫，而是手上的小毛巾：帶進去嗎？放頭上嗎？可以泡水嗎？最穩妥的原則是先看浴場自己的標示。"
-      },
-      {
-        "type": "heading",
-        "text": "通常先洗淨身體再入池"
-      },
-      {
-        "type": "paragraph",
-        "text": "許多浴場會要求先在洗浴區清洗身體，並避免讓毛巾進入浴池。小毛巾可放在浴池外的合適位置；有人會折好放在頭上，但這不是每個人或每個場所都必須照做的儀式。"
-      },
-      {
-        "type": "heading",
-        "text": "現場規則比網路口訣重要"
-      },
-      {
-        "type": "list",
-        "items": [
-          "確認刺青、年齡、長髮與泳衣等入浴規定",
-          "不在浴池內搓洗或使用清潔用品",
-          "長髮依現場要求束起，避免浸入池水",
-          "身體不適、飲酒後或不確定水溫時，不勉強久泡"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "不同旅館、公共浴場與溫泉設施可能有不同設備與習慣。看到標示不懂時，禮貌詢問工作人員，比把某一家旅館的做法當成全日本法律更可靠。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "new-zealand-winter-clothing"
-    ],
-    "slug": "iceland-windproof-before-umbrella",
-    "route": "articles/iceland-windproof-before-umbrella/",
-    "section": "articles",
-    "title": "去冰島帶傘之前，先確認外套到底能不能擋風",
-    "category": "冰島旅遊",
-    "summary": "冰島行李先處理防風、防潑水與分層，並讓穿著跟著地區、季節和活動調整。",
-    "publishedDate": "2022-11-06",
-    "updatedDate": "2022-11-06",
-    "author": "旅遊編輯部",
-    "tags": [
-      "冰島",
-      "防風",
-      "穿搭"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "冰島的體感不只由溫度決定。風、降水、停留時間和你是在市區走路、瀑布旁停留，還是長時間戶外活動，都會改變同一件外套的表現。"
-      },
-      {
-        "type": "heading",
-        "text": "先處理外層，再堆厚度"
-      },
-      {
-        "type": "list",
-        "items": [
-          "貼身層保持乾爽，避免流汗後一直濕著",
-          "中層依活動量保暖，方便穿脫",
-          "外層重視防風，並依行程準備防潑水或防水能力",
-          "鞋襪、帽子與手套也要能應付風與濕氣"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "傘在某些城市短程仍可能有用，但風大時不好控制，也不能取代防風外套。出發前與每天上路前，都應查看當地天氣、道路與安全資訊，必要時調整行程。"
-      },
-      {
-        "type": "note",
-        "text": "本文不提供即時天氣，也不保證任何季節一定晴朗或寒冷。高地、海岸、市區與自駕行程所需裝備可能不同。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [],
-    "slug": "platform-removal-does-not-equal-safety",
-    "route": "news/platform-removal-does-not-equal-safety/",
-    "section": "news",
-    "title": "系統越管越嚴，高風險貼文被刪除後，人就安全了嗎？",
-    "category": "網路與心理健康",
-    "summary": "移除內容可以降低擴散，但平台完成處置，不等於現實中已有人確認當事人安全。",
-    "publishedDate": "2022-05-09",
-    "updatedDate": "2022-05-12",
-    "author": "社會編輯部",
-    "tags": [
-      "平台治理",
-      "心理健康",
-      "網路安全"
-    ],
-    "contentType": "mixed",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "平台可能依文字、圖片與使用行為判斷高風險內容，採取降低觸及、移除貼文或限制帳號等措施。這些處置可以減少傷害內容擴散，卻不能證明貼文背後的人已經獲得協助。"
-      },
-      {
-        "type": "heading",
-        "text": "內容消失，不代表危機消失"
-      },
-      {
-        "type": "paragraph",
-        "text": "有些帳號會反覆發布、刪除，再用更模糊的方式表達痛苦。某個帳號曾在數月內反覆發布帶有告別意味的內容；系統多次移除貼文，但帳號持有人是否曾獲得實際協助，公開資料沒有答案。"
-      },
-      {
-        "type": "paragraph",
-        "text": "旁觀者若擔心當事人，不應留言嘲笑、責罵、起鬨或鼓吹傷害。能確認身分時，可聯絡可信任的親友、當地緊急服務或專業支持；若有立即危險，應優先尋求現實世界的緊急協助。"
-      },
-      {
-        "type": "heading",
-        "text": "治理不能只計算刪了幾篇"
-      },
-      {
-        "type": "paragraph",
-        "text": "平台仍需要處理可能傷害他人的內容，但成效不能只用移除速度衡量。警示、求助入口、人工複核與後續支持如何銜接，才決定系統是在整理版面，還是在接住真人。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "meeting-english-words-examples"
-    ],
-    "slug": "meeting-too-long-because-not-ended",
-    "route": "articles/meeting-too-long-because-not-ended/",
-    "section": "articles",
-    "title": "會議開太久，可能是因為會議還沒有結束",
-    "category": "職場",
-    "summary": "沒有結束的會議通常還在進行；想讓它變短，可以先決定今天到底要決定什麼。",
-    "publishedDate": "2021-11-30",
-    "updatedDate": "2021-11-30",
-    "author": "職場編輯部",
-    "tags": [
-      "會議",
-      "職場",
-      "效率"
-    ],
-    "contentType": "clickbait-but-mostly-true",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "會議超過一小時的人，通常已經開會超過六十分鐘。這不是管理學的新發現，而是時間在會議室裡仍然會繼續前進。"
-      },
-      {
-        "type": "heading",
-        "text": "沒有結論，常見特徵是尚未得出結論"
-      },
-      {
-        "type": "paragraph",
-        "text": "有人補充背景、有人回顧上次會議、有人提出下一次再討論。當大家都在說話，但沒有人知道今天要決定什麼，會議自然很難知道何時已經完成。"
-      },
-      {
-        "type": "paragraph",
-        "text": "想提早結束會議，最直接的方法之一是結束會議。但在那之前，最好先讓結束不只是主持人突然關掉視訊。"
-      },
-      {
-        "type": "heading",
-        "text": "最後提供一點真的有用的"
-      },
-      {
-        "type": "list",
-        "items": [
-          "會前寫清楚 agenda 與需要決定的問題",
-          "為每個決策指定最後負責人",
-          "把延伸討論移出本次會議，不讓每個問題都長出下一個問題",
-          "結束前記錄結論、待辦、負責人與期限"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "會議結束以後，會議就不再繼續。若還要再開，那會是另一場會議。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "japanese-curry-roux-storage"
-    ],
-    "slug": "japan-supermarket-discount-sticker",
-    "route": "articles/japan-supermarket-discount-sticker/",
-    "section": "articles",
-    "title": "日本超市晚間貼折扣，不代表買回飯店後可以放到隔天",
-    "category": "日本美食",
-    "summary": "折扣反映販售安排，不會延長保存期限；購買熟食前先看標示、冷藏條件與食用時間。",
-    "publishedDate": "2021-10-12",
-    "updatedDate": "2025-04-06",
-    "author": "旅遊編輯部",
-    "tags": [
-      "日本",
-      "超市",
-      "熟食"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "晚上逛日本超市看到熟食貼上折扣，確實很有吸引力。但折扣貼紙代表店家調整售價，不代表便當、生魚片或炸物因此多出一晚的保存時間。"
-      },
-      {
-        "type": "heading",
-        "text": "先看標示，再看折數"
-      },
-      {
-        "type": "list",
-        "items": [
-          "確認消費期限或賞味期限的標示與差別",
-          "查看商品是否需要冷藏，以及飯店是否有合適設備",
-          "估算回程、用餐與退房時間，不買明知吃不完的份量",
-          "包裝破損、溫度異常或氣味可疑時不要購買"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "不同店家、分店、日期與商品的貼標時間都可能不同，不存在「每天幾點一定半價」的通用保證。為了等更低折扣而讓冷藏熟食長時間留在不合適的環境，也不會比較省。"
-      },
-      {
-        "type": "paragraph",
-        "text": "買回飯店後應依標示保存並在合適時間食用。吃不完時，不要只因為看起來正常或聞起來沒壞，就假設隔天仍然安全。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [],
-    "slug": "cash-job-scam-mule-warning",
-    "route": "articles/cash-job-scam-mule-warning/",
-    "section": "articles",
-    "title": "急徵現金工讀、當日領薪：看到這幾種工作內容先停一下",
-    "category": "防詐與職場",
-    "summary": "工作只談快速現領，卻不肯說清楚雇主、地點與任務，可能不是普通的臨時工。",
-    "publishedDate": "2020-08-19",
-    "updatedDate": "2020-08-19",
-    "author": "生活安全編輯部",
-    "tags": [
-      "求職",
-      "詐騙",
-      "打工"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "「免經驗、快速錄取、當日現領」不一定都是詐騙，但如果徵才內容只強調錢，卻故意說不清楚公司、工作地點、負責人與實際任務，就應先停下來查證。"
-      },
-      {
-        "type": "heading",
-        "text": "這些要求不要當成普通跑腿"
-      },
-      {
-        "type": "list",
-        "items": [
-          "代收、代領或轉交來源不明的物品",
-          "提供自己的帳戶、提款卡、密碼或驗證資料",
-          "替陌生人處理金流，或依指示把東西交給下一個人",
-          "要求刪除對話、隱瞞雇主身分，或拒絕提供正式工作資訊"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "有人一開始並不知道自己在整條鏈裡扮演什麼角色。一名年輕人最初被告知只需要幫忙拿東西，直到第二次才發現事情不是普通跑腿。「只幫一次」仍可能留下身分、對話紀錄或法律風險。"
-      },
-      {
-        "type": "heading",
-        "text": "先保存，再求助"
-      },
-      {
-        "type": "paragraph",
-        "text": "不要繼續依可疑指示行動，也不要為了證明自己沒問題而私下對質。保存徵才頁面、帳號與對話，向可信任成人、警方、正式反詐或勞政管道求助；若已交出帳戶或證件資料，應儘快向相關機構說明。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "iceland-windproof-before-umbrella"
-    ],
-    "slug": "philippines-island-hopping-dry-bag",
-    "route": "articles/philippines-island-hopping-dry-bag/",
-    "section": "articles",
-    "title": "菲律賓跳島行程怎麼收隨身物品？防水袋不是塞滿就好",
-    "category": "菲律賓旅遊",
-    "summary": "手機、證件與乾衣分層收納，出發前檢查封口與破損，也別把所有重要物品押在同一袋。",
-    "publishedDate": "2020-02-22",
-    "updatedDate": "2020-02-22",
-    "author": "旅遊編輯部",
-    "tags": [
-      "菲律賓",
-      "跳島",
-      "行李"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "跳島行程會反覆上下船、碰到浪花、濕腳與沙子。把所有東西塞進一個防水袋看似簡單，但袋子一旦沒封好，手機、證件、現金與乾衣就會一起受影響。"
-      },
-      {
-        "type": "heading",
-        "text": "重要物品分層，也分散"
-      },
-      {
-        "type": "list",
-        "items": [
-          "手機與小型電子用品另加可密封內袋",
-          "證件只帶行程必要部分，並依需求保留備份",
-          "乾衣與濕衣分開，避免回程才發現全部潮掉",
-          "少量現金分開收，不把所有重要物品放在同一處"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "每次出發前檢查袋身、接縫與封口是否破損，依產品方式正確捲折或密封。所謂防水仍有使用條件，不代表任何袋子在所有深度、時間與碰撞下都絕對不進水。"
-      },
-      {
-        "type": "paragraph",
-        "text": "船家、島嶼與活動內容不同，能帶上船的行李和安全裝備也可能不同。先問清楚當天安排，貴重物品能不帶就不要全帶。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "japan-supermarket-discount-sticker"
-    ],
-    "slug": "japan-onigiri-wrapper-guide",
-    "route": "articles/japan-onigiri-wrapper-guide/",
-    "section": "articles",
-    "title": "日本便利商店飯糰包裝怎麼拆？先不要一次把塑膠全撕掉",
-    "category": "日本美食",
-    "summary": "海苔與飯分開的三段式包裝，照著 1、2、3 拆，通常比整包剝開更容易成功。",
-    "publishedDate": "2019-09-26",
-    "updatedDate": "2019-09-26",
-    "author": "旅遊編輯部",
-    "tags": [
-      "日本",
-      "便利商店",
-      "飯糰"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "第一次拆日本便利商店飯糰，很容易看到一條線就一路撕到底，最後海苔留在塑膠裡，飯則握在手上。包裝上的 1、2、3 通常不是商品排名，而是拆封順序。"
-      },
-      {
-        "type": "heading",
-        "text": "常見三段式包裝"
-      },
-      {
-        "type": "list",
-        "items": [
-          "先沿著標示 1 的中線撕開，繞過飯糰底部",
-          "依標示抽出一側塑膠，再抽出另一側",
-          "讓外層海苔包回飯糰表面，再開始吃"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "動作不需要快，也不要一開始把整張塑膠攤平。海苔和飯原本被不同塑膠層隔開，就是為了在拆封前減少海苔受潮。"
-      },
-      {
-        "type": "note",
-        "text": "飯糰包裝不只一種。圓形、手卷、已包上海苔或特殊造型商品，應直接看包裝箭頭與圖示，不必硬套三段式方法。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "fish-bone-stuck-in-throat"
-    ],
-    "slug": "lunchbox-room-temperature-safety",
-    "route": "articles/lunchbox-room-temperature-safety/",
-    "section": "articles",
-    "title": "便當放到下午還能吃嗎？不要只靠聞起來有沒有壞",
-    "category": "飲食與生活",
-    "summary": "能不能吃取決於食材、溫度、放置時間與保存方式；沒有異味不代表一定安全。",
-    "publishedDate": "2019-05-17",
-    "updatedDate": "2023-08-11",
-    "author": "生活編輯部",
-    "tags": [
-      "便當",
-      "保存",
-      "食品安全"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "早上帶出的便當到了下午能不能吃，不能只看時鐘，也不能只靠聞味道。食材原本的衛生、環境溫度、放了多久、是否持續冷藏或保溫，都會影響風險。"
-      },
-      {
-        "type": "heading",
-        "text": "先問保存過程"
-      },
-      {
-        "type": "list",
-        "items": [
-          "煮好後是否在合適時間內降溫與冷藏",
-          "通勤途中是否長時間放在高溫車內或日照處",
-          "抵達後有沒有立即冷藏，或使用可靠的保冷、保溫方式",
-          "是否含有較容易變質的肉、蛋、海鮮、乳製品或高含水食材"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "有些造成食物中毒的微生物，不一定會讓食物立刻出現酸味、黏液或明顯外觀變化。重新加熱也不能保證消除所有因不當保存產生的風險。"
-      },
-      {
-        "type": "heading",
-        "text": "不確定時，不要用一口來測試"
-      },
-      {
-        "type": "paragraph",
-        "text": "若便當在不明或不適合的溫度下放了很久、容器膨脹滲漏，或你無法確認保存過程，丟棄通常比勉強吃完安全。幼兒、孕婦、高齡者與免疫力較弱者更不適合冒險。"
-      },
-      {
-        "type": "note",
-        "text": "不同食材與設備條件不同，本文不提供一個適用所有便當的固定小時數。應依食品標示與當地食安機關指引處理。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
       "japan-onsen-small-towel-etiquette"
     ],
     "slug": "japan-ryokan-breakfast-time",
@@ -3241,155 +3390,6 @@
       {
         "type": "paragraph",
         "text": "旅館規模、房價與住宿方案都會影響服務方式。訂房頁與入住說明才是該次住宿的依據，不需要把一次經驗當成全日本旅館都一樣。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [],
-    "slug": "school-nickname-bullying-boundary",
-    "route": "articles/school-nickname-bullying-boundary/",
-    "section": "articles",
-    "title": "被叫綽號只是玩笑？有些校園霸凌，連受害者都很難說清楚",
-    "category": "校園與心理",
-    "summary": "當全班只剩綽號、外貌嘲笑與「大家都這樣叫」，玩笑可能已經變成沒人負責的壓力。",
-    "publishedDate": "2018-02-06",
-    "updatedDate": "2018-02-06",
-    "author": "生活編輯部",
-    "tags": [
-      "校園",
-      "綽號",
-      "人際關係"
-    ],
-    "contentType": "mixed",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "有些綽號單獨看並不嚴重，甚至最初來自朋友間的玩笑。但當全班只用綽號、不再使用本名，還把外貌、身體特徵或家庭背景反覆變成笑點時，它的意義就可能改變。"
-      },
-      {
-        "type": "heading",
-        "text": "跟著笑，不代表真正同意"
-      },
-      {
-        "type": "paragraph",
-        "text": "被笑的人可能一起笑、主動重複綽號，或在別人詢問時說「沒關係」。這有時是為了讓場面趕快過去，也可能是因為反對只會帶來更多注意。表面配合不能直接當成長期同意。"
-      },
-      {
-        "type": "paragraph",
-        "text": "當老師或家長詢問時，旁人常回答「大家都這樣叫」。問題正可能藏在這句話裡：沒有單一個人承認自己在欺負誰，但每個人都參與了一點，最後形成一整套沒有人願意負責的氣氛。"
-      },
-      {
-        "type": "heading",
-        "text": "判斷邊界，看的是影響"
-      },
-      {
-        "type": "paragraph",
-        "text": "可以觀察對方是否曾要求停止、是否刻意避開群體、稱呼是否只針對某個特徵，以及拒絕後是否遭到報復。最簡單的起點，是恢復使用對方希望被稱呼的名字，並讓求助不必先證明自己「真的受不了」。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "philippines-island-hopping-dry-bag"
-    ],
-    "slug": "singapore-hawker-centre-first-timer",
-    "route": "articles/singapore-hawker-centre-first-timer/",
-    "section": "articles",
-    "title": "第一次去新加坡熟食中心，先找座位還是先點餐？",
-    "category": "新加坡旅遊",
-    "summary": "先觀察現場動線、人潮與桌面規則，再分工找位、點餐和取餐，吃完記得歸還餐具。",
-    "publishedDate": "2017-12-02",
-    "updatedDate": "2024-01-15",
-    "author": "旅遊編輯部",
-    "tags": [
-      "新加坡",
-      "熟食中心",
-      "自由行"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "熟食中心用餐尖峰人很多，第一次去最容易卡在「先排隊還是先找位」。沒有適用所有場所的單一答案：有人同行時可以分工，獨自用餐則要先觀察座位、人潮、攤位取餐方式與現場標示。"
-      },
-      {
-        "type": "heading",
-        "text": "先看一圈再行動"
-      },
-      {
-        "type": "list",
-        "items": [
-          "確認攤位是現場等候、自取，還是會送到桌邊",
-          "熱門時段先估計座位與排隊時間，不讓餐點拿到後無處可坐",
-          "桌上若有物品或明確占位訊號，不要直接移動",
-          "備妥合適付款方式，但各攤接受方式可能不同"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "點餐時可先看菜單與編號，不確定配料、辣度或價格就先問。熟食中心由許多不同攤商組成，不應假設每一家都使用同一套點餐與收款方式。"
-      },
-      {
-        "type": "heading",
-        "text": "吃完不是把碗留在桌上就走"
-      },
-      {
-        "type": "paragraph",
-        "text": "依現場標示把托盤、餐具與垃圾送到指定回收處，並留意不同餐具的分類。規則可能隨場所調整，當地告示比多年前的網路攻略更可靠。"
-      }
-    ]
-  },
-  {
-    "heroImage": null,
-    "relatedArticles": [
-      "quality-life-small-habits"
-    ],
-    "slug": "air-conditioner-dripping-checklist",
-    "route": "articles/air-conditioner-dripping-checklist/",
-    "section": "articles",
-    "title": "冷氣室內機滴水怎麼辦？先檢查這幾個常見原因",
-    "category": "居家",
-    "summary": "先停機、保護電器與地面，再從濾網、排水、濕度與安裝狀況判斷是否需要專業檢查。",
-    "publishedDate": "2017-09-14",
-    "updatedDate": "2024-06-20",
-    "author": "生活編輯部",
-    "tags": [
-      "冷氣",
-      "居家維修",
-      "夏天"
-    ],
-    "contentType": "useful",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "冷氣室內機滴水時，先把下方怕水的電器、家具與地板保護好。水若接近插座、延長線或機內電路，應停止使用並交由專業人員處理，不要一邊滴水一邊繼續運轉。"
-      },
-      {
-        "type": "heading",
-        "text": "常見原因不只一個"
-      },
-      {
-        "type": "list",
-        "items": [
-          "濾網積塵造成風量下降，冷凝與結霜狀況異常",
-          "排水管阻塞、折彎、脫落或坡度不合",
-          "室內濕度高，出風口或管線表面凝結水氣",
-          "機體安裝角度、保溫材或管線施工出現問題"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "使用者可依說明書清潔可拆式濾網，並觀察滴水位置與發生時機。但不要自行拆開機殼、碰觸電路、灌入不明清潔劑，或用尖銳工具深入排水管。"
-      },
-      {
-        "type": "heading",
-        "text": "什麼時候直接找人檢查"
-      },
-      {
-        "type": "paragraph",
-        "text": "清潔濾網後仍持續漏水、反覆結冰、有異味或異音、排水流向牆內，或機器近期才安裝維修，都應由原廠或合格冷氣技術人員檢查。把機型、滴水位置與發生時間拍下來，有助於說明問題。"
       }
     ]
   }

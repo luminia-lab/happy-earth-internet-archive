@@ -83,7 +83,9 @@
     }
     const foot=document.createElement('p');
     foot.textContent='已停止相機。航班年份尚需確認；這是條碼辨識結果，不代表已寫入飛行紀錄。';
-    output.replaceChildren(header,list,foot);
+    const text=['航空條碼｜有效登機證條碼',...Array.from(list.children,row=>row.textContent),foot.textContent].join('\n');
+    const exportBlock=global.BoardingExport?.createActions(document,navigator,text,{copy:'複製航班摘要',share:'分享航班摘要'});
+    output.replaceChildren(header,list,foot,...(exportBlock?[exportBlock]:[]));
     output.hidden=false;
     notice.textContent='掃描成功。你可以核對航段，或再次開啟相機掃下一張。';
     haltCamera('成功：已解析 '+legs.length+' 個航段。',true);

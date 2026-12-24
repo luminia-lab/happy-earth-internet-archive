@@ -7,6 +7,7 @@ const siteRoot = resolve(repoRoot, requestedRoot);
 const failures = [];
 // Verify the self-hosted calendar calculation and controls before deployment.
 await import('./test-calendar.mjs');
+await import('./test-currency-export.mjs');
 
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });

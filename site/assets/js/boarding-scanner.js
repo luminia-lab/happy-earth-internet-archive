@@ -13,6 +13,7 @@
   let generation = 0;
   let busy = false;
   let previewUrls = [];
+  const exportByCard = new WeakMap();
 
   const fields = {
     passengerName: ['旅客姓名', 'Passenger name'],
@@ -163,6 +164,14 @@
     } else {
       card.append(make('p', '條碼辨識成功，但未通過目前的 BCBP 格式檢查：' + inspection.reason + ' 已保留完整原文，不從圖片上的印刷文字猜測航班資料。', 'scanner-hint'));
     }
+    // Export the same decoded values and annotations that were shown, not invented fields.
+    const exportText = window.BoardingExport?.readableCard(card,typeTitle,item.format||'Barcode',decoded?undefined:item.text);
+    if(exportText){
+      exportByCard.set(card,exportText);
+      const exportBlock=window.BoardingExport.createActions(document,navigator,exportText);
+      card.insertBefore(exportBlock,card.children[1]||null);
+      card.insertBefore(make('p','結果可能包含姓名、訂位代號、票號等個人資料；請確認分享對象。','scanner-hint scanner-export-hint'),exportBlock.nextSibling);
+    }
     const details = make('details', undefined, 'scanner-raw');
     details.append(make('summary', '完整條碼原文'), make('pre', item.text));
     const copy = make('button', '複製原文');
@@ -245,7 +254,14 @@
     busy = false;
     if (!entries.length) return setStatus('已嘗試原圖、分區裁切、提高對比與角度校正，仍沒有讀到有效條碼。可改用條碼局部截圖或重新拍攝。', true);
     resultsBox.hidden = false;
-    resultsBox.replaceChildren(...entries.map(addResult));
+    const cards=entries.map(addResult);
+    const exportTexts=cards.map(card=>exportByCard.get(card)).filter(Boolean);
+    if(exportTexts.length>1){
+      const toolbar=make('div',undefined,'scanner-batch-export');
+      toolbar.append(make('strong','全部 '+exportTexts.length+' 筆結果'),
+        window.BoardingExport.createActions(document,navigator,exportTexts.map((t,i)=>'【'+(i+1)+'】\n'+t).join('\n\n──────────\n\n'),{copy:'複製全部結果',share:'分享全部結果'}));
+      resultsBox.replaceChildren(toolbar,...cards);
+    }else resultsBox.replaceChildren(...cards);
     setStatus('找到 ' + entries.length + ' 個條碼。全部結果都只在目前的瀏覽器畫面中。');
   }
 

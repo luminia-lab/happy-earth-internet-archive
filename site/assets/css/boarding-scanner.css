@@ -8,3 +8,6 @@
 .scanner-booking-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0;padding:13px 15px;background:#edf5fa;border:1px solid #d8e6ef;border-radius:12px}
 .scanner-booking-summary small{display:block;color:#607487;font-size:.81rem;margin-bottom:4px}
 .scanner-booking-summary strong{display:block;font-size:1.27rem;letter-spacing:.04em;color:#214b66;word-break:break-word}
+
+/* Explicit result export, including mobile share sheet and copy fallback. */
+.scanner-export{margin:10px 0 6px;min-width:0}.scanner-export-buttons{display:flex;gap:8px;flex-wrap:wrap}.scanner-export-buttons .button{margin:0;min-height:40px}.scanner-export-status{margin:4px 0 0;font-size:.82rem;color:#326f50;min-height:0}.scanner-export-status:empty{display:none}.scanner-export-manual{width:100%;max-width:100%;border:1px solid #b8cdc1;border-radius:7px;padding:9px;font:inherit;font-size:.86rem;box-sizing:border-box;resize:vertical;white-space:pre-wrap}.scanner-export-manual[hidden]{display:none}.scanner-export-hint{margin:2px 0 9px}.scanner-batch-export{padding:13px;border:1px solid #d7e4dc;border-radius:10px;background:#f4faf6}

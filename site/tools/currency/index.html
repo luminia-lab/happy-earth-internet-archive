@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>多幣別匯率計算機｜幸福地球</title>
+  <meta name="description" content="同時換算新臺幣、美元、紐幣、澳幣、歐元、日圓等多種貨幣。支援混合付款及剩餘金額，使用最新可取得的參考匯率。">
+  <link rel="stylesheet" href="../../assets/css/common.css">
+  <link rel="stylesheet" href="../../assets/css/currency.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="../../"><span class="brand-mark">🌍</span><span>幸福地球</span></a><nav class="nav"><a href="../../">首頁</a><a href="../">實用工具</a><a href="../../articles/">文章</a></nav></div></header>
+<main class="container fx-shell">
+  <nav class="fx-crumb"><a href="../../">幸福地球</a> ／ <a href="../">實用工具</a></nav>
+  <h1>多幣別匯率計算機</h1>
+  <p class="fx-intro">修改任一幣別金額，其他欄位立即同步換算。</p>
+  <noscript><p>請啟用 JavaScript 才能使用換算工具。</p></noscript>
+  <div class="fx-panel fx-rates">
+    <div class="fx-rate-top">
+      <div><p id="fx-status" role="status" aria-live="polite">正在取得最新參考匯率……</p><p id="fx-source-date" class="fx-note"></p></div>
+      <button type="button" class="fx-secondary" id="fx-refresh">更新匯率</button>
+    </div>
+    <div id="fx-rows" class="fx-rows" aria-label="同步換算金額"></div>
+    <div class="fx-actions"><button type="button" id="fx-add" class="fx-secondary">＋ 新增幣別</button><button type="button" id="fx-reset" class="fx-secondary">恢復預設幣別</button><button type="button" id="fx-clear" class="fx-secondary">清除金額</button></div>
+    <p id="fx-active" class="fx-note" aria-live="polite"></p>
+  </div>
+  <details class="fx-panel fx-mixed" id="fx-mixed">
+    <summary>混合付款與剩餘金額</summary>
+    <p class="fx-note">先在上方輸入應收金額，再於下方填旅客已付的各種貨幣。剩餘金額會同步以目前選定的幣別顯示；同一幣別可以分次付款。</p>
+    <div class="fx-total" id="fx-total">應收金額 —</div>
+    <div id="fx-payments" class="fx-payments"></div>
+    <div class="fx-actions"><button type="button" id="fx-add-payment" class="fx-secondary">＋ 新增付款</button><button type="button" id="fx-clear-payments" class="fx-secondary">清除付款</button></div>
+    <p id="fx-payment-error" class="fx-note" role="status"></p>
+    <div class="fx-balance">
+      <div><span>已收合計</span><strong id="fx-paid">—</strong></div>
+      <div><span id="fx-balance-label">尚餘應收</span><strong id="fx-balance">—</strong></div>
+    </div>
+    <dl class="fx-equivalents" id="fx-equivalents"></dl>
+    <p class="fx-note">估算不含現鈔兌換價差、刷卡費、手續費或約定的收款進位。</p>
+  </details>
+  <section class="fx-sources">
+    <p>資料：<a href="https://frankfurter.dev/zh-tw/">Frankfurter 參考匯率</a>；備援 <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>。參考匯率依資料來源發布時程更新，並非秒級即時成交價；每次開頁或手動更新才會取新資料。所有輸入金額僅在瀏覽器計算，不會傳送給匯率服務。</p>
+  </section>
+</main>
+<footer class="footer"><div class="container">幸福地球｜實用工具　<a href="../">返回工具列表</a></div></footer>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/currency.js?v=20261224"></script>
+</body>
+</html>

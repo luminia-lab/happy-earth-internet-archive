@@ -110,6 +110,8 @@
       setText('term',data.term);setText('next-term',data.nextTerm);setText('chong',data.chong);
       setText('yi',data.yi.join('、')||'無');setText('ji',data.ji.join('、')||'無');
       setText('moon-name',data.moon);setText('illumination','月面照亮 '+(100*data.illumination).toFixed(1)+'%');setText('elongation','日月黃經差 '+data.angle.toFixed(1)+'° · 臺灣 12:00');
+      const extra=root.calendarDailyExtra?.[chosen]||'';
+      setText('calendar-daily-extra',extra);$('calendar-daily-extra').hidden=!extra;
       setText('tide-trend',data.trend);drawMoon($('moon-picture'),data.angle);
       const qlist=$('moon-quarters');qlist.replaceChildren();
       for(const q of data.quarters){const item=doc.createElement('div'),dt=doc.createElement('dt'),dd=doc.createElement('dd');dt.textContent=QUARTERS[q.quarter];dd.textContent=TW_FMT.format(q.time.date);item.append(dt,dd);qlist.append(item);}

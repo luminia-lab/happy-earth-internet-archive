@@ -48,7 +48,7 @@ class Element {
 const elements=new Map();
 const document={getElementById(id){if(!elements.has(id))elements.set(id,new Element());return elements.get(id);},createElement(tag){return new Element(tag);}};
 const context=createContext({document,console,Intl,Date,Math});
-for(const p of ['../site/assets/vendor/calendar/lunar.js','../site/assets/vendor/calendar/astronomy.js','../site/assets/js/calendar.js']){
+for(const p of ['../site/assets/vendor/calendar/lunar.js','../site/assets/vendor/calendar/astronomy.js','../site/assets/data/calendar-daily.js','../site/assets/js/calendar.js']){
  runInContext(readFileSync(new URL(p,import.meta.url),'utf8'),context,{filename:p});
 }
 const el=id=>document.getElementById(id);
@@ -62,3 +62,31 @@ const firstButton=el('month-grid').children.find(e=>e.tag==='button');firstButto
 assert.equal(el('selected-date').value,'2026-12-01');
 assert.equal(el('moon-quarters').children.length,4);
 console.log('PASS browser-global script execution and date/month interactions (DOM simulation)');
+
+const extraMap=context.calendarDailyExtra;
+assert.equal(Object.keys(extraMap).length,36160);
+let date=new Date('1952-01-01T00:00:00Z');let dual=0;
+for(const [iso,value] of Object.entries(extraMap)){
+ assert.equal(iso,date.toISOString().slice(0,10));
+ assert.match(value,/^[+−]\d+\.\d{3}(?: ／ [+−]\d+\.\d{3})?$/u);
+ if(value.includes(' ／ '))dual++;
+ date.setUTCDate(date.getUTCDate()+1);
+}
+assert.equal(date.toISOString().slice(0,10),'2051-01-01');
+assert.equal(dual,65);
+for(const [day,value] of [
+ ['1952-01-01','−4.285'],
+ ['1951-12-31',''],
+ ['1952-08-06','+0.755 ／ −0.375'],
+ ['1950-06-15',''],
+ ['2050-12-31','−2.404'],
+ ['2051-01-01',''],
+ ['2026-12-24',extraMap['2026-12-24']]
+]){
+ el('selected-date').value=day;el('selected-date').handlers.change();
+ assert.equal(el('calendar-daily-extra').textContent,value);
+ assert.equal(el('calendar-daily-extra').hidden,!value);
+ assert.match(el('elongation').textContent,/日月黃經差/);
+ assert.match(el('tide-trend').textContent,/大潮|小潮/);
+}
+console.log('PASS daily display range, exact sign/precision, dual display, and missing-value reset');

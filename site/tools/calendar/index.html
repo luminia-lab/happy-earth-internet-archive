@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>農民曆・月相與潮汐｜幸福地球</title>
+  <meta name="description" content="國農曆日期、節氣、傳統宜忌、月相與天文大潮小潮趨勢，並提供中央氣象署各地潮汐預報入口。">
+  <link rel="stylesheet" href="../../assets/css/common.css">
+  <link rel="stylesheet" href="../../assets/css/calendar.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="../../"><span class="brand-mark">🌍</span><span>幸福地球</span></a><nav class="nav"><a href="../../">首頁</a><a href="../">實用工具</a><a href="../../articles/">文章</a></nav></div></header>
+<main class="container earth-calendar">
+  <nav class="calendar-crumb"><a href="../../">幸福地球</a> ／ <a href="../">實用工具</a></nav>
+  <h1>農民曆・月相與潮汐</h1>
+  <p class="calendar-intro">選一天看看月亮、農曆、節氣與傳統宜忌。所有日期以臺灣時間（UTC+8）計算。</p>
+  <noscript><p>請啟用 JavaScript 才能計算日期及月相。</p></noscript>
+  <p id="calendar-error" role="alert" hidden></p>
+  <div class="calendar-layout">
+    <section class="calendar-panel calendar-month" aria-labelledby="month-title">
+      <div class="calendar-date-controls">
+        <button type="button" id="prev" aria-label="上個月">〈</button>
+        <h2 id="month-title">月曆</h2>
+        <button type="button" id="next" aria-label="下個月">〉</button>
+      </div>
+      <div class="calendar-date-controls calendar-picker">
+        <label for="selected-date">查詢日期</label><input id="selected-date" type="date" min="1901-01-01" max="2099-12-31">
+        <button type="button" id="today">今天</button>
+      </div>
+      <div class="calendar-week" aria-hidden="true"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+      <div id="month-grid" class="calendar-grid" aria-label="月曆日期"></div>
+      <p class="calendar-note">小字為農曆日期、節氣或精確的四大月相發生日。點選日期查看詳細資料。</p>
+    </section>
+    <div class="calendar-details" id="daily-details" aria-live="polite">
+      <section class="calendar-panel">
+        <p class="calendar-kicker" id="solar-date">國曆日期</p>
+        <h2 class="calendar-lunar" id="lunar-date">農曆</h2>
+        <p id="ganzhi" class="calendar-muted"></p>
+        <p id="festival"></p>
+        <dl class="calendar-facts"><div><dt>當日節氣</dt><dd id="term">—</dd></div><div><dt>下一節氣</dt><dd id="next-term">—</dd></div><div><dt>沖煞（民俗）</dt><dd id="chong">—</dd></div></dl>
+        <div class="calendar-custom"><div><h3>宜</h3><p id="yi">—</p></div><div><h3>忌</h3><p id="ji">—</p></div></div>
+        <p class="calendar-note">宜忌與沖煞採傳統曆法資料，不同版本可能有異；不是科學預測，也不代表安全或必然吉凶。</p>
+      </section>
+      <section class="calendar-panel moon-panel">
+        <h2>月亮與潮汐</h2>
+        <div class="moon-header"><canvas id="moon-picture" width="144" height="144" aria-hidden="true"></canvas><div><p id="moon-name" class="moon-name">月相</p><p id="illumination"></p><p id="elongation" class="calendar-muted"></p></div></div>
+        <p id="tide-trend" class="tide-trend">—</p>
+        <p class="calendar-note">以所選日臺灣時間中午的日月黃經差估計天文潮差趨勢：以距朔望或上下弦 22.5° 內為接近，其他為過渡期。此分類是本站示意門檻。新月、滿月附近通常有較大潮差；上下弦附近通常較小。這不是任何港口的潮汐預報。</p>
+        <h3>接下來四大月相</h3>
+        <dl class="moon-quarters" id="moon-quarters"></dl>
+        <a class="calendar-official" href="https://www.cwa.gov.tw/V8/C/M/tide.html" target="_blank" rel="noopener noreferrer">查氣象署各地實際潮汐預報 ↗</a>
+        <p class="calendar-note">釣魚、觀潮、潮間帶活動前，請查當地滿乾潮時間、潮高、浪況及警特報。魚況還受魚種、海流、水溫、風浪等影響，不提供單靠月相的咬餌時段預測。</p>
+      </section>
+    </div>
+  </div>
+  <section class="calendar-sources">
+    <h2>資料與計算方式</h2>
+    <p>農曆、干支、節氣及傳統宜忌：<a href="https://github.com/6tail/lunar-javascript/tree/v1.7.9">lunar-javascript 1.7.9</a>（MIT）。月相黃經差、照亮比例與四大月相時刻：<a href="https://github.com/cosinekitty/astronomy/tree/v2.1.19">Astronomy Engine 2.1.19</a>（MIT）。兩者均由本站提供並在裝置上計算。支援 1901–2099 年。</p>
+    <p>官方核對：<a href="https://data.gov.tw/dataset/157677">中央氣象署日曆資料</a>、<a href="https://data.gov.tw/dataset/7038">未來一個月潮汐預報資料</a>。大、小潮說明參考 <a href="https://oceanservice.noaa.gov/facts/springtide.html">NOAA Ocean Service</a>；實際潮汐時間、高度與潮差分類仍因地點而異。</p>
+  </section>
+</main>
+<footer class="footer"><div class="container">幸福地球｜實用工具　<a href="../">返回工具列表</a></div></footer>
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/vendor/calendar/lunar.js"></script>
+<script src="../../assets/vendor/calendar/astronomy.js"></script>
+<script src="../../assets/js/calendar.js"></script>
+</body>
+</html>

@@ -5,6 +5,8 @@ const repoRoot = resolve(import.meta.dirname, '..');
 const requestedRoot = process.env.SITE_ROOT || process.argv[2] || 'site';
 const siteRoot = resolve(repoRoot, requestedRoot);
 const failures = [];
+// Verify the self-hosted calendar calculation and controls before deployment.
+await import('./test-calendar.mjs');
 
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });

@@ -119,7 +119,7 @@ function init(doc,fetcher,storage=null){
  try{
   const saved=JSON.parse(storage?.getItem(PREF_KEY)||'null');
   if(saved?.version===1){
-   selected=['TWD','USD',...new Set((Array.isArray(saved.selected)?saved.selected:DEFAULT).filter(c=>goodCode(c)&&c!=='TWD'&&c!=='USD'))].slice(0,12);
+   selected=['TWD',...new Set((Array.isArray(saved.selected)?saved.selected:DEFAULT).filter(c=>goodCode(c)&&c!=='TWD'))].slice(0,12);
    if(goodCode(saved.base)&&selected.includes(saved.base))base=saved.base;else base=selected.includes('NZD')?'NZD':'TWD';
    baseLocked=saved.baseLocked===true;customOn=saved.customOn===true;anchor=goodCode(saved.anchor)?saved.anchor:base;
    sets=cleanSets(saved.sets);snapshot=cleanSnapshot(saved.snapshot);remember=true;
@@ -160,9 +160,15 @@ function init(doc,fetcher,storage=null){
  function validAmountInput(input,text){const val=parseAmount(text);input.setAttribute('aria-invalid',String(Number.isNaN(val)));return val;}
  function switchBase(next){
   if(next===base)return;
+  const rates=effective(),amount=parseExpression(raw),value=Number.isFinite(amount)?convert(amount,base,next,rates):null;
+  // A selected percentage belongs to the original amount, even after changing currency.
+  if(quick){
+   const original=convert(quick.original,base,next,rates);
+   const result=percentage(original,quick.kind,quick.rate);
+   if(result){quick={...quick,base:next,original,...result};undo={base:next,raw:calculationText(original)};raw=calculationText(quick.showOther?quick.other:quick.primary);base=next;return;}
+  }
   quick=null;undo=null;
-  const amount=parseExpression(raw),value=Number.isFinite(amount)?convert(amount,base,next,effective()):null;
-  raw=value===null?'':calculationText(value);base=next;
+  raw=value===null?'':editableFormat(value);base=next;
  }
  function renderControls(){
   fillSelect($('fx-base-select'),base,selected);$('fx-base-lock').checked=baseLocked;
@@ -195,30 +201,47 @@ function init(doc,fetcher,storage=null){
   raw=calculationText(result.primary);updateValues();
  }
  function showQuick(){
-  const result=$('fx-percent-result'),other=$('fx-percent-other');
+  $('fx-percent-title').textContent='百分比快捷鍵 · '+base;
+  const result=$('fx-percent-result'),other=$('fx-percent-other'),peek=$('fx-percent-equivalent'),values=$('fx-percent-equivalent-values');
   const amount=quick?.base===base?quick.original:parseExpression(raw);
   for(const [id,kind,rate] of [['fx-fee-15','fee',1.5],['fx-reward-1','reward',1],['fx-reward-2','reward',2],['fx-reward-3','reward',3],['fx-deposit-10','deposit',10],['fx-deposit-15','deposit',15],['fx-deposit-20','deposit',20]])$(id).disabled=!percentage(amount,kind,rate);
   $('fx-calc-undo').disabled=!undo||undo.base!==base;
-  result.hidden=!quick;other.hidden=!quick||quick.kind==='fee';
-  if(!quick){result.textContent='';return;}
+  result.hidden=!quick;other.hidden=!quick||quick.kind==='fee';peek.hidden=!quick||quick.kind==='fee';values.replaceChildren();
+  if(!quick){result.textContent='';peek.open=false;return;}
   const labels={fee:['加收後總額','手續費'],reward:['回饋金額','扣除回饋後'],deposit:['定金金額','剩餘款']};
   const [first,second]=labels[quick.kind];
   result.textContent='原金額 '+base+' '+format(quick.original)+'｜'+quick.rate+'% '+first+' '+format(quick.primary)+'｜'+second+' '+format(quick.other);
   other.textContent=quick.showOther?'改算'+first:'改算'+second;
+  if(quick.kind!=='fee'){
+   const label=quick.showOther?first:second,amount=quick.showOther?quick.primary:quick.other;
+   $('fx-percent-equivalent-label').textContent='查看'+label+'的各幣別金額';
+   const rates=effective();
+   for(const code of selected){
+    const line=make('div'),dt=make('dt',null,code+' '+name(code)),dd=make('dd',null,format(convert(amount,base,code,rates)));
+    line.append(dt,dd);values.append(line);
+   }
+  }
  }
  function renderRows(){
   rows.replaceChildren();rowInputs.clear();
   for(const code of selected){
     const index=selected.indexOf(code),row=make('div','fx-row'),currency=make('div','fx-currency');
     let select=null;
-    if(index<2){currency.append(make('span','fx-code',code),make('span','fx-name',name(code)));}
+    if(index===0){currency.append(make('span','fx-code',code),make('span','fx-name',name(code)));}
     else{select=selectCurrency(code,selected.filter(c=>c!==code),'第 '+(index+1)+' 列貨幣');select.addEventListener('change',()=>{
       const next=select.value;if(selected.includes(next)||(baseLocked&&base===code))return;
       if(base===code)switchBase(next);
       selected[index]=next;renderRows();renderControls();updateValues();persist();});currency.append(select,make('span','fx-name',name(code)));}
     const input=make('input','fx-value');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.setAttribute('aria-label',code+' '+name(code)+'金額');input.placeholder='—';
     input.addEventListener('input',()=>{if(baseLocked&&base!==code){updateValues();return;}if(code!==base||raw!==input.value){quick=null;undo=null;}base=code;raw=input.value;$('fx-base-select').value=base;updateValues(input);persist();});
-    input.addEventListener('focus',()=>{if(base!==code&&!input.readOnly)input.select();});
+    input.addEventListener('focus',()=>{
+     if(base===code||baseLocked||input.readOnly)return;
+     const amount=parseExpression(raw);
+     // Selecting an available conversion preserves its value. If no rate is available,
+     // keep the previous base until the user explicitly edits this field.
+     if(!Number.isFinite(amount)||convert(amount,base,code,effective())===null){input.select();return;}
+     switchBase(code);updateValues();persist();input.select();
+    });
     input.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key==='=')&&base===code&&!input.readOnly){event.preventDefault();commitExpression();}});
     const inline=make('div','fx-calc-inline'),keys=make('div','fx-calc-keys'),preview=make('span','fx-calc-preview');
     inline.setAttribute('aria-label',code+' 算式操作');
@@ -234,7 +257,7 @@ function init(doc,fetcher,storage=null){
     }
     inline.append(keys,preview);
     const remove=make('button','fx-remove','×');remove.type='button';remove.setAttribute('aria-label','移除 '+code);
-    if(index<2)remove.style.visibility='hidden';else remove.addEventListener('click',()=>{if(baseLocked&&code===base)return;if(code===base)switchBase('TWD');selected=selected.filter(c=>c!==code);renderRows();renderControls();updateValues();persist();});
+    if(index===0)remove.style.visibility='hidden';else remove.addEventListener('click',()=>{if(baseLocked&&code===base)return;if(code===base)switchBase('TWD');selected=selected.filter(c=>c!==code);renderRows();renderControls();updateValues();persist();});
     row.append(currency,input,remove,inline);rows.append(row);rowInputs.set(code,{row,input,select,remove,inline,preview});
   }
   $('fx-add').disabled=selected.length>=12||!options().some(c=>!selected.includes(c));
@@ -296,7 +319,8 @@ function init(doc,fetcher,storage=null){
     input.setAttribute('aria-invalid',String(isBase&&Number.isNaN(amount)));
    }
    $('fx-base-select').value=base;
-   $('fx-lock-hint').textContent=baseLocked?'已鎖定 '+base+'：只有基準金額可修改；可在上方選擇其他基準貨幣。':'未鎖定時，可以編輯任一列；編輯的幣別會成為換算基準。';
+   $('fx-lock-hint').textContent=baseLocked?'已鎖定 '+base+'：只有基準金額可修改；可在上方選擇其他基準貨幣。':'未鎖定時，點選或編輯任一金額可切換基準。';
+   $('fx-settings-badge').textContent=[baseLocked?'基準 '+base+' 已鎖定':'',customOn?'匯率已鎖定':''].filter(Boolean).join('｜');
    $('fx-active').textContent=Number.isNaN(amount)?'請輸入有效數字或完整算式（結果須介於 0 至 1 兆）。':(baseLocked?'已鎖定基準：':'目前基準：')+base+' '+name(base)+(customOn?'｜使用鎖定匯率':'｜使用參考匯率');
    showQuick();dateStatus();updateMixed();
  }

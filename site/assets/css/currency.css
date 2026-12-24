@@ -77,3 +77,12 @@
 .fx-percent-row button{min-width:56px;min-height:40px;font-variant-numeric:tabular-nums}
 .fx-percent-result{font-size:.85rem;line-height:1.6;background:#f1f7f3;color:#2b5140;border-radius:7px;padding:9px;margin:8px 0;overflow-wrap:anywhere}
 @media(max-width:420px){.fx-calc-keys{max-width:none}.fx-calc-preview{flex-basis:100%}.fx-percent-row>span{flex-basis:54px}.fx-percent-row button{min-width:51px}}
+
+.fx-settings summary{font-size:.95rem;font-weight:700;color:#284c3a;cursor:pointer;padding:5px 0}
+#fx-settings-badge{font-size:.76rem;font-weight:500;margin-left:4px;color:#516d5b;overflow-wrap:anywhere}
+.fx-settings .fx-lock-controls{margin-top:8px}
+.fx-settings #fx-remember-status{margin-bottom:0}
+.fx-percent-equivalent{margin:7px 0;color:#375b46}
+.fx-percent-equivalent[hidden]{display:none}
+.fx-percent-equivalent summary{font-size:.84rem;cursor:pointer;font-weight:600;padding:6px 0}
+.fx-percent-equivalent .fx-equivalents{margin:4px 0 8px}

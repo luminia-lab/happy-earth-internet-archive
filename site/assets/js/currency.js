@@ -13,7 +13,7 @@ const goodCode=c=>typeof c==='string'&&/^[A-Z]{3}$/.test(c)&&!EXCLUDED.has(c);
 let dn;try{dn=new Intl.DisplayNames(['zh-TW'],{type:'currency',fallback:'code'});}catch(_){}
 function name(code){return NAMES[code]||dn?.of(code)||code;}
 function parseAmount(raw){const original=String(raw).trim();if(!original)return null;if(original.includes(',')&&!/^\d{1,3}(?:,\d{3})+(?:\.\d*)?$/.test(original))return NaN;const s=original.replace(/,/g,'');if(!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))return NaN;const n=Number(s);return Number.isFinite(n)&&n<=MAX?n:NaN;}
-function convert(amount,from,to,rates){if(!Number.isFinite(amount)||!goodRate(rates[from])||!goodRate(rates[to]))return null;const result=amount/rates[from]*rates[to];return Number.isFinite(result)?result:null;}
+function convert(amount,from,to,rates){if(!Number.isFinite(amount))return null;if(from===to)return amount;if(!goodRate(rates[from])||!goodRate(rates[to]))return null;const result=amount/rates[from]*rates[to];return Number.isFinite(result)?result:null;}
 function format(value){if(value===null||!Number.isFinite(value))return '—';if(value===0)return '0.00';const abs=Math.abs(value);let max=abs<.01?5:2;if(abs<.00001)return value.toExponential(3);return new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:max}).format(value);}
 function editableFormat(value){return value===null||!Number.isFinite(value)?'':format(value).includes('e')?value.toFixed(10):format(value);}
 function validDates(s){return /^\d{4}-\d{2}-\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s));}
@@ -46,40 +46,127 @@ async function fetchJson(url,fetcher){
 async function fetchRates(fetcher){
  try{return fromFrank(await fetchJson(FRANK,fetcher));}catch(_){return fromBackup(await fetchJson(BACKUP,fetcher));}
 }
-function init(doc,fetcher){
+// All effective rates share the custom anchor as unit. Blank manual fields
+// keep the frozen reference value, invalid fields deliberately have no rate.
+function lockedRates(snapshot,anchor,overrides={}){
+ const result={};
+ const input=snapshot?.rates||{};
+ if(goodRate(input[anchor]))for(const [code,value] of Object.entries(input))if(goodCode(code)&&goodRate(value))result[code]=value/input[anchor];
+ result[anchor]=1;
+ for(const [code,raw] of Object.entries(overrides)){
+  if(!goodCode(code)||code===anchor)continue;
+  if(String(raw).trim()==='')continue;
+  const value=parseAmount(raw);
+  if(goodRate(value))result[code]=value;else delete result[code];
+ }
+ return result;
+}
+const PREF_KEY='happy-earth-fx-settings-v1';
+function cleanSnapshot(snapshot){
+ if(!snapshot||typeof snapshot!=='object'||!snapshot.rates)return null;
+ const rates={},dates={};
+ for(const [code,value] of Object.entries(snapshot.rates).slice(0,300))if(goodCode(code)&&goodRate(value)){rates[code]=value;if(validDates(snapshot.dates?.[code]||''))dates[code]=snapshot.dates[code];}
+ if(!Object.keys(rates).length)return null;
+ return {rates,dates,provider:snapshot.provider==='ExchangeRate-API'?'ExchangeRate-API':'Frankfurter',time:typeof snapshot.time==='string'?snapshot.time:null};
+}
+function cleanSets(sets){
+ const out={};
+ if(sets&&typeof sets==='object')for(const [anchor,entries] of Object.entries(sets).slice(0,100)){
+  if(!goodCode(anchor)||!entries||typeof entries!=='object')continue;
+  const set={};for(const [code,raw] of Object.entries(entries).slice(0,100)){
+   if(goodCode(code)&&code!==anchor&&goodRate(parseAmount(raw)))set[code]=String(raw);
+  }
+  if(Object.keys(set).length)out[anchor]=set;
+ }
+ return out;
+}
+function init(doc,fetcher,storage=null){
  const $=id=>doc.getElementById(id);
  const rows=$('fx-rows'),paymentsBox=$('fx-payments'),status=$('fx-status'),refresh=$('fx-refresh');
  let data=null,loading=false,selected=[...DEFAULT],base='NZD',raw='100',payments=[{code:'NZD',text:''},{code:'TWD',text:''},{code:'USD',text:''}];
- const rowInputs=new Map(),paymentInputs=[];
+ let baseLocked=false,customOn=false,anchor='NZD',sets={},snapshot=null,remember=false;
+ try{
+  const saved=JSON.parse(storage?.getItem(PREF_KEY)||'null');
+  if(saved?.version===1){
+   selected=['TWD','USD',...new Set((Array.isArray(saved.selected)?saved.selected:DEFAULT).filter(c=>goodCode(c)&&c!=='TWD'&&c!=='USD'))].slice(0,12);
+   if(goodCode(saved.base)&&selected.includes(saved.base))base=saved.base;else base=selected.includes('NZD')?'NZD':'TWD';
+   baseLocked=saved.baseLocked===true;customOn=saved.customOn===true;anchor=goodCode(saved.anchor)?saved.anchor:base;
+   sets=cleanSets(saved.sets);snapshot=cleanSnapshot(saved.snapshot);remember=true;
+  }
+ }catch(_){}
+ payments=[{code:base,text:''},{code:base==='TWD'?'NZD':'TWD',text:''},{code:'USD',text:''}];
+ const rowInputs=new Map(),paymentInputs=[],customInputs=new Map();
  const make=(tag,klass,text)=>{const el=doc.createElement(tag);if(klass)el.className=klass;if(text!==undefined)el.textContent=text;return el;};
+ const activeSet=()=>sets[anchor]||(sets[anchor]={});
+ const effective=()=>customOn?lockedRates(snapshot,anchor,activeSet()):(data?.rates||{});
+ function persist(){
+  try{
+   if(remember){
+    if(!storage)throw Error('unavailable');
+    storage.setItem(PREF_KEY,JSON.stringify({version:1,selected,base,baseLocked,customOn,anchor,sets:cleanSets(sets),snapshot:cleanSnapshot(snapshot)}));
+    $('fx-remember-status').textContent='已記住幣別與鎖定設定；金額、付款紀錄不儲存。';
+   }else{
+    storage?.removeItem(PREF_KEY);
+    $('fx-remember-status').textContent='只記住設定及鎖定匯率，不儲存輸入金額或付款紀錄。';
+   }
+  }catch(_){$('fx-remember-status').textContent='瀏覽器無法保存設定；本頁內仍可使用。';}
+ }
  function setStatus(text,error=false){status.textContent=text;status.dataset.error=String(error);}
  function options(){
-   const available=data?Object.keys(data.rates).filter(goodCode):COMMON;
+   const available=data||snapshot?[...new Set([...Object.keys(data?.rates||{}),...Object.keys(snapshot?.rates||{}),...selected,...Object.keys(activeSet()),anchor])].filter(goodCode):[...new Set([...COMMON,...selected,anchor,...Object.keys(activeSet())])];
    const priority=COMMON.filter(c=>available.includes(c));
    return [...priority,...available.filter(c=>!priority.includes(c)).sort()];
  }
+ function fillSelect(select,code,opts){
+  select.replaceChildren();
+  for(const c of [...new Set([...opts,code])]){const o=make('option',null,c+' · '+name(c));o.value=c;select.append(o);}
+  select.value=code;
+ }
  function selectCurrency(code,exclude,label){
   const select=make('select','fx-select');select.setAttribute('aria-label',label);
-  const opts=options();if(!opts.includes(code))opts.push(code);
-  for(const c of opts){if(exclude.includes(c)&&c!==code)continue;const o=make('option',null,c+' · '+name(c));o.value=c;select.append(o);}
-  select.value=code;return select;
+  fillSelect(select,code,options().filter(c=>!exclude.includes(c)||c===code));return select;
  }
  function validAmountInput(input,text){const val=parseAmount(text);input.setAttribute('aria-invalid',String(Number.isNaN(val)));return val;}
+ function switchBase(next){
+  if(next===base)return;
+  const amount=parseAmount(raw),value=Number.isFinite(amount)?convert(amount,base,next,effective()):null;
+  raw=value===null?'':editableFormat(value);base=next;
+ }
+ function renderControls(){
+  fillSelect($('fx-base-select'),base,selected);$('fx-base-lock').checked=baseLocked;
+  $('fx-custom-lock').checked=customOn;$('fx-remember').checked=remember;$('fx-custom-controls').hidden=!customOn;
+  fillSelect($('fx-custom-anchor'),anchor,options());
+  $('fx-custom-badge').textContent=customOn?'已鎖定':'未鎖定';
+  $('fx-refresh-snapshot').disabled=!data||!customOn;
+  const area=$('fx-manual-rates');area.replaceChildren();customInputs.clear();
+  if(!customOn)return;
+  const set=activeSet(),codes=[...new Set([...selected,...payments.map(p=>p.code),...Object.keys(set)])].filter(c=>c!==anchor);
+  const reference=lockedRates(snapshot,anchor,{});
+  for(const code of codes){
+   const row=make('div','fx-manual-row'),label=make('label',null,'1 '+anchor+' = '+code);
+   const input=make('input');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.id='fx-custom-'+code;
+   label.setAttribute('for',input.id);input.setAttribute('aria-label','自訂 1 '+anchor+' 等於 '+code);
+   input.value=set[code]??'';input.placeholder=goodRate(reference[code])?String(Number(reference[code].toPrecision(8))):'未有參考匯率';
+   input.addEventListener('input',()=>{if(input.value.trim()==='')delete set[code];else set[code]=input.value;updateValues();persist();});
+   row.append(label,input);area.append(row);customInputs.set(code,input);
+  }
+ }
  function renderRows(){
   rows.replaceChildren();rowInputs.clear();
   for(const code of selected){
     const index=selected.indexOf(code),row=make('div','fx-row'),currency=make('div','fx-currency');
+    let select=null;
     if(index<2){currency.append(make('span','fx-code',code),make('span','fx-name',name(code)));}
-    else{const select=selectCurrency(code,selected.filter(c=>c!==code),'第 '+(index+1)+' 列貨幣');select.addEventListener('change',()=>{
-      const next=select.value;if(selected.includes(next))return;
-      if(base===code){const old=parseAmount(raw);const v=data&&old!==null&&Number.isFinite(old)?convert(old,base,next,data.rates):null;if(v!==null)raw=editableFormat(v);base=next;}
-      selected[index]=next;renderRows();updateValues();});currency.append(select,make('span','fx-name',name(code)));}
+    else{select=selectCurrency(code,selected.filter(c=>c!==code),'第 '+(index+1)+' 列貨幣');select.addEventListener('change',()=>{
+      const next=select.value;if(selected.includes(next)||(baseLocked&&base===code))return;
+      if(base===code)switchBase(next);
+      selected[index]=next;renderRows();renderControls();updateValues();persist();});currency.append(select,make('span','fx-name',name(code)));}
     const input=make('input','fx-value');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.setAttribute('aria-label',code+' '+name(code)+'金額');input.placeholder='—';
-    input.addEventListener('input',()=>{base=code;raw=input.value;updateValues(input);});
+    input.addEventListener('input',()=>{if(baseLocked&&base!==code){updateValues();return;}base=code;raw=input.value;$('fx-base-select').value=base;updateValues(input);persist();});
     input.addEventListener('focus',()=>{input.select();});
     const remove=make('button','fx-remove','×');remove.type='button';remove.setAttribute('aria-label','移除 '+code);
-    if(index<2)remove.style.visibility='hidden';else remove.addEventListener('click',()=>{if(code===base){const old=parseAmount(raw);const v=data&&old!==null&&Number.isFinite(old)?convert(old,base,'TWD',data.rates):null;if(v!==null)raw=editableFormat(v);base='TWD';}selected=selected.filter(c=>c!==code);renderRows();updateValues();});
-    row.append(currency,input,remove);rows.append(row);rowInputs.set(code,{row,input});
+    if(index<2)remove.style.visibility='hidden';else remove.addEventListener('click',()=>{if(baseLocked&&code===base)return;if(code===base)switchBase('TWD');selected=selected.filter(c=>c!==code);renderRows();renderControls();updateValues();persist();});
+    row.append(currency,input,remove);rows.append(row);rowInputs.set(code,{row,input,select,remove});
   }
   $('fx-add').disabled=selected.length>=12||!options().some(c=>!selected.includes(c));
  }
@@ -88,65 +175,86 @@ function init(doc,fetcher){
   for(const [i,item] of payments.entries()){
     const row=make('div','fx-payment'),sel=selectCurrency(item.code,[],'第 '+(i+1)+' 筆付款貨幣');
     const input=make('input');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.placeholder='已付金額';input.value=item.text;input.setAttribute('aria-label','第 '+(i+1)+' 筆已付金額');
-    sel.addEventListener('change',()=>{item.code=sel.value;dateStatus();updateMixed();});
+    sel.addEventListener('change',()=>{item.code=sel.value;renderControls();updateValues();});
     input.addEventListener('input',()=>{item.text=input.value;dateStatus();updateMixed();});input.addEventListener('focus',()=>input.select());
-    const remove=make('button','fx-remove','×');remove.type='button';remove.setAttribute('aria-label','移除第 '+(i+1)+' 筆付款');remove.addEventListener('click',()=>{payments.splice(i,1);renderPayments();updateMixed();});
+    const remove=make('button','fx-remove','×');remove.type='button';remove.setAttribute('aria-label','移除第 '+(i+1)+' 筆付款');remove.addEventListener('click',()=>{payments.splice(i,1);renderPayments();renderControls();updateValues();});
     row.append(sel,input,remove);paymentsBox.append(row);paymentInputs.push(input);
   }
   $('fx-add-payment').disabled=payments.length>=12;
  }
  function dateStatus(){
-  if(!data){$('fx-source-date').textContent='';return;}
-  const relevant=[...new Set([...selected,...payments.filter(p=>p.text.trim()).map(p=>p.code)])];const days=relevant.map(c=>data.dates[c]).filter(Boolean).sort();
+  const source=customOn?snapshot:data,set=activeSet();
+  const manual=customOn?Object.entries(set).filter(([,v])=>goodRate(parseAmount(v))).length:0;
+  const prefix=customOn?'已鎖定匯率'+(manual?'（'+manual+' 組自訂）':'')+'｜':'';
+  if(!source){$('fx-source-date').textContent=customOn?prefix+'尚無參考快照；僅可使用有效的自訂匯率。':'';return;}
+  const relevant=[...new Set([...selected,...payments.filter(p=>p.text.trim()).map(p=>p.code)])];const days=relevant.map(c=>source.dates[c]).filter(Boolean).sort();
   const dayText=days.length?(days[0]===days.at(-1)?days[0]:days[0]+' 至 '+days.at(-1)):'日期不明';
   const oldest=days[0];const age=oldest?(Date.now()-Date.parse(oldest+'T00:00:00Z'))/86400000:0;
-  $('fx-source-date').textContent=data.provider+'｜匯率日期 '+dayText+(age>4?'（部分資料已超過 4 天，請自行確認）':'')+'｜估算';
+  $('fx-source-date').textContent=prefix+source.provider+'｜'+(customOn?'參考快照日期 ':'匯率日期 ')+dayText+(age>4?'（部分資料已超過 4 天，請自行確認）':'')+'｜估算';
  }
  function updateMixed(){
-  const due=parseAmount(raw),valid=Number.isFinite(due);
+  const rates=effective(),due=parseAmount(raw),valid=Number.isFinite(due);
   $('fx-total').textContent='應收金額：'+base+' '+(valid?format(due):'—');
   paymentInputs.forEach((input,i)=>validAmountInput(input,payments[i].text));
-  const paid=data&&valid?received(payments,base,data.rates):null;
-  $('fx-payment-error').textContent=paid===null&&valid&&data?'付款金額或幣別匯率無法使用，請檢查輸入。':'';
+  const paid=valid?received(payments,base,rates):null;
+  $('fx-payment-error').textContent=paid===null&&valid?'付款金額或幣別匯率無法使用，請檢查輸入。':'';
   let balance=paid===null?null:due-paid;if(balance!==null&&Math.abs(balance)<1e-9)balance=0;
   $('fx-paid').textContent=paid===null?'—':base+' '+format(paid);
   $('fx-balance-label').textContent=balance!==null&&balance<0?'多付／應找':'尚餘應收';
   $('fx-balance').textContent=balance===null?'—':base+' '+format(Math.abs(balance));
   const eq=$('fx-equivalents');eq.replaceChildren();
-  if(balance!==null)for(const code of selected){const line=make('div'),dt=make('dt',null,code+' '+name(code)),dd=make('dd',null,format(convert(Math.abs(balance),base,code,data.rates)));line.append(dt,dd);eq.append(line);}
+  if(balance!==null)for(const code of selected){const line=make('div'),dt=make('dt',null,code+' '+name(code)),dd=make('dd',null,format(convert(Math.abs(balance),base,code,rates)));line.append(dt,dd);eq.append(line);}
  }
  function updateValues(preserve=null){
-   const amount=parseAmount(raw);
-   for(const [code,{row,input}] of rowInputs){
+   const amount=parseAmount(raw),rates=effective(),set=activeSet();let bad=false;
+   for(const [code,input] of customInputs){
+    const value=String(set[code]??'').trim(),invalid=value!==''&&!goodRate(parseAmount(value));
+    input.setAttribute('aria-invalid',String(invalid));bad=bad||invalid;
+   }
+   $('fx-custom-error').textContent=bad?'自訂匯率必須是大於 0 的數字；格式錯誤的幣別暫停換算。':'';
+   for(const [code,{row,input,select,remove}] of rowInputs){
     const isBase=code===base;row.classList.toggle('fx-base',isBase);
+    input.readOnly=baseLocked&&!isBase;
+    if(select)select.disabled=baseLocked&&isBase;
+    remove.disabled=baseLocked&&isBase;
     if(input!==preserve){
      if(isBase)input.value=raw;
-     else input.value=data&&Number.isFinite(amount)?editableFormat(convert(amount,base,code,data.rates)):'';
+     else input.value=Number.isFinite(amount)?editableFormat(convert(amount,base,code,rates)):'';
     }
     if(isBase)validAmountInput(input,raw);else input.setAttribute('aria-invalid','false');
    }
-   $('fx-active').textContent=Number.isNaN(amount)?'請輸入 0 至 1 兆之間的有效數字。':'目前以 '+base+' '+name(base)+' 的輸入金額為基準。';
+   $('fx-base-select').value=base;
+   $('fx-lock-hint').textContent=baseLocked?'已鎖定 '+base+'：只有基準金額可修改；可在上方選擇其他基準貨幣。':'未鎖定時，可以編輯任一列；編輯的幣別會成為換算基準。';
+   $('fx-active').textContent=Number.isNaN(amount)?'請輸入 0 至 1 兆之間的有效數字。':(baseLocked?'已鎖定基準：':'目前基準：')+base+' '+name(base)+(customOn?'｜使用鎖定匯率':'｜使用參考匯率');
    dateStatus();updateMixed();
  }
  async function refreshRates(){
   if(loading)return;loading=true;refresh.disabled=true;setStatus('正在取得最新參考匯率……');
-  try{data=await fetchRates(fetcher);const fallbackCode=options().find(c=>c==='TWD')||options()[0];
-    selected=selected.filter(c=>c==='TWD'||c==='USD'||goodRate(data.rates[c]));
-    if(!selected.includes(base))base=fallbackCode;
-    // Keep any previously typed payment currency visible even if the new source lacks it.
-    renderRows();renderPayments();updateValues();setStatus('參考匯率已更新');
-  }catch(_){setStatus(data?'更新失敗，仍使用本次開頁已取得的匯率。':'暫時無法取得匯率。請確認網路並重試；不使用假設匯率。',true);updateValues();}
+  try{data=await fetchRates(fetcher);if(customOn&&!snapshot)snapshot=cleanSnapshot(data);
+    // Do not silently remove a locked/remembered currency or overwrite a frozen snapshot.
+    renderRows();renderPayments();renderControls();updateValues();persist();setStatus(customOn?'參考匯率已更新；目前鎖定匯率不變。':'參考匯率已更新');
+  }catch(_){setStatus(data?'更新失敗，仍使用本次開頁已取得的匯率。':customOn?'暫時無法取得新匯率；鎖定資料仍可使用（如已設定）。':'暫時無法取得匯率。請確認網路並重試；不使用假設匯率。',true);updateValues();}
   finally{loading=false;refresh.disabled=false;}
  }
  refresh.addEventListener('click',refreshRates);
- $('fx-add').addEventListener('click',()=>{const c=options().find(c=>!selected.includes(c));if(c&&selected.length<12){selected.push(c);renderRows();updateValues();}});
- $('fx-reset').addEventListener('click',()=>{if(!DEFAULT.includes(base)){const old=parseAmount(raw);const v=data&&Number.isFinite(old)?convert(old,base,'TWD',data.rates):null;if(v!==null)raw=editableFormat(v);else raw='';base='TWD';}selected=[...DEFAULT];renderRows();updateValues();});
+ $('fx-base-select').addEventListener('change',()=>{switchBase($('fx-base-select').value);renderControls();updateValues();persist();});
+ $('fx-base-lock').addEventListener('change',()=>{baseLocked=$('fx-base-lock').checked;updateValues();persist();});
+ $('fx-custom-lock').addEventListener('change',()=>{
+  customOn=$('fx-custom-lock').checked;if(customOn&&data)snapshot=cleanSnapshot(data);
+  renderRows();renderPayments();renderControls();updateValues();persist();
+ });
+ $('fx-custom-anchor').addEventListener('change',()=>{anchor=$('fx-custom-anchor').value;renderControls();updateValues();persist();});
+ $('fx-refresh-snapshot').addEventListener('click',()=>{if(customOn&&data){snapshot=cleanSnapshot(data);renderControls();updateValues();persist();}});
+ $('fx-clear-overrides').addEventListener('click',()=>{sets[anchor]={};renderControls();updateValues();persist();});
+ $('fx-remember').addEventListener('change',()=>{remember=$('fx-remember').checked;persist();});
+ $('fx-add').addEventListener('click',()=>{const c=options().find(c=>!selected.includes(c));if(c&&selected.length<12){selected.push(c);renderRows();renderControls();updateValues();persist();}});
+ $('fx-reset').addEventListener('click',()=>{if(!DEFAULT.includes(base)&&!baseLocked)switchBase('TWD');selected=[...DEFAULT];if(baseLocked&&!selected.includes(base))selected.push(base);renderRows();renderControls();updateValues();persist();});
  $('fx-clear').addEventListener('click',()=>{raw='';updateValues();rowInputs.get(base)?.input.focus();});
- $('fx-add-payment').addEventListener('click',()=>{if(payments.length<12){payments.push({code:base,text:''});renderPayments();updateMixed();paymentInputs.at(-1)?.focus();}});
- $('fx-clear-payments').addEventListener('click',()=>{for(const p of payments)p.text='';renderPayments();updateMixed();});
- renderRows();renderPayments();updateValues();refreshRates();
+ $('fx-add-payment').addEventListener('click',()=>{if(payments.length<12){payments.push({code:base,text:''});renderPayments();renderControls();updateValues();paymentInputs.at(-1)?.focus();}});
+ $('fx-clear-payments').addEventListener('click',()=>{for(const p of payments)p.text='';renderPayments();updateValues();});
+ renderRows();renderPayments();renderControls();updateValues();if(remember)persist();refreshRates();
 }
-const api={parseAmount,convert,format,fromFrank,fromBackup,received,fetchRates,init,DEFAULT};
+const api={parseAmount,convert,format,fromFrank,fromBackup,received,fetchRates,lockedRates,init,DEFAULT};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
-if(root.document) init(root.document,root.fetch.bind(root));
+if(root.document){let storage=null;try{storage=root.localStorage;}catch(_){}init(root.document,root.fetch.bind(root),storage);}
 })(typeof globalThis!=='undefined'?globalThis:this);

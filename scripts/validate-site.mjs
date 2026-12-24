@@ -111,7 +111,10 @@ for (const file of publicFiles) {
   if (relative(siteRoot, file).replaceAll('\\', '/').startsWith('assets/vendor/')) continue;
   const source = await readFile(file, 'utf8');
   for (const phrase of banned) if (source.includes(phrase)) failures.push(`public construction note "${phrase}": ${relative(siteRoot, file)}`);
-  if (/localStorage|sessionStorage|sendBeacon|XMLHttpRequest/.test(source)) failures.push(`unexpected persistence or transport API: ${relative(siteRoot, file)}`);
+  // Currency tool may read its single opt-in local settings key; no amounts or records.
+  const persistenceCheck = relative(siteRoot, file).replaceAll('\\', '/') === 'assets/js/currency.js'
+    ? source.replace('root.localStorage', '') : source;
+  if (/localStorage|sessionStorage|sendBeacon|XMLHttpRequest/.test(persistenceCheck)) failures.push(`unexpected persistence or transport API: ${relative(siteRoot, file)}`);
   if (/<form\b[^>]*\baction=/i.test(source)) failures.push(`form action found: ${relative(siteRoot, file)}`);
 }
 
@@ -145,5 +148,5 @@ if (failures.length) {
 console.log(`PASS root=${relative(repoRoot, siteRoot) || '.'} metadata=${internal.length} publicEntries=${publicContent.length} htmlRoutes=${htmlFiles.length} checkedFiles=${files.length}`);
 console.log(`PASS unique slugs/routes; ${availableFillerEntries.length} filler articles have distinct content.json bodies`);
 console.log('PASS article-page.js renders content.json directly; Topics links, filtering, and clear action are present');
-console.log('PASS no public governance fields, construction notes, persistent storage, transport APIs, or form actions');
+console.log('PASS no public governance fields, construction notes, unapproved persistent storage, transport APIs, or form actions');
 console.log('PASS all static href/src targets resolve inside site/');

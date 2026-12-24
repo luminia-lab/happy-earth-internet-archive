@@ -6,7 +6,7 @@
   <title>多幣別匯率計算機｜幸福地球</title>
   <meta name="description" content="同時換算新臺幣、美元、紐幣、澳幣、歐元、日圓等多種貨幣。支援混合付款及剩餘金額，使用最新可取得的參考匯率。">
   <link rel="stylesheet" href="../../assets/css/common.css">
-  <link rel="stylesheet" href="../../assets/css/currency.css">
+  <link rel="stylesheet" href="../../assets/css/currency.css?v=20261224-lock">
 </head>
 <body>
 <header class="site-header"><div class="header-inner"><a class="brand" href="../../"><span class="brand-mark">🌍</span><span>幸福地球</span></a><nav class="nav"><a href="../../">首頁</a><a href="../">實用工具</a><a href="../../articles/">文章</a></nav></div></header>
@@ -20,6 +20,25 @@
       <div><p id="fx-status" role="status" aria-live="polite">正在取得最新參考匯率……</p><p id="fx-source-date" class="fx-note"></p></div>
       <button type="button" class="fx-secondary" id="fx-refresh">更新匯率</button>
     </div>
+    <div class="fx-lock-controls">
+      <div class="fx-lock-select"><label for="fx-base-select">基準貨幣</label><select id="fx-base-select" class="fx-select"></select></div>
+      <label class="fx-check"><input type="checkbox" id="fx-base-lock"> 鎖定基準貨幣</label>
+      <p class="fx-note" id="fx-lock-hint">未鎖定時，可以編輯任一列；編輯的幣別會成為換算基準。</p>
+    </div>
+    <details class="fx-rate-settings" id="fx-custom-panel">
+      <summary>自訂／鎖定匯率 <span id="fx-custom-badge">未鎖定</span></summary>
+      <label class="fx-check"><input type="checkbox" id="fx-custom-lock"> 使用鎖定匯率</label>
+      <div id="fx-custom-controls" hidden>
+        <p class="fx-note">開啟後，凍結當前參考匯率，再按需要手動填入約定匯率。未填的幣別沿用凍結時的參考值；重新整理匯率不會自動改變鎖定值。</p>
+        <div class="fx-lock-select"><label for="fx-custom-anchor">自訂匯率基準（1 單位）</label><select id="fx-custom-anchor" class="fx-select"></select></div>
+        <div id="fx-manual-rates" class="fx-manual-rates"></div>
+        <p id="fx-custom-error" class="fx-note" role="status"></p>
+        <div class="fx-actions"><button type="button" id="fx-refresh-snapshot" class="fx-secondary">套用最新未自訂匯率</button><button type="button" id="fx-clear-overrides" class="fx-secondary">清除本基準自訂值</button></div>
+        <p class="fx-note">切換自訂匯率基準會使用該基準各自的自訂值；不會刪除先前設定。所有付款、找零依目前啟用的一組匯率計算。</p>
+      </div>
+    </details>
+    <label class="fx-check fx-remember"><input type="checkbox" id="fx-remember"> 在此裝置記住幣別及鎖定設定</label>
+    <p class="fx-note" id="fx-remember-status" role="status">只記住設定及鎖定匯率，不儲存輸入金額或付款紀錄。</p>
     <div id="fx-rows" class="fx-rows" aria-label="同步換算金額"></div>
     <div class="fx-actions"><button type="button" id="fx-add" class="fx-secondary">＋ 新增幣別</button><button type="button" id="fx-reset" class="fx-secondary">恢復預設幣別</button><button type="button" id="fx-clear" class="fx-secondary">清除金額</button></div>
     <p id="fx-active" class="fx-note" aria-live="polite"></p>
@@ -39,11 +58,11 @@
     <p class="fx-note">估算不含現鈔兌換價差、刷卡費、手續費或約定的收款進位。</p>
   </details>
   <section class="fx-sources">
-    <p>資料：<a href="https://frankfurter.dev/zh-tw/">Frankfurter 參考匯率</a>；備援 <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>。參考匯率依資料來源發布時程更新，並非秒級即時成交價；每次開頁或手動更新才會取新資料。所有輸入金額僅在瀏覽器計算，不會傳送給匯率服務。</p>
+    <p>資料：<a href="https://frankfurter.dev/zh-tw/">Frankfurter 參考匯率</a>；備援 <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>。參考匯率依資料來源發布時程更新，並非秒級即時成交價；每次開頁或手動更新才會取新資料，鎖定時則依使用者設定。所有輸入金額僅在瀏覽器計算，不會傳送給匯率服務。</p>
   </section>
 </main>
 <footer class="footer"><div class="container">幸福地球｜實用工具　<a href="../">返回工具列表</a></div></footer>
 <script src="../../assets/js/common.js"></script>
-<script src="../../assets/js/currency.js?v=20261224"></script>
+<script src="../../assets/js/currency.js?v=20261224-lock"></script>
 </body>
 </html>

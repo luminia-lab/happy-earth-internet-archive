@@ -112,8 +112,21 @@ for (const file of publicFiles) {
   const source = await readFile(file, 'utf8');
   for (const phrase of banned) if (source.includes(phrase)) failures.push(`public construction note "${phrase}": ${relative(siteRoot, file)}`);
   // Currency tool may read its single opt-in local settings key; no amounts or records.
-  const persistenceCheck = relative(siteRoot, file).replaceAll('\\', '/') === 'assets/js/currency.js'
+  // The explicitly selected flight diary may read/write its one local-only confirmed-record key.
+  // Keep all other persistence / transport checks intact, including within the diary module.
+  const relativeSource = relative(siteRoot, file).replaceAll('\\', '/');
+  let persistenceCheck = relativeSource === 'assets/js/currency.js'
     ? source.replace('root.localStorage', '') : source;
+  if (relativeSource === 'assets/js/boarding-flight-diary.js') {
+    const localRead = 'readState(global.localStorage)';
+    const localWrite = 'global.localStorage.setItem(KEY,JSON.stringify(updated))';
+    if (!source.includes("const KEY='happy-earth.flight-diary.v1'") ||
+        source.split(localRead).length !== 3 || source.split(localWrite).length !== 2 ||
+        /\bfetch\s*\(|\bWebSocket\b|\bEventSource\b|\bindexedDB\b|\bdocument\.cookie\b|\b(?:postMessage|sendBeacon)\s*\(/.test(source)) {
+      failures.push('flight diary must remain local-only, using its dedicated confirmed-record key');
+    }
+    persistenceCheck = source.replaceAll(localRead, '').replace(localWrite, '');
+  }
   if (/localStorage|sessionStorage|sendBeacon|XMLHttpRequest/.test(persistenceCheck)) failures.push(`unexpected persistence or transport API: ${relative(siteRoot, file)}`);
   if (/<form\b[^>]*\baction=/i.test(source)) failures.push(`form action found: ${relative(siteRoot, file)}`);
 }

@@ -89,6 +89,7 @@
     output.hidden=false;
     notice.textContent='掃描成功。你可以核對航段，或再次開啟相機掃下一張。';
     haltCamera('成功：已解析 '+legs.length+' 個航段。',true);
+    global.BoardingFlightDiary?.offer?.(hit.inspection,output);
     try{global.navigator?.vibrate?.(130);}catch(_){}
   }
   function next(delay=420) {

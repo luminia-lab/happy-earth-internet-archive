@@ -37,6 +37,7 @@ jobs:
           node scripts/prepare-barcode-vendor.mjs
           node scripts/test-boarding-scanner.mjs
           node scripts/test-live-boarding-camera.mjs
+          node scripts/test-flight-diary.mjs
 
       - name: Generate first-party airport names from OurAirports
         run: |

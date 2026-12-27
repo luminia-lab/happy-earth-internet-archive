@@ -1,0 +1,26 @@
+.diary-mode{display:flex;gap:.55rem;flex-wrap:wrap;margin:1rem 0}
+.diary-mode button[aria-pressed=true]{background:#244d35;color:#fff;border-color:#244d35}
+.diary-panel[hidden],.diary-form[hidden],.diary-panel [hidden]{display:none!important}
+.diary-panel{display:grid;gap:1rem;margin-bottom:1rem}
+.diary-title{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
+.diary-title h2,.diary-panel h3{margin:0}
+.diary-counter{font-size:.85rem;border-radius:999px;background:#e6f0e9;color:#244d35;padding:.35rem .75rem;font-weight:700}
+.diary-panel p{margin:0}
+.diary-form{display:grid;gap:.75rem;padding:1rem;background:#f7f9f7;border:1px solid #dce4dd;border-radius:12px;scroll-margin-top:4rem}
+.diary-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.diary-field{display:grid;gap:.4rem;min-width:0;font-size:.84rem;font-weight:600}
+.diary-field input{font:inherit;font-weight:500;min-width:0;width:100%;box-sizing:border-box;border:1px solid #a8b8ac;background:#fff;color:#183021;border-radius:7px;padding:.65rem .55rem;min-height:42px}
+.diary-field input:focus{outline:2px solid #357c53;outline-offset:1px}
+.diary-optional{border-top:1px solid #dce4dd;padding-top:.75rem}
+.diary-optional summary{cursor:pointer;font-weight:600;padding-bottom:.6rem}
+.diary-status{min-height:1.5em;color:#245e3e;font-size:.88rem;overflow-wrap:anywhere}
+.diary-status.is-error{color:#a22222;font-weight:600}
+.diary-records{display:grid;gap:.65rem}
+.diary-list{max-height:360px;overflow:auto;border-radius:8px}
+.diary-row{display:flex;justify-content:space-between;align-items:center;gap:.65rem;padding:.65rem 0;border-bottom:1px solid #e0e5e1}
+.diary-row strong,.diary-row small{display:block;overflow-wrap:anywhere}
+.diary-row small{font-size:.8rem;color:#52645a;margin-top:.25rem}
+.diary-row-actions{display:flex;gap:.25rem;flex-shrink:0}
+.diary-row-actions button{padding:.4rem .55rem;font-size:.8rem;min-height:36px}
+.diary-panel button:disabled,.diary-offer button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:380px){.diary-fields{grid-template-columns:1fr}.diary-row{flex-wrap:wrap}.diary-panel .scanner-actions button{flex:1 1 auto}}

@@ -187,6 +187,7 @@
     });
     details.append(copy);
     card.append(details);
+    window.BoardingFlightDiary?.offer?.(inspection,card);
     return card;
   }
 

@@ -258,7 +258,11 @@ async function addStaticCanonicals() {
     if (route === null) continue;
     const source = await readFile(path, 'utf8');
     if (hasNoindex(source)) continue;
-    const updated = ensureCanonical(source, canonicalForRoute(route), relativePath);
+    let updated = ensureCanonical(source, canonicalForRoute(route), relativePath);
+    if (/^(?:$|(?:articles|events|news|topics|summer|lucky|travel|origin|vigor)\/)/.test(route) && /^[a-z0-9_/-]*$/i.test(route)) {
+      const script = '<script src="/happy-earth-internet-archive/assets/js/reading.js" data-id="G-EWS9RJ6LE3" data-base="'+baseUrl+'" data-page="'+canonicalForRoute(route)+'"></script>';
+      updated = updated.replace(/<\/body>/i, script + '</body>');
+    }
     if (updated !== source) await writeFile(path, updated);
   }
 }

@@ -208,6 +208,7 @@
     exportNew.disabled=!state.records.length;exportAll.disabled=!state.records.length&&!state.history.length;clearBtn.disabled=!state.records.length;removeHistory.disabled=!state.history.length;
   }
   function setMode(active){
+    if(active&&!enabled) global.countToolUse?.('diary_open');
     enabled=active;panel.hidden=!active;normalBtn.setAttribute('aria-pressed',String(!active));diaryBtn.setAttribute('aria-pressed',String(active));
     if(active){reload();render();if(!storageProblem)say(current?'請確認目前航班，再登錄。':'準備掃描。');}
   }
@@ -275,7 +276,7 @@
     if(!rows.length){say('沒有待匯出的航班。');return;}
     rows.sort((a,b)=>a.Date.localeCompare(b.Date)||str(a['Dep time']).localeCompare(str(b['Dep time'])));
     const url=URL.createObjectURL(new Blob([csvEncode(rows)],{type:'text/csv;charset=utf-8'}));
-    const a=make('a');a.href=url;a.download='flightdiary_'+(all?'all_':'new_')+new Date().toISOString().slice(0,10)+'.csv';doc.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
+    const a=make('a');a.href=url;a.download='flightdiary_'+(all?'all_':'new_')+new Date().toISOString().slice(0,10)+'.csv';doc.body.append(a);a.click();global.countToolUse?.('diary_csv_export');a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
     say('已建立 '+rows.length+' 筆航班的 CSV 下載；請在下載資料夾確認。');
   }
   fileInput.addEventListener('change',async()=>{
@@ -292,6 +293,7 @@
   });
   global.addEventListener('storage',e=>{if(e.key===KEY||e.key===null){reload();render();}});
   function offer(inspection,target){
+    if(inspection?.decoded?.data?.legs?.length) global.countToolUse?.('boarding_scan');
     const items=candidates(inspection);if(!items.length)return;
     const b=button('帶入飛行日誌',()=>{setMode(true);enqueue(items);b.disabled=true;});
     const block=make('div',undefined,'scanner-actions diary-offer');block.append(b);target.append(block);

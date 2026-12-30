@@ -136,7 +136,7 @@ for (const file of htmlFiles) {
   const source = await readFile(file, 'utf8');
   const relativeHtmlPath = relative(siteRoot, file);
   const isSearchConsoleVerification = relativeHtmlPath === 'google6d54deb07ddc5b28.html';
-  if (!isSearchConsoleVerification && !source.includes('assets/js/common.js')) failures.push(`shared navigation script missing: ${relativeHtmlPath}`);
+  if (relativeHtmlPath !== 'assets/tool-metrics.html' && !isSearchConsoleVerification && !source.includes('assets/js/common.js')) failures.push(`shared navigation script missing: ${relativeHtmlPath}`);
   const refs = [...source.matchAll(/(?:href|src)="([^"]+)"/g)].map((match) => match[1]);
   for (const ref of refs) {
     if (/^(?:https?:|mailto:|tel:|#|data:|javascript:)/.test(ref)) continue;

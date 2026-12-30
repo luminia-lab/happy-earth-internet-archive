@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>工具統計</title></head><body><script>
+(()=>{
+ if(parent===window||navigator.globalPrivacyControl===true)return;
+ const id='G-EWS9RJ6LE3', base='https://luminia-lab.github.io/happy-earth-internet-archive/', path=new URL(base).pathname;
+ const pages=["","boarding-pass-scanner/","live-boarding-scanner/","calendar/","currency/"].map(dir=>base+'tools/'+dir);
+ const events=['boarding_scan','diary_open','diary_csv_export','focus_30s','focus_60s','focus_180s','depth_50','depth_90'];
+ let page;
+ window.dataLayer=[];
+ function tag(){dataLayer.push(arguments)}
+ addEventListener('message',e=>{
+  if(e.source!==parent||e.origin!==location.origin||!document.cookie.split('; ').includes('tool_stats_EWS9RJ6LE3=yes'))return;
+  if(page){
+   if(events.includes(e.data))tag('event',e.data,{send_to:id});
+   return;
+  }
+  if(!pages.includes(e.data))return;
+  page=e.data;
+  tag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  tag('js',new Date());
+  tag('config',id,{page_location:page,page_title:new URL(page).pathname,page_referrer:'',cookie_domain:'none',cookie_path:path,cookie_prefix:'tool_stats_EWS9RJ6LE3',cookie_expires:15552000,allow_google_signals:false,allow_ad_personalization_signals:false});
+  const lib=document.createElement('script');
+  lib.src='https://www.googletagmanager.com/gtag/js?id='+id;
+  document.head.append(lib);
+ });
+})();
+</script></body></html>

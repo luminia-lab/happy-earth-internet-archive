@@ -1,5 +1,61 @@
 [
   {
+    "slug": "before-holiday-home-checklist",
+    "route": "articles/before-holiday-home-checklist/",
+    "title": "連假出門前，家裡先檢查這幾件事",
+    "category": "生活",
+    "summary": "瓦斯、插頭、窗戶、冰箱照順序看一遍，路上就不用一直想家裡有沒有關。",
+    "publishedDate": "2027-01-01",
+    "updatedDate": "2027-01-01",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "連假",
+      "居家",
+      "用電",
+      "生活清單"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "air-conditioner-dripping-checklist",
+      "pet-sitter-handover-checklist",
+      "lunchbox-room-temperature-safety",
+      "travel-creditcard-esim-exchange-checklist"
+    ],
+    "canonicalStatus": "pending",
+    "sourceNote": "瓦斯外洩處理：台灣事實查核中心引述消防署說明（https://tfc-taiwan.org.tw/?p=135855）。出遠門關瓦斯開關：澎湖縣政府防災資料（https://event.penghu.gov.tw/userfiles/penghu/files/know4.pdf）。冰箱不拔、長時間外出拔插頭：經濟部能源署與台電，NOWnews 報導（https://www.nownews.com/news/6862035）。手握插頭拔：台電，TVBS 報導（https://health.tvbs.com.tw/life/358729）。查詢日 2027-01-01。",
+    "characterLinks": [],
+    "timelineNote": null
+  },
+  {
+    "slug": "no-ticket-means-no-ticket",
+    "route": "articles/no-ticket-means-no-ticket/",
+    "title": "搶不到車票的人，通常還沒有搶到車票",
+    "category": "交通",
+    "summary": "想知道自己有沒有搶到車票，最準的方法是看手上有沒有車票。",
+    "publishedDate": "2027-01-01",
+    "updatedDate": "2027-01-01",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "連假",
+      "交通",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [
+      "red-eye-flight-night-secret",
+      "the-meaning-of-meaning",
+      "meeting-too-long-because-not-ended",
+      "before-holiday-home-checklist"
+    ],
+    "canonicalStatus": "pending",
+    "sourceNote": "農場文，無事實主張需要查證。不連結角色事件。",
+    "characterLinks": [],
+    "timelineNote": null
+  },
+  {
     "slug": "dog-walk-checklist",
     "route": "articles/dog-walk-checklist/",
     "title": "帶狗狗散步前，先檢查這幾件事",

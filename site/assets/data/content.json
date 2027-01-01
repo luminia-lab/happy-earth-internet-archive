@@ -1,5 +1,178 @@
 [
   {
+    "slug": "before-holiday-home-checklist",
+    "route": "articles/before-holiday-home-checklist/",
+    "section": "articles",
+    "title": "連假出門前，家裡先檢查這幾件事",
+    "category": "生活",
+    "summary": "瓦斯、插頭、窗戶、冰箱照順序看一遍，路上就不用一直想家裡有沒有關。",
+    "publishedDate": "2027-01-01",
+    "updatedDate": "2027-01-01",
+    "author": "生活編輯部",
+    "heroImage": null,
+    "tags": [
+      "連假",
+      "居家",
+      "用電",
+      "生活清單"
+    ],
+    "contentType": "useful",
+    "relatedArticles": [
+      "air-conditioner-dripping-checklist",
+      "pet-sitter-handover-checklist",
+      "lunchbox-room-temperature-safety",
+      "travel-creditcard-esim-exchange-checklist"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "少帶一件衣服，到了還能買。瓦斯有沒有關，到了就只能用想的。出門前照順序走一圈，車上會安靜很多。"
+      },
+      {
+        "type": "heading",
+        "text": "前一天先處理會壞的東西"
+      },
+      {
+        "type": "list",
+        "items": [
+          "看一下冰箱，放不到回家那天的先吃掉，或分給鄰居。",
+          "垃圾和廚餘當天倒掉，水槽不要留碗。",
+          "陽台的衣服收進來，容易被風吹倒的花盆和雜物也移進來。",
+          "家裡有寵物的，先把照顧的人和餵食方式講好，不要等到出門前才打電話。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "廚房和浴室"
+      },
+      {
+        "type": "list",
+        "items": [
+          "爐子關好以後，再關瓦斯開關。天然氣關管線上的開關，桶裝瓦斯關鋼瓶上的開關。",
+          "每個水龍頭看一眼，馬桶有沒有一直在流水也聽一下。",
+          "電鍋、電熱水瓶、儲熱式電熱水器會一直保溫，人不在家就關掉，拔插頭。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "插頭不用全部拔"
+      },
+      {
+        "type": "list",
+        "items": [
+          "冰箱留著。裡面還有東西的話，拔了就是回家整理冰箱。",
+          "電視、機上盒、音響、印表機和冬天沒在用的冷氣，可以拔。",
+          "充電中的行動電源、手機和電動工具，充飽就拿下來，不要留在家裡繼續充。",
+          "拔的時候手握插頭，不要拉電線。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "最後一圈"
+      },
+      {
+        "type": "list",
+        "items": [
+          "窗戶、陽台門、後門都鎖好。",
+          "燈都關掉。住大樓的，聯絡電話先留給管理員。",
+          "鑰匙、錢包、證件、藥，先拿在手上再關門。",
+          "鎖門以後拉一下門把。會一直懷疑自己的人，可以順手拍一張照片，晚上睡不著再拿出來看。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "照片可以晚一點再傳"
+      },
+      {
+        "type": "paragraph",
+        "text": "哪一天出門、哪一天回來，不用先寫在公開的社群上。風景不會過期，回家再傳也一樣好看。信箱容易塞滿的，請鄰居幫忙收一下。"
+      },
+      {
+        "type": "note",
+        "text": "回家開門如果聞到瓦斯味，不要開燈，也不要開關任何電器。關掉瓦斯開關，輕輕推開窗戶，人到屋外再打給瓦斯公司或119。找不到開關或窗戶打不開，就直接離開。"
+      }
+    ]
+  },
+  {
+    "slug": "no-ticket-means-no-ticket",
+    "route": "articles/no-ticket-means-no-ticket/",
+    "section": "articles",
+    "title": "搶不到車票的人，通常還沒有搶到車票",
+    "category": "交通",
+    "summary": "想知道自己有沒有搶到車票，最準的方法是看手上有沒有車票。",
+    "publishedDate": "2027-01-01",
+    "updatedDate": "2027-01-01",
+    "author": "生活觀察室",
+    "heroImage": null,
+    "tags": [
+      "連假",
+      "交通",
+      "人生",
+      "熱門"
+    ],
+    "contentType": "clickbait-but-mostly-true",
+    "relatedArticles": [
+      "red-eye-flight-night-secret",
+      "the-meaning-of-meaning",
+      "meeting-too-long-because-not-ended",
+      "before-holiday-home-checklist"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "每到連假，都有人問自己為什麼搶不到車票。編輯部整理了各種情況，發現這些人有一個共通點：他們還沒有車票。"
+      },
+      {
+        "type": "heading",
+        "text": "提早坐好的人，比較早坐好"
+      },
+      {
+        "type": "paragraph",
+        "text": "開賣前十分鐘就坐在電腦前面的人，會比開賣後才坐下的人早坐十分鐘。至於有沒有買到，要等買到才會知道。"
+      },
+      {
+        "type": "heading",
+        "text": "畫面一直轉圈圈，代表它還在轉"
+      },
+      {
+        "type": "paragraph",
+        "text": "這時候不用緊張。等它轉完，就不會再轉了。接下來你會看到一個結果，那個就是結果。"
+      },
+      {
+        "type": "heading",
+        "text": "搶票只有三種下場"
+      },
+      {
+        "type": "list",
+        "items": [
+          "搶到了：你有票。",
+          "沒搶到：你沒有票。",
+          "不確定：請看前面兩項。"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "候補會不會上，要看前面的人"
+      },
+      {
+        "type": "paragraph",
+        "text": "前面的人退票，你就往前一位。前面的人不退票，你就留在原來的位置，而且會越來越熟悉那個位置。"
+      },
+      {
+        "type": "heading",
+        "text": "真的買不到，還有別的選擇"
+      },
+      {
+        "type": "paragraph",
+        "text": "可以換一班車，可以換一天出發，也可以不出發。根據觀察，沒有出發的人，幾乎都沒有遇到塞車。"
+      },
+      {
+        "type": "note",
+        "text": "開賣時間、退票和候補規定，請看各家業者的公告。看完這篇文章以後，您手上的車票數量不會改變。"
+      }
+    ]
+  },
+  {
     "slug": "dog-walk-checklist",
     "route": "articles/dog-walk-checklist/",
     "section": "articles",
